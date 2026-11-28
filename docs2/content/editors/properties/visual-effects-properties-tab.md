@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Visual Effects Properties Tab
-version: "5.3"
+version: "5.4"
 status: draft
 screenshots: "5.3"
 source:
