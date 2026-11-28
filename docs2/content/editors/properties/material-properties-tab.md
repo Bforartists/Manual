@@ -319,6 +319,8 @@ The base color of the stroke. You can blend the texture with this color.
 
 This property contains the list of loaded images. When no image is loaded then it displays the Open Buttons. When an image exists then it displays the name of the currently selected image.
 
+The image settings (Source, Color Space and Alpha Mode, and the frame settings of a sequence or movie) show up only once you pick an image. Until then the panel goes on directly with the settings that follow, such as Blend.
+
 From left to right ...
 
 - **Image browser**: This is a list of the images in the scene. This list allows you to switch to other images.
@@ -400,6 +402,8 @@ The base color of the stroke. You can blend the texture with this color.
 ![Image Prop](/docs2/images/editors/properties/material-properties-tab/image-prop-2.png)
 
 This property contains the list of loaded images. When no image is loaded then it displays the Open Buttons. When an image exists then it displays the name of the currently selected image.
+
+The image settings (Source, Color Space and Alpha Mode, and the frame settings of a sequence or movie) show up only once you pick an image. Until then the panel goes on directly with the settings that follow, such as Blend.
 
 From left to right ...
 
@@ -550,6 +554,8 @@ The base color of the stroke. You can blend the texture with this color.
 ![Image Prop](/docs2/images/editors/properties/material-properties-tab/image-prop-2.png)
 
 This property contains the list of loaded images. When no image is loaded then it displays the Open Buttons. When an image exists then it displays the name of the currently selected image.
+
+The image settings (Source, Color Space and Alpha Mode, and the frame settings of a sequence or movie) show up only once you pick an image. Until then the panel goes on directly with the settings that follow, such as Blend.
 
 From left to right ...
 
