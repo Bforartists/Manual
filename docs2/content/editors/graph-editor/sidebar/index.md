@@ -8,7 +8,7 @@ path:
   - Sidebar
 version: "5.3"
 status: needs-review
-screenshots: "5.1"
+screenshots: "5.3"
 source:
   - 18.3 Editors - Graph Editor - Sidebar.odt
 replaces:
@@ -140,7 +140,7 @@ F-Curve modifiers are similar to Object modifiers. They allow to add adjustable 
 
 Different to the Object modifiers you can't reorder this modifiers. You have to create it in the order that you need it.
 
-In all modifier panels the properties are aligned to the left, with the label inside the field. The pictures of the modifiers below show this layout.
+In all modifier panels the label is on the left and the field on the right. Plain checkboxes, such as **Additive**, sit on the left with their label after them. The same panels are used for the strip modifiers of the Nonlinear Animation editor.
 
 ### Add Modifier
 
@@ -225,7 +225,7 @@ Coefficient for X.
 
 #### Use Influence
 
-Temper the F-Curve Modifier effect by a default influence factor. Expanding the Use Influence sets it to active. It reveals a value slider then. · **Influence**: The influence factor.
+Temper the F-Curve Modifier effect by a default influence factor. Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider. · **Influence**: The influence factor.
 
 ### Restrict Frame Range
 
@@ -277,7 +277,7 @@ A constant value offset for the whole curve. Adjusts the X scaling.
 
 #### Use Influence
 
-Temper the F-Curve Modifier effect by a default influence factor. Expanding the Use Influence sets it to active. It reveals a value slider then. · **Influence**: The influence factor.
+Temper the F-Curve Modifier effect by a default influence factor. Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider. · **Influence**: The influence factor.
 
 ### Restrict Frame Range
 
@@ -317,7 +317,7 @@ Add a control point. A control point has two sub points, a lower control point a
 
 Temper the F-Curve Modifier effect by a default influence factor.
 
-Expanding the Use Influence sets it to active. It reveals a value slider then.
+Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider.
 
 #### Influence
 
@@ -383,7 +383,7 @@ Maximum number of cycles to allow after last keyframes. A value of 0 means infin
 
 Temper the F-Curve Modifier effect by a default influence factor.
 
-Expanding the Use Influence sets it to active. It reveals a value slider then.
+Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider.
 
 #### Influence
 
@@ -451,7 +451,7 @@ Amount of high frequency details.
 
 #### Use Influence
 
-Temper the F-Curve Modifier effect by a default influence factor. Expanding the Use Influence sets it to active. It reveals a value slider then. · **Influence**: The influence factor.
+Temper the F-Curve Modifier effect by a default influence factor. Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider. · **Influence**: The influence factor.
 
 ### Restrict Frame Range
 
@@ -475,6 +475,8 @@ Sets limits to the curve in specified x and y range values.
 
 ![Limits modifier](/docs2/images/editors/graph-editor/sidebar/modifiers-tab/limits-modifier-2.png)
 
+The panel has a **Minimum** and a **Maximum** group, each with an X and a Y row. Every row has its own checkbox: tick it to use that limit. Its value field shows only while the checkbox is on.
+
 ### Minimum / Maximum X
 
 Cuts the curve at these minimum and maximum frame values.
@@ -485,7 +487,7 @@ Clamps the curve at these minimum and maximum values.
 
 ### Use Influence
 
-Temper the F-Curve Modifier effect by a default influence factor. Expanding the Use Influence sets it to active. It reveals a value slider then. · **Influence**: The influence factor.
+Temper the F-Curve Modifier effect by a default influence factor. Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider. · **Influence**: The influence factor.
 
 ### Restrict Frame Range
 
@@ -519,15 +521,15 @@ A number of offset frames before frames get held.
 
 ### Start Frame
 
-Restrict the modifier so that it just acts before its end frame.
+Tick the checkbox to make the modifier act only after this frame. The frame field shows only while the checkbox is on.
 
 ### End Frame
 
-Restrict the modifier so that it just acts after its start frame.
+Tick the checkbox to make the modifier act only before this frame. The frame field shows only while the checkbox is on.
 
 ### Use Influence
 
-Temper the F-Curve Modifier effect by a default influence factor. Expanding the Use Influence sets it to active. It reveals a value slider then. · **Influence**: The influence factor.
+Temper the F-Curve Modifier effect by a default influence factor. Tick the **Influence** checkbox to turn it on. Its slider shows only while it is on. While it is off, a small triangle stands in the place of the slider. · **Influence**: The influence factor.
 
 ### Restrict Frame Range
 
