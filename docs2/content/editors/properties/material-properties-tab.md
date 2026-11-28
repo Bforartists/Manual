@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Material Properties Tab
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
