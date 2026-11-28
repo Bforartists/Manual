@@ -6,9 +6,9 @@ path:
   - Editors
   - Properties Editor
   - Visual Effects Properties Tab
-version: "5.1"
+version: "5.3"
 status: draft
-screenshots: "5.1"
+screenshots: "5.3"
 source:
   - 26.11 Editors - Properties Editor - Visual Effects Properties Tab.odt
 summary: "Visual Effects are for the Grease Pencil object only."
