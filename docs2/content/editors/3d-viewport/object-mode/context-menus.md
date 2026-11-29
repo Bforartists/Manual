@@ -7,7 +7,7 @@ path:
   - "3D Viewport"
   - "Object Mode"
   - "Context Menus"
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: menu
 summary: "The right-click menus of Object Mode."
@@ -1420,19 +1420,23 @@ Adjust the power of the light. The light power setting is in the properties edit
 
 Adjust the radius of the light.
 
-#### Adjust Spot Light Size
+#### Adjust Beam Shape Angle
 
-![Adjust Spot Light Size](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-spot-light-size.png)
+![Adjust Beam Shape Angle menu entry](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-beam-shape-angle.png)
 
-![Adjust Spot Light Size](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-spot-light-size-2.png)
+Widens or narrows the cone of the spot light by moving the mouse. It changes the **Angle** in the Beam Shape panel of the light properties. While you move the mouse, the header shows the current value in radians, while the panel shows it in degrees. Click to confirm, right click or Escape to cancel.
 
-Adjust the angle of the spotlight beam. Note that the value in the header is in radians, while the value in the panel is in degrees.
+![The header while you adjust the angle](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-beam-shape-angle-2.png)
 
-#### Adjust Spot Light Blend
+![Beam Shape panel in the light properties](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-beam-shape-panel.png)
 
-![Adjust Spot Light Blend](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-spot-light-blend.png)
+#### Adjust Beam Shape Blend
 
-Adjust softness of the spotlight edge.
+![Adjust Beam Shape Blend menu entry](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-beam-shape-blend.png)
+
+Makes the edge of the spot light cone softer or harder by moving the mouse. It changes the **Blend** in the Beam Shape panel of the light properties.
+
+![The header while you adjust the blend](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/adjust-beam-shape-blend-2.png)
 
 #### Interactive Light Track
 
