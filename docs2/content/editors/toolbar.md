@@ -8,7 +8,7 @@ path:
   - Editors
   - Toolbar
 version: "5.4"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 24 Editors - Toolbar.odt
