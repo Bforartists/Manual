@@ -7,7 +7,7 @@ section: editors
 path:
   - Editors
   - Toolbar
-version: "5.1"
+version: "5.4"
 status: draft
 screenshots: "5.1"
 source:
@@ -700,6 +700,20 @@ Add a Nurbs Circle curve primitive.
 ##### Add Nurbs Path
 
 Add a Nurbs Path curve primitive.
+
+##### Curves object in Edit Mode
+
+![Curve toolbar in Edit Mode of a Curves object](/docs2/images/editors/toolbar/curves-edit-mode.png)
+
+A **Curves** object (the object type used for hair) has its own two primitives. In its Edit Mode, the Curve toolbar shows them instead of the five above, in the top bar and in the Toolbar editor. They are the same two entries as in the Add menu of that mode, and they use the same Curve checkbox of the Primitives toolbar.
+
+###### Add Bézier
+
+Add a new Bézier curve to the Curves object.
+
+###### Add Circle
+
+Add a new circle curve to the Curves object.
 
 #### Surface
 
