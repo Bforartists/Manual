@@ -7,7 +7,7 @@ section: editors
 path:
   - Editors
   - Editors introduction
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -79,7 +79,7 @@ Closes the editor.
 
 ![Area Edge Options](/docs2/images/editors/introduction/area-options.png)
 
-When you right click at a border of an editor, the Area Edge Options menu opens. It splits, joins and swaps editors, and it splits or merges their borders.
+When you right click at a border of an editor, the Area Edge Options menu opens. It splits, joins and swaps editors, and it merges or separates their borders. The entries depend on the border you clicked.
 
 ### Vertical Split
 
@@ -97,12 +97,21 @@ Join the two editors that share the border into one. There is one entry for each
 
 Swaps the content of the editors that shares the border.
 
-### Split Edge
-
-Splits an area edge at the position where you right clicked. It is the inverse of **Merge Edge**. Both editors that share the border are cut at the cursor, at a right angle to the border. This recreates a junction, so you can move the two halves of the border separately again. Use it after a Merge Edge, or any time one long border should become two. The entry shows up on every border between two editors.
-
 ### Merge Edge
-Merges aligned area edges into one straight edge. This entry has its own icon and only shows up when the border you clicked lines up with another border, for example where four editors meet at a cross. After the merge, the edge moves as one piece.
+
+![Merge Edge menu entry](/docs2/images/editors/introduction/merge-edge.png)
+
+Merges aligned area edges into one straight edge. This entry only shows up when the border you clicked lines up with another border, for example where four editors meet at a cross. After the merge, the edge moves as one piece.
+
+### Separate Edge
+
+![Separate Edge menu entry](/docs2/images/editors/introduction/separate-edge.png)
+
+The way back from **Merge Edge**. It cuts the section of the edge under the mouse loose from the aligned edges it is merged with, at the nearest junctions, so that this section moves on its own again. Use Merge Edge to join it back.
+
+The entry only shows up on an edge that is merged with aligned edges. The edge that crosses it is not affected and still moves in one piece. Where separating would pull two neighbouring editors apart, the entry is not offered.
+
+![Area Edge Options on a merged edge, with Separate Edge](/docs2/images/editors/introduction/area-options-separate-edge.png)
 
 ## Editor Type menu
 
