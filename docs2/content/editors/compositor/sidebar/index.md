@@ -6,7 +6,7 @@ path:
   - Editors
   - Compositor
   - Sidebar
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -586,7 +586,9 @@ These settings make the compositor faster while you work. Only for the scene com
 
 #### Scale
 
-Tick the checkbox, then set a percentage in the slider on its right, to work on smaller images while you preview the compositor interactively. Input media and values in pixels are scaled down by this amount. The slider is greyed out while the checkbox is off. The final render always uses the full size.
+Work on smaller images while you preview the compositor interactively. Tick the checkbox, then set a percentage in the slider that appears on its right. Input media and values in pixels are scaled down by this amount. While the checkbox is off, the slider is hidden and a small arrow shows that there is a setting behind the checkbox. The final render always uses the full size.
+
+![Proxy Scale ticked, with its percentage slider](/docs2/images/editors/compositor/sidebar/options-tab/proxy-scale-on.png)
 
 #### Adapt To Render Scale
 
