@@ -5,7 +5,7 @@ section: interface
 path:
   - "Interface"
   - "Pie Menus"
-version: "5.1"
+version: "5.4"
 status: needs-review
 icon: menu_panel
 summary: "Round menus that open around the mouse: pick an item by direction."
@@ -28,6 +28,10 @@ Pie menus are called by hotkeys, for example the view pie (the ` key, tilde on s
 
 ![Region Toggle pie menu in the 3D Viewport](/docs2/images/interface/pie-menus/region-toggle-pie.png)
 
-Press **T** over an editor to open the **Region Toggle** pie. It shows or hides the regions of that editor: the Tools (tool shelf), the Sidebar, the Header, the Asset Shelf, and in some editors the Footer or the Channels. Each region sits on the side of the pie where it is in the editor, so the Tools are on the left and the Sidebar is on the right.
+The **Region Toggle** pie shows or hides the regions of the editor under the mouse: the Tools (tool shelf), the Sidebar, the Header, the Asset Shelf, and in some editors the Footer or the Channels. Each region sits on the side of the pie where it is in the editor, so the Tools are on the left and the Sidebar is on the right.
+
+In editors that have tool settings, such as the 3D Viewport, the pie also has a **Tool Settings** entry at the top left, next to Header. It shows or hides only the tool settings bar (the tool header), so you can bring the tool settings back without touching the header. The Header entry hides the tool settings together with the header.
+
+> **Tip:** Press **T** over an editor to open the Region Toggle pie. See the [keymap](../keymap/keymap-table.md) for all hotkeys.
 
 Use it to make room in a small editor, or to bring back a region you have hidden. It works the same in every editor, and with the Bforartists keymap on Windows, Linux and macOS.
