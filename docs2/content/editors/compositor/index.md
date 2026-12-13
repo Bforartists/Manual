@@ -8,7 +8,7 @@ path:
   - Editors
   - Compositor
 version: "5.4"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 10 Editors - Compositor.odt

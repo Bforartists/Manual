@@ -8,7 +8,7 @@ path:
   - Editors
   - Geometry Node Editor
 version: "5.4"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 12 Editors - Geometry Node Editor.odt
