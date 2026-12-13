@@ -6,7 +6,7 @@ path:
   - Editors
   - Video Sequence Editor
   - Sidebar
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -1168,7 +1168,7 @@ Which color space to use for the loaded video clip.
 
 #### Stream Index
 
-For files with several movie streams, use the streamn with the given index.
+For files with several movie streams, use the stream with the given index.
 
 #### Deinterlace
 
@@ -1177,6 +1177,34 @@ Remove fields from video movies.
 #### Info Box
 
 The resolution and frames per seconds of the video.
+
+### Sound Strips
+
+When the active strip is a sound strip, the Source panel shows the sound file and its settings instead.
+
+#### Sound
+
+The sound data the strip plays. Pick another sound from the list, or open a new sound file.
+
+#### File Path
+
+The path of the sound file on your disk.
+
+#### Pack and Unpack
+
+**Pack** stores the sound file inside the .blend file, so the project still plays its audio when you move it to another computer. **Unpack** writes the packed sound back to a file on disk.
+
+#### Track Index
+
+Some files hold several audio tracks, for example a video with a separate track for each language or for music and dialogue. Track Index picks which of these tracks the strip plays. The first track is 0.
+
+#### Caching
+
+Decodes the sound file and keeps it in memory. Playback and scrubbing get smoother, but the sound uses more RAM.
+
+#### Info Box (Sound)
+
+The sample rate and the channel layout (for example Mono or Stereo) of the sound file.
 
 ## Custom Properties Panel
 
