@@ -8,7 +8,7 @@ path:
   - "Mesh"
   - "Edit Mode"
   - "Header"
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: topbar
 summary: "The header menus of Mesh › Edit Mode."
@@ -386,56 +386,6 @@ Enable mirror editing.
 
 Corrects the UV's when modifying the geometry.
 
-### Bridge Edge loops
-
-![Bridge Edge loops](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-edge-context-menu/bridge-edge-loops.png)
-
-The Bridge edge loops tool bridges selected edges, and adds a polygon between them. You need to have at least two edges selected.
-
-#### Adjust Last Operation - Bridge Edge loops
-
-![Last Operator Bridge Edge loops](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-face-context-menu/merge.png)
-
-Change the settings of **Bridge Edge loops** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-##### Connect Loops
-
-![Connect Loops](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-edge-menu/connect-loops.png)
-
-Choose the method how to deal with bridging multiple loops.
-
-###### Merge
-
-With merge ticked it will not create a bridge face, but merge the selected edges. · **Merge Factor**: The merge factor determines at which distance between the selected edges the merge happens. 0.5 is the middle of the selected edges.
-
-###### Twist
-
-The twist offset for closed loops.
-
-###### Number of Cuts
-
-Adds cuts to the bridge face.
-
-##### Interpolation
-
-![Interpolation](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-edge-menu/interpolation.png)
-
-Choose the interpolation mode for the cuts.
-
-###### Smoothness
-
-Adjust the smoothness for the cuts.
-
-###### Profile Factor
-
-Adjust the profile factor for the cuts.
-
-##### Profile shape
-
-![Profile shape](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-edge-menu/profile-shape.png)
-
-Adjust the profile shape for the cuts.
-
 ### Subdivide
 
 ![Subdivide](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-vertex-context-menu/subdivide.png)
@@ -694,8 +644,6 @@ The legacy sub menu contains tools that exists in the tool shelf already.
 
 It's the old way to do things. Different to the tools in the tool shelf, these tools are usually modal. And performs once. You have to call them again in case you want to repeat the tool.
 
-Or, in case of the Bridge Faces tool, is a double to another existing tool. The Bridge Faces tool is nothing else than the Bridge Edge Loops tool from the Edge menu. Just with another name, and working in Face selection mode. We promised to provide the same functionality than Blender. And so we have to provide this tool too.
-
 #### Inset Faces
 
 ![Inset Faces](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-face-context-menu/inset-faces.jpg)
@@ -751,58 +699,6 @@ Inset every face individually.
 ###### Interpolate
 
 Blend Face Data across the inset.
-
-#### Bridge Faces
-
-The Bridge Faces tool bridges selected faces, and adds polygons between them. You need to have at least two faces selected.
-
-This tool is basically the Bridge Edge Loops tool, just that it operates in Face mode.
-
-Note that this tool just shows when you are in Face Select Mode.
-
-##### Adjust Last Operation - Bridge Edge loops
-
-![Last Operator Bridge Edge loops](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-face-context-menu/merge.png)
-
-Change the settings of **Bridge Edge loops** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-##### Connect Loops
-
-![Connect Loops](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/connect-loops.png)
-
-Choose the method how to deal with bridging multiple loops.
-
-###### Merge
-
-With merge ticked it will not create a bridge face, but merge the selected edges. · **Merge Factor**: The merge factor determines at which distance between the selected edges the merge happens. 0.5 is the middle of the selected edges.
-
-###### Twist
-
-The twist offset for closed loops.
-
-###### Number of Cuts
-
-Adds cuts to the bridge face.
-
-##### Interpolation
-
-![Interpolation](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/interpolation.png)
-
-Choose the interpolation mode for the cuts.
-
-###### Smoothness
-
-Adjust the smoothness for the cuts.
-
-###### Profile Factor
-
-Adjust the profile factor for the cuts.
-
-##### Profile shape
-
-![Profile shape](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/profile-shape.png)
-
-Adjust the profile shape for the cuts.
 
 ### Poke Faces
 
@@ -1467,51 +1363,6 @@ The proportional falloff gets calculated for connected parts only.
 
 The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
 
-### To Circle
-
-Transforms selected vertices into a circular arrangement.  
-Useful for reshaping loops, aligning geometry, or creating radial structures with precision.
-
-#### Usage
-
-![Usage](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/usage-3.png)
-
-Select the loop of mesh geometry, activate the tool. In the Last Operator panel, you can then adjust properties after the operation.
-
-#### Adjust Last Operation - To Circle
-
-![Last Operator To Sphere](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/last-operator-to-sphere.png)
-
-Change the settings of **To Circle** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-
-| Entry | What it does |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Factor | Controls the strength of the circular transformation.   – **1.000**: full circle.   – **&lt; 1.000**: partial influence, blending with original shape. |
-| Method | Defines how the circle is calculated:   – **Best Fit**: fits a circle to the selection using least-squares approximation.   – Interior Fit: Moves vertices inward toward the center of the selection. |
-| Rotation | Applies a rotational offset to the resulting circle. |
-| Radius | Sets a fixed radius for the circle. |
-| Space Evenly | Distributes vertices evenly along the circle’s perimeter.   – Enabled: uniform spacing.   – Disabled: preserves original spacing. |
-| Flatten | Controls how much the selection is flattened onto a plane before circularization.   – **1.000**: full flattening.   – **0.000**: preserves original depth variation. |
-| Lock Axis (X, Y, Z) | Constrains transformation to specific axes. Useful for maintaining symmetry or aligning with existing geometry. |
-
-
-### Flatten
-
-Moves the selected vertices onto one flat plane. Use it to level a bumpy area, for example the base of a model or a wall that should be flat. The plane is found from the selection itself, from its face normals, or from the view.
-
-#### Adjust Last Operation - Flatten
-
-Change the settings of **Flatten** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Flatten](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-flatten.png)
-
-| Entry | What it does |
-| --- | --- |
-| Factor | How far the vertices move onto the plane. 1 makes them fully flat. |
-| Method | The plane to flatten on. **Best Fit** uses the plane that fits the selection best. **Normal** uses the average of the face normals. **View** uses a plane that faces the view. |
-| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
-
 ### Shrink/Fatten
 
 Shrink/Fatten scales the selected geometry along its normals. Transform orientation and Pivot point gets ignored.
@@ -1553,78 +1404,6 @@ The proportional falloff gets calculated for connected parts only.
 ###### Projected(2D)
 
 The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
-
-### Space Edge Loops Evenly
-
-Moves the vertices of the selected edge loops so they are the same distance apart along the loop. Use it to clean up uneven spacing after cutting or sculpting. The shape of the loop stays, only the spacing changes.
-
-#### Adjust Last Operation - Space Edge Loops Evenly
-
-Change the settings of **Space Edge Loops Evenly** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Space Edge Loops Evenly](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-space-edge-loops-evenly.png)
-
-| Entry | What it does |
-| --- | --- |
-| Factor | How much of the effect to apply. 1 is fully even. |
-| Interpolation | **Cubic** follows a smooth curve through the vertices. **Linear** keeps the vertices on the existing edges. |
-| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
-
-### Relax Edge Loops
-
-Smooths the selected edge loops so they have fewer bumps and zigzags, like a rope that is pulled loose. Use it to clean up a wobbly loop without moving it by hand. Each iteration smooths the loop a bit more.
-
-#### Adjust Last Operation - Relax Edge Loops
-
-Change the settings of **Relax Edge Loops** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Relax Edge Loops](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-relax-edge-loops.png)
-
-| Entry | What it does |
-| --- | --- |
-| Iterations | How many times the loop is relaxed. More iterations give a smoother loop. |
-| Space Evenly | Also spaces the vertices at the same distance along the loop. |
-| Interpolation | **Cubic** gives smooth results. **Linear** relaxes with straight lines between the vertices. |
-
-### Curve Edge Loops Between Selected
-
-Bends edge loops into a smooth curve that passes through the selected vertices. Use it to shape a row of edges into an arc, for example the rim of a bowl, by selecting a few vertices as guides. The unselected parts of each loop follow the curve.
-
-#### Adjust Last Operation - Curve Edge Loops Between Selected
-
-Change the settings of **Curve Edge Loops Between Selected** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Curve Edge Loops Between Selected](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-curve-edge-loops-between-selected.png)
-
-| Entry | What it does |
-| --- | --- |
-| Factor | How much the loops are curved. 1 follows the curve fully. |
-| Clamp Elevation | Limits how the vertices move. **None** has no limit. **Only Raise** only moves them outward. **Only Lower** only moves them inward. |
-| Extend Loop | Also curves the parts of the loop beyond the selected vertices. |
-| Space Evenly | Spaces the vertices at the same distance along the curve. |
-| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
-| Interpolation | **Cubic** gives a smooth curve. **Linear** is simpler and faster. |
-
-### Fit Edge Loops To Annotation
-
-Moves the selected vertices onto the active annotation stroke. Use it to shape a loop by drawing it: draw an annotation stroke where the edges should go, select the loop, then run the tool. The vertices are spread along the stroke.
-
-The tool is in the **Mesh > Transform** menu. It is also in the tool shelf, in the **Transform** panel of the **Object** tab, after Curve Edge Loops Between Selected. The tool shelf tabs show up when they are switched on in the View menu.
-
-![The Transform panel of the Object tab in the tool shelf, in Edit Mode](/docs2/images/editors/3d-viewport/tool-shelf/mesh-edit-mode/tool-shelf-tab-object-transform.png)
-
-#### Adjust Last Operation - Fit Edge Loops To Annotation
-
-Change the settings of **Fit Edge Loops To Annotation** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Fit Edge Loops To Annotation](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-fit-edge-loops-to-annotation.png)
-
-| Entry | What it does |
-| --- | --- |
-| Factor | How far the vertices move onto the stroke. 1 moves them fully. |
-| Method | How the vertices are placed. **Spread** uses the whole stroke and keeps the spacing between the vertices. **Spread Evenly** uses the whole stroke and spaces the vertices evenly. **Project** moves each vertex to the stroke along its normal; the stroke must be close to the mesh, or nothing happens. |
-| Delete Strokes | Removes the annotation stroke after it is used. |
-| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
 
 ### Skin Resize
 
@@ -2209,6 +1988,160 @@ Change the settings of **Spin** right after you use it, in the Adjust Last Opera
 | Center X / Y / Z | The center point of the spin circle. |
 | Axis | Axis in global View space. The values goes from -1 to 1. |
 
+
+### Loops
+
+![Loops menu](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops-menu.png)
+
+The **Loops** menu collects the tools that shape and connect edge loops. A loop is a row of connected edges, like a ring around a cylinder. With these tools you can bridge two loops with faces, turn a loop into a circle, flatten it, smooth it or space its vertices evenly.
+
+The same menu is also in the vertex, edge and face context menus, right after Subdivide. In the tool shelf, the **Loops** panel of the **Mesh** tab has the same tools as buttons, in the same order. The tool shelf tabs show up when they are switched on in the View menu.
+
+![The Loops panel of the Mesh tab in the tool shelf](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/tool-shelf-loops-panel.png)
+
+#### Bridge
+
+![Bridge menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-bridge.png)
+
+Connects two or more selected edge loops with new faces. Use it to join two separate parts of a mesh, for example an arm to a body, or to close the gap between two holes. Select at least two edge loops, or two faces, and the tool builds a bridge of faces between them.
+
+![Bridge Edge Loops](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-edge-context-menu/bridge-edge-loops.png)
+
+##### Adjust Last Operation - Bridge Edge Loops
+
+Change the settings of **Bridge** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Bridge Edge Loops](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-bridge-edge-loops.png)
+
+| Entry | What it does |
+| --- | --- |
+| Connect Loops | How several loops are bridged. **Open Loop** bridges the loops in a row, **Closed Loop** also connects the last loop back to the first, **Loop Pairs** bridges the loops two by two. |
+| Merge | Merges the selected edges instead of adding faces between them. |
+| Merge Factor | Where the edges meet when they are merged. 0.5 is the middle between the loops. |
+| Twist | Turns the new faces around the loop, to fix a twisted bridge between closed loops. |
+| Number of Cuts | Adds edge loops along the bridge. |
+| Interpolation | How the cuts follow the shape. **Linear** goes straight, **Blend Path** and **Blend Surface** follow the shape of the mesh around the loops. |
+| Smoothness | How smooth the cuts curve between the loops. |
+| Profile Factor | Pushes the cuts outward or inward, to make the bridge thicker or thinner in the middle. |
+| Profile Shape | The falloff shape of the Profile Factor. |
+
+#### To Circle
+
+![To Circle menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-to-circle.png)
+
+Shapes the selected vertices into a circle. Use it to make a round hole, a clean ring for a tube, or round off a loop before you extrude it. When you select a whole area of faces, the inner loops can be made round too, with Inner Strength.
+
+![To Circle](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/usage-3.png)
+
+##### Adjust Last Operation - To Circle
+
+Change the settings of **To Circle** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+| Entry | What it does |
+| --- | --- |
+| Factor | How strongly the selection is made round. 1 makes a full circle, lower values blend with the original shape. |
+| Method | How the circle is found. **Best Fit** fits the circle that matches the selection best. **Interior Fit** only moves vertices toward the center. |
+| Rotation | Turns the circle around its center. |
+| Radius | Tick the checkbox to set the size of the circle yourself. |
+| Space Evenly | Spaces the vertices at the same distance around the circle. Untick it to keep the original spacing. |
+| Inner Strength | How strongly the inner edge loops of a selected area are made round too. 0 leaves them as they are. |
+| Inner Falloff | How Inner Strength fades from the outer loop toward the center. Only active when Inner Strength is above 0. |
+| Flatten | How much the circle is made flat. At 1 it lies on a plane; at 0 it follows the surface of the mesh. |
+| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
+
+#### Curve Between Selected
+
+![Curve Between Selected menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-curve-between-selected.png)
+
+Bends edge loops into a smooth curve that passes through the selected vertices. Use it to shape a row of edges into an arc, for example the rim of a bowl, by selecting a few vertices as guides. The unselected parts of each loop follow the curve.
+
+##### Adjust Last Operation - Curve Edge Loops Between Selected
+
+Change the settings of **Curve Between Selected** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Curve Edge Loops Between Selected](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-curve-edge-loops-between-selected.png)
+
+| Entry | What it does |
+| --- | --- |
+| Factor | How much the loops are curved. 1 follows the curve fully. |
+| Clamp Elevation | Limits how the vertices move. **None** has no limit. **Only Raise** only moves them outward. **Only Lower** only moves them inward. |
+| Extend Loop | Also curves the parts of the loop beyond the selected vertices. |
+| Space Evenly | Spaces the vertices at the same distance along the curve. |
+| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
+| Interpolation | **Cubic** gives a smooth curve. **Linear** is simpler and faster. |
+
+#### Flatten
+
+![Flatten menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-flatten.png)
+
+Moves the selected vertices onto one flat plane. Use it to level a bumpy area, for example the base of a model or a wall that should be flat. The plane is found from the selection itself, from its face normals, or from the view.
+
+##### Adjust Last Operation - Flatten
+
+Change the settings of **Flatten** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Flatten](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-flatten.png)
+
+| Entry | What it does |
+| --- | --- |
+| Factor | How far the vertices move onto the plane. 1 makes them fully flat. |
+| Method | The plane to flatten on. **Best Fit** uses the plane that fits the selection best. **Normal** uses the average of the face normals. **View** uses a plane that faces the view. |
+| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
+
+#### Relax
+
+![Relax menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-relax.png)
+
+Smooths the selected edge loops so they have fewer bumps and zigzags, like a rope that is pulled loose. Use it to clean up a wobbly loop without moving it by hand. Each iteration smooths the loop a bit more.
+
+##### Adjust Last Operation - Relax Edge Loops
+
+Change the settings of **Relax** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Relax Edge Loops](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-relax-edge-loops.png)
+
+| Entry | What it does |
+| --- | --- |
+| Iterations | How many times the loop is relaxed. More iterations give a smoother loop. |
+| Space Evenly | Also spaces the vertices at the same distance along the loop. |
+| Interpolation | **Cubic** gives smooth results. **Linear** relaxes with straight lines between the vertices. |
+
+#### Space Evenly
+
+![Space Evenly menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-space-evenly.png)
+
+Moves the vertices of the selected edge loops so they are the same distance apart along the loop. Use it to clean up uneven spacing after cutting or sculpting. The shape of the loop stays, only the spacing changes.
+
+##### Adjust Last Operation - Space Edge Loops Evenly
+
+Change the settings of **Space Evenly** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Space Edge Loops Evenly](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-space-edge-loops-evenly.png)
+
+| Entry | What it does |
+| --- | --- |
+| Factor | How much of the effect to apply. 1 is fully even. |
+| Interpolation | **Cubic** follows a smooth curve through the vertices. **Linear** keeps the vertices on the existing edges. |
+| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
+
+#### Fit to Annotation
+
+![Fit to Annotation menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-fit-to-annotation.png)
+
+Moves the selected vertices onto the active annotation stroke. Use it to shape a loop by drawing it: draw an annotation stroke where the edges should go, select the loop, then run the tool. The vertices are spread along the stroke.
+
+##### Adjust Last Operation - Fit Edge Loops To Annotation
+
+Change the settings of **Fit to Annotation** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Fit Edge Loops To Annotation](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-fit-edge-loops-to-annotation.png)
+
+| Entry | What it does |
+| --- | --- |
+| Factor | How far the vertices move onto the stroke. 1 moves them fully. |
+| Method | How the vertices are placed. **Spread** uses the whole stroke and keeps the spacing between the vertices. **Spread Evenly** uses the whole stroke and spaces the vertices evenly. **Project** moves each vertex to the stroke along its normal; the stroke must be close to the mesh, or nothing happens. |
+| Delete Strokes | Removes the annotation stroke after it is used. |
+| Lock X, Y, Z | Keeps the vertices from moving along that axis. |
 
 ### Merge
 
