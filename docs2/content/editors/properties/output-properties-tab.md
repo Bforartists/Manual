@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Output Properties Tab
-version: "5.1"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -546,6 +546,15 @@ These are presets for different groups of settings.
 ![Video Codec](/docs2/images/editors/properties/output-properties-tab/video-codec.png)
 
 Chooses the method of compression and encoding.
+
+###### Encoder
+
+Chooses which part of your computer encodes the video. It shows only for the **H.264**, **H.265** and **AV1** codecs.
+
+- **Software**: encodes the video on the CPU. This is usually the slowest way, but it can give better quality or a smaller file.
+- **Hardware**: encodes the video on the graphics card when it can. This is usually much faster, but it can give lower quality or a bigger file. It uses NVIDIA (NVENC), AMD (AMF) or Apple (VideoToolbox) hardware.
+
+When **Hardware** is chosen but your graphics card can't encode the current codec, color depth, quality and resolution, the Encoder setting turns grey and the video is encoded in software instead. Hardware encoding is a good choice for quick previews and drafts; for the final render, Software often gives the best result.
 
 ###### Color Depth
 
