@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Texture Properties Tab
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -35,7 +35,7 @@ Brush textures appears in the texture panel of the brush settings. Brush mask te
 
 ### Open Texture Node Editor
 
-When the tab shows a texture, this button sits above the texture selector. It opens a new window with a Texture Node Editor for this texture, so you can edit its nodes without changing your workspace.
+The button with the node tree icon at the right end of the texture selector. It shows for brush and brush mask textures. It opens a new window with a Texture Node Editor for this texture, so you can edit its nodes without changing your workspace. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 ### Texture property
 

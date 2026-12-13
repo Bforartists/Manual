@@ -46,7 +46,7 @@ Adds an empty effect with a node group selector, so you can pick a node group of
 
 ![Two scene effects: the default Scene Effect with its node group selector, and Vignette with its inputs](/docs2/images/editors/properties/compositor-properties-tab/compositor-tab-effects.png)
 
-Each effect is a panel in the stack. Its header holds the buttons, and the panel shows the **inputs** of the node group as properties, like the Geometry Nodes modifier does. At the bottom, the **Open Scene Effect Compositor Editor** button opens the node group in the Compositor. In the picture, the Vignette effect shows its Amount and Softness inputs. Inputs that the node group doesn't use with the current settings are hidden or greyed out.
+Each effect is a panel in the stack. Its header holds the buttons, and the panel shows the **inputs** of the node group as properties, like the Geometry Nodes modifier does. The **Open Scene Effect Compositor Editor** button at the end of the node group selector opens the node group in the Compositor. In the picture, the Vignette effect shows its Amount and Softness inputs. Inputs that the node group doesn't use with the current settings are hidden or greyed out.
 
 ### Header
 
@@ -108,7 +108,7 @@ The row with the node group of the effect, when it shows. Pick another node grou
 
 ### Open Scene Effect Compositor Editor
 
-The button at the bottom of the panel opens a **Compositor** editor in a new window, with the node group of this effect loaded. Use it when the inputs in the panel are not enough and you want to change the nodes of the effect itself. The button shows only when the effect has a node group.
+The button with the node tree icon at the right end of the node group selector opens a **Compositor** editor in a new window, with the node group of this effect loaded. Use it when the inputs in the panel are not enough and you want to change the nodes of the effect itself. The button shows only when the effect has a node group. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 The window is a temporary Compositor editor. Close it when you are done; the effect keeps your changes. The button does not add a step to the undo history.
 
