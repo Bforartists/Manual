@@ -487,6 +487,14 @@ The actual list of the current palette colors. Click at one to make it the activ
 
 Adjust the brush falloff.
 
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-vertex-paint-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default. It holds **Multi-frame Editing** to paint strokes of several frames at once. With it on, **Use Falloff** shows, to weaken the effect on frames farther away.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The Options panel is for when the Tool Settings are hidden (**View > Tool Settings**). Each setting is explained on the [Header Tools and Options](../all-modes/header/header-tools-and-options.md) page, in the Grease Pencil sub modes.
+
 # Context Menus
 
 ## Brushes context menu

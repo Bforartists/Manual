@@ -792,3 +792,17 @@ The brush icon falloff opacity. This is an overlay drawn by a percentage. · **O
 ![Symmetry panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-hair-curve-sculpt-mode/symmetry-panel.png)
 
 Enable symmetry sculpting for single axis.
+
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-hair-curve-sculpt-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default. It holds the collision settings of the brushes. They are also in the Tool Settings bar above the 3D View. The panel is for when the Tool Settings are hidden (**View > Tool Settings**).
+
+#### Use Sculpt Collision
+
+Enables collision with the surface while you sculpt.
+
+#### Collision Distance
+
+The distance to keep the curves away from the surface. The field is active when **Use Sculpt Collision** is on.
