@@ -218,7 +218,7 @@ Set handle type to Auto Clamped.
 
 Some lists show their items as a tree, with groups you can open and close. You find them for example in the **Grease Pencil layers**, the **Bone Collections** of an armature, **Light Linking** in the Object properties, and the socket list of a node group. Drag the grip at the bottom of the list to show more or fewer rows.
 
-> **Tip:** **Ctrl+click** the active item of a tree view, such as the Bone Collections list, to deselect it. Then no item is active.
+> **Tip:** In a tree list where you can select several items, like the socket list of a node group or the Shape Keys list, **Ctrl+click** the active item to deselect it. The next selected item becomes the active one. This works when at least two items are selected.
 
 ### Filter Options
 
