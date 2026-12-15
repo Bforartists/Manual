@@ -1,6 +1,7 @@
 {
  "pages": {
-  "docs2/content/editors/3d-viewport/all-modes/header/header-tools-and-options.md": "editors/3d-viewport/all-modes/header/header-tools-and-options.html"
+  "docs2/content/editors/3d-viewport/all-modes/header/header-tools-and-options.md": "editors/3d-viewport/all-modes/header/header-tools-and-options.html",
+  "docs2/content/editors/3d-viewport/mesh/edit/sidebar.md": "editors/3d-viewport/mesh/edit/sidebar.html"
  },
- "images": 271
+ "images": 281
 }
