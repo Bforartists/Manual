@@ -153,7 +153,9 @@ Reverts the sorting direction.
 
 #### Filter
 
-Enable the filtering.
+![Filter toggle](/docs2/images/editors/file-browser/filter-toggle.png)
+
+The funnel button turns the filtering on or off. While the filter is on the funnel is plain, while it is off the funnel is crossed out in red. The picture shows both states. The dropdown arrow next to it opens the file types below.
 
 #### Folders, etc.
 

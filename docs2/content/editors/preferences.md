@@ -1067,7 +1067,9 @@ The tabs show all extensions, or only **Add-ons**, **Asset Libraries** or **Them
 
 ![Filter Extensions](/docs2/images/editors/preferences/filter-extensions.png)
 
-Filters the extensions content by tags and repositories. This allows users to filter, organize, and manage extensionsand themes based on functional tags.
+Filters the extensions list by tags and repositories, so you find extensions and themes for one area of work faster.
+
+The funnel button turns the filter on or off. While the filter is on the funnel is plain, while it is off the funnel is crossed out in red and the list shows all extensions. The arrow next to it opens the filter settings. They are greyed out while the filter is off.
 
 #### Filter Extensions Settings Dropdown
 
@@ -1077,15 +1079,11 @@ Filters extensions by repository source. Selecting a repository updates the tag 
 
 ##### Show Tags
 
-Toggles the visibility of the tag filter list. When enabled, displays all available functional tags as checkboxes or none.
-
-
+**All** checks every tag in the list, **None** unchecks them all.
 
 ##### Tag List (Checkboxes)
 
-Each tag corresponds to a functional area in Blender. Checking a tag includes extensions related to that domain.
-
--
+Each tag stands for a functional area, for example 3D View, Mesh or Render. The list shows extensions that have at least one checked tag. It holds the tags of the extensions that are installed or offered by the repositories.
 
 ### Repositories
 
@@ -2386,7 +2384,7 @@ Run the python scripts at loading a blend file that includes these scripts.
 
 ###### Excluded paths
 
-Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked.
+Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked. The funnel toggle behind each path enables wildcard matching for that path. It is crossed out in red while wildcards are off.
 
 ### File Browser
 
@@ -2400,7 +2398,7 @@ By activating this, the file dialog in the File Browser will only show appropria
 
 ![Filter Files](/docs2/images/editors/preferences/filter-files.png)
 
-The selection of file types can also be changed in the header of the file dialog.
+The selection of file types can also be changed in the header of the file dialog, with the funnel button and its dropdown. The funnel is crossed out in red while the filter is off.
 
 #### Show Hidden File/Data
 
