@@ -1520,6 +1520,32 @@ There are lots of tools in this menu. And some content just shows with specific 
 
 The transform sub menu contains functionality for some kind of transformations.
 
+### Legacy
+
+![Transform > Legacy](/docs2/images/editors/3d-viewport/header/object-menu/transform-legacy.png)
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform of the selection without a gizmo: move the mouse, then click to confirm or right-click to cancel. Use it when you want to transform right away, without first picking a tool in the tool shelf. The same sub menu is in the Transform menu of Pose Mode and of the Edit Modes.
+
+The keys you can use while you transform (axis limits, snapping, precision, typed values) and the Adjust Last Operation panel are the same as for the Move, Rotate and Scale tools, see the [Object Mode tool shelf](tool-shelf.md#move-rotate-scale-transform).
+
+#### Move
+
+Moves the selection with the mouse. The header shows the distance from the start point.
+
+> **Tip:** The hotkey is **Ctrl+W**.
+
+#### Rotate
+
+Rotates the selection around the pivot point as you move the mouse. The header shows the angle.
+
+> **Tip:** The hotkey is **Ctrl+E**.
+
+#### Scale
+
+Scales the selection from the pivot point as you move the mouse towards it or away from it. The header shows the scale factor.
+
+> **Tip:** The hotkey is **Ctrl+R**.
+
 ### To Sphere
 
 Shapes a selection of objects into the shape of a sphere. The calculation happens with the object origins.

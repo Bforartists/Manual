@@ -37,6 +37,12 @@ The Metaball menu just exists for Metaball objects.
 
 ![Transform submenu](/docs2/images/editors/3d-viewport/header/metaball-edit-mode-metaball-menu/transform-submenu.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Shapes a selection of Meta elements into the shape of a sphere. The calculation happens with the object origins.
@@ -200,126 +206,6 @@ Change the settings of **Randomize Transform** right after you use it, in the Ad
 | Normal | Align the offset direction to the normals. |
 | Random Seed | The seed value for randomization. |
 
-
-#### Move Texture Space
-
-![Move Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/move-texture-space.png)
-
-![Move Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/move-texture-space-2.png)
-
-This tool relies at the move tool. With the difference that it moves the texture space instead of the object. It has also a very special use case, and just works with a material with a Texture Coordinate / Generated node. And requires to have the shading at Material or Rendered to see a result in the viewport.
-
-![Move Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/move-texture-space-3.png)
-
-In the viewport you will see the UV cage in black color. In the header you will see the values for the current position of the UV cage.
-
-Note that once done and applied, there is no way to reset the UV cage back to zero. When you repeat the operation, then the values will start at 0 again. Even when the UV cage is already offset.
-
-![Move Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/move-texture-space-4.png)
-
-##### Adjust Last Operation - Move
-
-![Last Operator Move](/docs2/images/editors/3d-viewport/header/object-menu/last-operator-move.png)
-
-Change the settings of **Move** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-###### Move
-
-Adjust in which directions you want to transform.
-
-###### Orientation
-
-![Orientation](/docs2/images/editors/3d-viewport/header/object-menu/orientation.png)
-
-Choose the orientation.
-
-###### Mirror Editing
-
-Enable mirror editing.
-
-###### Proportional editing
-
-![Proportional editing](/docs2/images/editors/3d-viewport/header/object-menu/proportional-editing.png)
-
-Enables proportional editing. Activating proportional editing reveals further settings.
-
-- **Proportional Falloff**: Adjust the falloff methods.
-- **Proportional Size**: See and adjust the falloff radius.
-- **Connected**: The proportional falloff gets calculated for connected parts only.
-- **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
-
-#### Scale Texture Space
-
-![Scale Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/scale-texture-space.png)
-
-Scale Texture space is similar to the Move texture Space. With the only difference that it scales the UV space instead of moving it.
-
-![Scale Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/move-texture-space-2.png)
-
-This tool relies at the scale tool. With the difference that it scales the texture space instead of the object. It has also a very special use case, and just works with a material with a Texture Coordinate / Generated node. And requires to have the shading at Material or Rendered to see a result in the viewport.
-
-![Scale Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/move-texture-space-3.png)
-
-In the viewport you will see the UV cage in black color. In the header you will see the values for the current position of the UV cage.
-
-Note that once done and applied, there is no way to reset the UV cage back to zero. When you repeat the operation, then the values will start at 0 again. Even when the UV cage is already offset.
-
-![Scale Texture Space](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/scale-texture-space-2.png)
-
-##### Adjust Last Operation - Resize
-
-![Last Operator Resize](/docs2/images/editors/3d-viewport/header/object-menu/last-operator-resize.png)
-
-Change the settings of **Resize** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-###### Scale
-
-Adjust in which directions you want to transform.
-
-###### Orientation
-
-![Orientation](/docs2/images/editors/3d-viewport/header/object-menu/orientation.png)
-
-Choose the orientation.
-
-###### Mirror Editing
-
-Enable mirror editing.
-
-###### Proportional editing
-
-![Proportional editing](/docs2/images/editors/3d-viewport/header/object-menu/proportional-editing.png)
-
-Enables proportional editing. Activating proportional editing reveals further settings.
-
-- **Proportional Falloff**: Adjust the falloff methods.
-- **Proportional Size**: See and adjust the falloff radius.
-- **Connected**: The proportional falloff gets calculated for connected parts only.
-- **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
-
-#### Set Dimensions
-
-![Set Dimensions](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/set-dimensions.png)
-
-Edit Mode Only!
-
-Normally all scale operations in Bforartists are relative to the current selection and dimensions. And you always start with a relative value of 1.
-
-Set dimensions allows to scale object selections in absolute world values. No matter how the initial values are. The new values gets set in the Last Operator.
-
-Set dimensions is an add-on. You can turn it off in the add-ons section of the user preferences when you want.
-
-##### Adjust Last Operation - Set Dimensions
-
-Change the settings of **Set Dimensions** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Set Dimensions](/docs2/images/editors/3d-viewport/transform/adjust-last-operation-set-dimensions.png)
-
-###### New Dimensions
-
-![New Dimensions](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/new-dimensions.png)
-
-When you activate the tool then you will see the world coordinates of the selection. Change the values to other world coordinates.
 
 ### Mirror submenu
 

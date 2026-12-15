@@ -41,6 +41,12 @@ Grease Pencil › Edit Mode: every menu, tool, sidebar tab and context menu of t
 
 ![Transform submenu](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/transform-submenu.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Transforms the selected geometry into a sphere shape.
@@ -1405,6 +1411,10 @@ Points contribute to both stroke and fill.
 Provides geometric and visual transformations for selected Grease Pencil points or strokes.  
 Useful for reshaping, stylizing, and refining drawings with precise control
 
+##### Legacy
+
+The classic Move, Rotate and Scale, the same as in the [Grease Pencil menu](#legacy).
+
 ##### To Sphere
 
 Moves selected points toward a spherical distribution.   – Strength slider controls how tightly points conform to a sphere.   – Useful for rounding shapes or creating circular strokes.
@@ -1831,6 +1841,10 @@ Points contribute to both stroke and fill.
 
 Provides geometric and visual transformations for selected Grease Pencil points or strokes.  
 Useful for reshaping, stylizing, and refining drawings with precise control
+
+##### Legacy
+
+The classic Move, Rotate and Scale, the same as in the [Grease Pencil menu](#legacy).
 
 ##### To Sphere
 
