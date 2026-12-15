@@ -2762,6 +2762,8 @@ Link items links the specific data blocks between selected objects.
 
 Copy Modifiers and Copy Grease Pencil Effects transfers over the modifiers or grease pencil effects.
 
+Copy Light Linking and Copy Shadow Linking replace the light linking or shadow linking collection of the selected objects with the one of the active object.
+
 Select the source object, hold down shift, select the target objects. Perform the action.
 
 #### Adjust Last Operation - Link / Tranfer Data
@@ -3194,11 +3196,11 @@ Match target data layers to affect by order (indices).
 
 Only transfer the active data layer.
 
-### Link Receivers to Emitter sub menu
+### Link Receiver Objects to Emitter sub menu
 
-![Link Receivers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.png)
+![Link Receiver Objects to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.png)
 
-![Link Receivers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.jpg)
+![Link Receiver Objects to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.jpg)
 
 This feature is connected to the light linking in the properties editor. Emitter is the light, receiver is the object that receives the light then.
 
@@ -3214,19 +3216,21 @@ Then from the outliner, drag in the objects that you want to link to the light.
 
 These objects are now the receivers. Select one.
 
-![Link Receivers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu-2.jpg)
+![Link Receiver Objects to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu-2.jpg)
 
 The toggles behind the objects in the group is what you can control with include and exlcude from the object menu. Include is on, exclude is off.
 
 #### Include
 
-Include selected receivers to receive light from the active emitter.
+The entry shows a checked box, like the toggle in the Light Linking panel. Include selected receivers to receive light from the active emitter.
 
 #### Exclude
 
-Include selected receivers to receive light from the active emitter.
+The entry shows an empty box, like the toggle in the Light Linking panel. Exclude selected receivers from receiving light from the active emitter.
 
 ### Link Blockers to Emitter sub menu
+
+![Link Blockers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-blockers-to-emitter-sub-menu.png)
 
 This feature is connected to the light linking in the properties editor. Emitter is the light, receiver is the object that receives the light then.
 
@@ -3242,11 +3246,11 @@ These objects are now the Blockers.
 
 #### Include
 
-Include selected blockers to cast shadows from the active emitter.
+The entry shows a checked box, like the toggle in the Shadow Linking panel. Include selected blockers to cast shadows from the active emitter.
 
 #### Exclude
 
-Exclude selected blockers to cast shadows from the active emitter.
+The entry shows an empty box, like the toggle in the Shadow Linking panel. Exclude selected blockers from casting shadows from the active emitter.
 
 ## Collection
 
