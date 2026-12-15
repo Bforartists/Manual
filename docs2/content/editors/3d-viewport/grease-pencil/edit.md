@@ -269,7 +269,7 @@ Some snap operations shows a last operation panel, some not.
 
 ![Snap Panel in the Tool Shelf](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-edit-mode/snap-panel.png)
 
-The **Snap** panel in the Object tab of the tool shelf has the same Grease Pencil snap entries as the Snap submenu, as icon buttons: Selection to Grid, Selection to Cursor, Selection to Cursor (Keep Offset), Cursor to Selected, Cursor to World Origin and Cursor to Grid. Hover a button to see its name.
+The **Snap** panel in the Object tab of the tool shelf has the same Grease Pencil snap entries as the Snap submenu: Selection to Grid, Selection to Cursor, Selection to Cursor (Keep Offset), Cursor to Selected, Cursor to World Origin and Cursor to Grid. In a narrow tool shelf they are icon buttons, hover a button to see its name. Widen the tool shelf to show them as text buttons, see [Tool Shelf Tabs](../all-modes/tool-shelf.md#tool-shelf-tabs).
 
 In Object Mode the panel shows the general snap entries again. Selection to Active and Cursor to Active do not work on strokes, so they are not in this panel.
 
