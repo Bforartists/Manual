@@ -539,6 +539,8 @@ Autosplit the exported video file at 2GB boundaries. **Note:** *Useful for longe
 
 ###### Presets (Header)
 
+![Video Presets](/docs2/images/editors/properties/output-properties-tab/video-presets.png)
+
 These are presets for different groups of settings.
 
 ###### Video Codec
