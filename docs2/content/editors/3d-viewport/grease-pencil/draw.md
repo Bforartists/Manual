@@ -1448,11 +1448,13 @@ Only erases on the active layer of the object.
 
 ### Brush Settings Panel - Fill
 
-![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill.png)
-
 ![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-2.png)
 
-![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-3.png)
+The Brush Settings of the Fill brush with the **Delaunay** [fill solver](#fill-solver), the default.
+
+![Brush Settings Panel - Fill with the Pixel fill solver](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill.png)
+
+The same panel with the **Pixel** fill solver. It shows Precision, Dilate/Contract and Thickness instead of Size.
 
 Note that the Fill tool does not fill an existing stroke like you would expect. It extends existing strokes with closed areas, or the border.
 
@@ -1462,17 +1464,21 @@ Like the erasers, the Fill brush has no **Cursor** subpanel in the sidebar and t
 
 The fill direction. Fill Normal or Inverted.
 
+#### Size
+
+The size of the fill brush. Only with the Delaunay fill solver. The **Size Unit** in the Advanced sub panel sets whether it is measured relative to the view or to the scene.
+
 #### Precision
 
-Factor for fill boundary accuracy. Higher values are more accurate but slower.
+Factor for fill boundary accuracy. Higher values are more accurate but slower. Only with the Pixel fill solver.
 
-#### Leak Size
+#### Dilate/Contract
 
-Size in pixels to consider the leak closed.
+Number of pixels to expand or contract the fill area. Only with the Pixel fill solver.
 
 #### Thickness
 
-The thickness of the new created stroke drawn with the fill tool around existing strokes or the border.
+The thickness of the new created stroke drawn with the fill tool around existing strokes or the border. Only with the Pixel fill solver.
 
 ### Brush Settings Panel - Fill - Advanced Sub panel
 
