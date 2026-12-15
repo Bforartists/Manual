@@ -1885,19 +1885,19 @@ Pinned islands will remain at their initial position and are locked in place.
 
 Overlapping islands stick together.
 
-##### Pack To
+##### Pack to
 
-![Pack To](/docs2/images/editors/uv-editor/header/uv-menu/pack-to.png)
+![Pack to](/docs2/images/editors/uv-editor/header/uv-menu/pack-to.png)
 
-###### Closest Udim
+###### Closest UDIM
 
 Pack islands to closest UDIM image tile
 
-###### Active Udim
+###### Active UDIM
 
 Pack islands to active UDIM image tile, or to the UDIM grid tile where the 2d cursor is located.
 
-###### Original Bounding Box
+###### Original bounding box
 
 Pack to the starting bounding box of islands.
 
