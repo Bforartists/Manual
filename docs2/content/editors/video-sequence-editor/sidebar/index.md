@@ -1180,6 +1180,8 @@ The resolution and frames per seconds of the video.
 
 ### Sound Strips
 
+![Source Panel with a sound strip](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/source-panel-sound.png)
+
 When the active strip is a sound strip, the Source panel shows the sound file and its settings instead.
 
 #### Sound
