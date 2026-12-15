@@ -139,7 +139,7 @@ Some tear-offs also belong to a **mode**. Bforartists picks this for you when yo
 
 ### Pin to Mode
 
-![The Pin to Mode button and its tooltip in the title bar of a tear-off](/docs2/images/ui/interface/tear-off/tear-off-pin-to-mode.png)
+![The mode button and its tooltip in the title bar of a tear-off](/docs2/images/ui/interface/tear-off/tear-off-pin-to-mode.png)
 
 The mode button in the title bar, left of the **X**, shows and changes this choice. Click it to switch between the two:
 
