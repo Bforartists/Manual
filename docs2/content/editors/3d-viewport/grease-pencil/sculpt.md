@@ -8,7 +8,7 @@ path:
   - "Grease Pencil"
   - "Sculpt Mode"
 version: "5.1"
-status: draft
+status: needs-review
 icon: sculptmode_hlt
 summary: "Sculpt the grease pencil with brushes: the menus, brushes, tool settings and context menus of Sculpt Mode."
 order: 30
@@ -849,6 +849,22 @@ Hide the Cursor Overlay when painting.
 ##### Use Cursor Overlay
 
 Turn on Cursor Overlay.
+
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-sculpt-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
+
+#### Multi-frame Editing
+
+Sculpt strokes of several frames at once. The keyframes must be selected to be included.
+
+#### Use Falloff
+
+Shows when Multi-frame Editing is on. Weakens the effect on frames that are farther away from the current frame. A curve shows when Use Falloff is on, to shape the falloff.
 
 # Context Menus
 
