@@ -1411,6 +1411,10 @@ Points contribute to both stroke and fill.
 Provides geometric and visual transformations for selected Grease Pencil points or strokes.  
 Useful for reshaping, stylizing, and refining drawings with precise control
 
+##### Legacy
+
+The classic Move, Rotate and Scale, the same as in the [Grease Pencil menu](#legacy).
+
 ##### To Sphere
 
 Moves selected points toward a spherical distribution.   – Strength slider controls how tightly points conform to a sphere.   – Useful for rounding shapes or creating circular strokes.
@@ -1837,6 +1841,10 @@ Points contribute to both stroke and fill.
 
 Provides geometric and visual transformations for selected Grease Pencil points or strokes.  
 Useful for reshaping, stylizing, and refining drawings with precise control
+
+##### Legacy
+
+The classic Move, Rotate and Scale, the same as in the [Grease Pencil menu](#legacy).
 
 ##### To Sphere
 

@@ -22,6 +22,38 @@ The Navigation menu provides you with all tools around viewport navigation. It i
 
 > **Note:** The classic Move, Rotate and Scale entries moved from this menu to **Transform > Legacy**. See [Object Mode, Transform](../../object-mode/header.md#legacy).
 
+## Gizmo Modes
+
+![Gizmo Modes](/docs2/images/editors/3d-viewport/header/navigation-menu/gizmo-modes.png)
+
+The Gizmo Modes sub menu lists what happens when you hold a key while you drag a handle of the Move, Rotate or Scale gizmo. It is there so you can find these key combinations: the menu shows the key next to each entry and the tooltip explains it. Clicking an entry in the menu does nothing, as it needs a gizmo handle under the mouse.
+
+The names change with the mode. Object Mode shows Duplicate and Duplicate Linked. The Edit Modes of meshes, curves, surfaces, hair curves and armatures show Extrude and Duplicate. Other modes show both names, for example Duplicate / Extrude.
+
+> **Note:** To change the keys, or to give Precision a key of its own, search for **Gizmo Tweak** in **Preferences › Keymap**.
+
+### Duplicate / Extrude
+
+Duplicates the selection before it is moved, rotated or scaled with the gizmo. In the Edit Modes it extrudes the selection instead. In armature Edit Mode, extrude works with the move handles only.
+
+> **Tip:** Hold **D** while you drag a gizmo handle.
+
+### Duplicate Linked / Duplicate
+
+Makes a linked duplicate of the selected objects before the transform, so the copies share their data. In the Edit Modes it makes a plain duplicate of the selection.
+
+> **Tip:** Hold **Alt** while you drag a gizmo handle.
+
+### Constrain to Plane
+
+Moves, rotates or scales on the plane at a right angle to the axis of the handle, instead of along the axis. For example, drag the Z arrow to move on the XY plane.
+
+> **Tip:** Hold **Shift** while you drag a gizmo handle.
+
+### Precision
+
+Starts the transform in precision mode, so the selection follows the mouse more slowly for fine control. With this variant you can hold the key before you start to drag, not only during the drag. It has no key by default.
+
 ## Orbit Down
 
 Orbits downwards.
