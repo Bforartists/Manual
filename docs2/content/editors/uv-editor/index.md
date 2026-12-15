@@ -35,6 +35,12 @@ Pink - Sidebar
 
 The Tool Settings area contains the same functionality than the Tools tab in the Sidebar. So we won't cover it.
 
+![Tool Settings header with the Annotate tool](/docs2/images/editors/uv-editor/tool-settings-header.png)
+
+The Tool Settings header shows the settings of the active tool, here the Annotate tool. It is hidden by default. Show it with **Tool Settings** in the View menu of the UV Editor. The labels in front of the fields, like **Annotation:**, **Placement:** and **Drag:**, are light grey so they are easy to read on the dark header.
+
+> **Note:** The light grey labels are part of the default theme. If you upgraded from an earlier version and still see black labels, reset the theme in Preferences > Themes, or load the Bforartists theme preset.
+
 ## Navigating in the UV Image Editor viewport
 
 ### Hotkeys
