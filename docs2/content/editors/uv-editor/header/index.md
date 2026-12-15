@@ -404,25 +404,41 @@ Opacity of the UV stretch overlay.
 
 #### Geometry
 
+![Geometry in Edit Mode](/docs2/images/editors/uv-editor/header/header-tools-and-options/geometry-edit-mode.png)
+
+How the UVs are drawn. With the mesh in Edit Mode the section shows the settings below. Outside Edit Mode it shows [Display UVs](#display-uvs) instead.
+
 ##### UV Opacity
 
-The opacity of faces in UV layer.
+The opacity of the UV overlay, the edges and faces drawn over the image.
 
-##### UV Opacity (in edit mode)
+##### Display As
 
-![UV Opacity (in edit mode)](/docs2/images/editors/uv-editor/header/header-tools-and-options/uv-opacity-in-edit-mode.png)
-
-The opacity of the UV wireframe.
-
-##### Display as
-
-![Display as](/docs2/images/editors/uv-editor/header/header-tools-and-options/display-as.png)
+![Display As](/docs2/images/editors/uv-editor/header/header-tools-and-options/display-as.png)
 
 How to display the UV wireframe. Each style has an icon, drawn in the style it stands for: **Outline**, **Dash**, **Black** and **White**.
 
 ##### Modified Edges
 
 Display the edges after the modifiers is applied. Else it shows the edges before the influence of the modifiers.
+
+##### Display Faces
+
+Display the UV faces over the image. Hidden while [Display Stretch](#display-stretch) is on.
+
+##### Display UVs
+
+![Geometry outside Edit Mode](/docs2/images/editors/uv-editor/header/header-tools-and-options/geometry-display-uvs.png)
+
+Outside Edit Mode, the Geometry section has only this checkbox. It displays the UVs of the active object over the image. While it is on, the Faces and Edges opacity fields show below it.
+
+###### Faces
+
+The opacity of the UV faces.
+
+###### Edges
+
+The opacity of the UV edges.
 
 #### Image
 
