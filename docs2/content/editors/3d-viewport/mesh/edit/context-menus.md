@@ -8,7 +8,7 @@ path:
   - "Mesh"
   - "Edit Mode"
   - "Context Menus"
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: menu
 summary: "The right-click menus of Mesh › Edit Mode."
@@ -76,6 +76,12 @@ When randomized, this value defines how strong the subdivision follows the norma
 ###### Random Seed
 
 Randomizing value for fractal randomizing.
+
+### Loops
+
+![Loops menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-loops.png)
+
+Opens the **Loops** menu: Bridge, To Circle, Curve Between Selected, Flatten, Relax, Space Evenly and Fit to Annotation. It is the same menu as **Mesh > Loops** in the header. See [Loops](/docs2/content/editors/3d-viewport/mesh/edit/header.md#loops) for each tool.
 
 ### Extrude Edges
 
@@ -347,31 +353,6 @@ First select the edges or Vertices that you want to bridge. Then click the New E
 ![Make Edge/Face](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-vertex-context-menu/make-edge-face-3.png)
 
 ![Make Edge/Face](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-vertex-context-menu/make-edge-face-4.png)
-
-### Bridge Edge loops
-
-![Bridge Edge loops](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-edge-context-menu/bridge-edge-loops.png)
-
-The Bridge edge loops tool bridges selected edges, and adds a polygon between them. You need to have at least two edges selected.
-
-#### Adjust Last Operation - Bridge Edge loops
-
-![Last Operator Bridge Edge loops](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-edge-context-menu/last-operator-bridge-edge-loops.png)
-
-Change the settings of **Bridge Edge loops** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-
-| Entry | What it does |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Connect Loops | Choose the method how to deal with bridging multiple loops. |
-| Merge | With merge ticked it will not create a bridge face, but merge the selected edges. · **Merge Factor**: The merge factor determines at which distance between the selected edges the merge happens. 0.5 is the middle of the selected edges. |
-| Twist | The twist offset for closed loops. |
-| Number of Cuts | Adds cuts to the bridge face. |
-| Interpolation | Choose the interpolation mode for the cuts. |
-| Smoothness | Adjust the smoothness for the cuts. |
-| Profile Factor | Adjust the profile factor for the cuts. |
-| Profile shape | Adjust the profile shape for the cuts. |
-
 
 ### Fill
 
@@ -818,6 +799,12 @@ When randomized, this value defines how strong the subdivision follows the norma
 
 Randomizing value for fractal randomizing.
 
+### Loops
+
+![Loops menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-loops.png)
+
+Opens the **Loops** menu: Bridge, To Circle, Curve Between Selected, Flatten, Relax, Space Evenly and Fit to Annotation. It is the same menu as **Mesh > Loops** in the header. See [Loops](/docs2/content/editors/3d-viewport/mesh/edit/header.md#loops) for each tool.
+
 ### Extrude Faces
 
 Extrudes out the selected faces into the face direction by moving the mouse. When it's more than one face, then the middle will be used.
@@ -1021,58 +1008,6 @@ Inset every face individually.
 ###### Interpolate
 
 Blend Face Data across the inset.
-
-### Bridge Faces
-
-The Bridge Faces tool bridges selected faces, and adds polygons between them. You need to have at least two faces selected.
-
-This tool is basically the Bridge Edge Loops tool, just that it operates in Face mode.
-
-Note that this tool just shows when you are in Face Select Mode.
-
-#### Adjust Last Operation - Bridge Edge loops
-
-Change the settings of **Bridge Edge loops** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Bridge Edge Loops](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-bridge-edge-loops.png)
-
-##### Connect Loops
-
-Choose the method how to deal with bridging multiple loops.
-
-##### Merge
-
-![Merge](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-face-context-menu/merge.png)
-
-With merge ticked it will not create a bridge face, but merge the selected edges.
-
-##### Merge Factor
-
-The merge factor determines at which distance between the selected edges the merge happens. 0.5 is the middle of the selected edges.
-
-###### Twist
-
-The twist offset for closed loops.
-
-###### Number of Cuts
-
-Adds cuts to the bridge face.
-
-###### Interpolation
-
-Choose the interpolation mode for the cuts.
-
-###### Smoothness
-
-Adjust the smoothness for the cuts.
-
-###### Profile Factor
-
-Adjust the profile factor for the cuts.
-
-###### Profile shape
-
-Adjust the profile shape for the cuts.
 
 ### Poke Faces
 
@@ -1721,6 +1656,12 @@ When randomized, this value defines how strong the subdivision follows the norma
 ###### Random Seed
 
 Randomizing value for fractal randomizing.
+
+### Loops
+
+![Loops menu entry](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/loops/entry-loops.png)
+
+Opens the **Loops** menu: Bridge, To Circle, Curve Between Selected, Flatten, Relax, Space Evenly and Fit to Annotation. It is the same menu as **Mesh > Loops** in the header. See [Loops](/docs2/content/editors/3d-viewport/mesh/edit/header.md#loops) for each tool.
 
 ### Extrude Vertices
 
