@@ -7,7 +7,7 @@ path:
   - "3D Viewport"
   - "Grease Pencil"
   - "Draw Mode"
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: greasepencil
 summary: "Draw strokes with the grease pencil: menus, brushes, layers and settings of Draw Mode."
@@ -1290,6 +1290,8 @@ Smooth stroke factor. Higher values gives smoother stroke.
 
 These settings are for the eraser brushes: Eraser Hard, Eraser Point, Eraser Soft and Eraser Stroke.
 
+The eraser brushes have no **Cursor** subpanel in the sidebar and the Properties editor, it only has settings for the Draw brushes. To show or hide the brush cursor of an eraser, use the **Display Cursor** checkbox in the Cursor popover of the tool header.
+
 ![Brush Settings Panel - Erase](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-erase-2.png)
 
 #### Size
@@ -1451,6 +1453,8 @@ Only erases on the active layer of the object.
 ![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-3.png)
 
 Note that the Fill tool does not fill an existing stroke like you would expect. It extends existing strokes with closed areas, or the border.
+
+Like the erasers, the Fill brush has no **Cursor** subpanel in the sidebar and the Properties editor. The **Display Cursor** checkbox is in the Cursor popover of the tool header.
 
 #### Direction
 
