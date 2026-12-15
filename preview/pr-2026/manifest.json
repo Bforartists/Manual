@@ -9,7 +9,8 @@
   "docs2/content/editors/3d-viewport/lattice/edit.md": "editors/3d-viewport/lattice/edit.html",
   "docs2/content/editors/3d-viewport/mesh/edit/header.md": "editors/3d-viewport/mesh/edit/header.html",
   "docs2/content/editors/3d-viewport/metaball/edit.md": "editors/3d-viewport/metaball/edit.html",
-  "docs2/content/editors/3d-viewport/object-mode/header.md": "editors/3d-viewport/object-mode/header.html"
+  "docs2/content/editors/3d-viewport/object-mode/header.md": "editors/3d-viewport/object-mode/header.html",
+  "docs2/content/editors/3d-viewport/point-cloud/edit.md": "editors/3d-viewport/point-cloud/edit.html"
  },
- "images": 1055
+ "images": 1046
 }
