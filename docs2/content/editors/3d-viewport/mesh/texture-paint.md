@@ -33,21 +33,57 @@ Mesh › Texture Paint: every menu, tool, sidebar tab and context menu of this m
 
 ![Texture Paint Mode - Brush Menu](/docs2/images/editors/3d-viewport/header/mesh-texture-paint-mode-brush-menu/texture-paint-mode-brush-menu.png)
 
-The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it. The stencil entries only show when **Mapping** of the brush texture, or of the texture mask, is set to **Stencil**.
+The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it.
 
-| Entry | Key | What it does |
-| --- | --- | --- |
-| Brush Radius | `X` | Starts a radial control. Move the mouse to change the brush radius, then release the key. |
-| Brush Strength | `C` | The same for the brush strength. |
-| Texture Brush Angle | `V` | The same for the angle of the brush texture. |
-| Mask Texture Brush Angle | Ctrl + V | The same for the angle of the mask texture. |
-| Swap Colors | Ctrl + X | Swaps the primary and the secondary brush color. |
-| Move, Rotate, Scale Stencil Texture | Alt, Ctrl, Shift + Right Mouse | Moves, rotates or scales the stencil of the brush texture. |
-| Move, Rotate, Scale Stencil Mask Texture | Shift + Ctrl + Alt, Ctrl + Alt, Shift + Alt + Right Mouse | Moves, rotates or scales the stencil of the mask texture. |
-| Reset Stencil Texture position | | Puts the stencil back to its start position. |
-| Reset Stencil Mask Texture position | | The same for the stencil of the mask texture. |
+#### Brush Radius
 
-You can also move, rotate and scale the stencil with the cage gizmo on the stencil: drag the centre to move, a corner or an edge to scale, the handle above it to rotate. See [Stencil Texture](#stencil-texture).
+Changes the radius of the brush with a radial control. Move the mouse to set the size, then click to confirm.
+
+> **Tip:** Press **X** in the 3D View.
+
+#### Brush Strength
+
+Changes the strength of the brush with a radial control.
+
+> **Tip:** Press **C** in the 3D View.
+
+#### Texture Brush Angle
+
+Turns the brush texture with a radial control.
+
+> **Tip:** Press **V** in the 3D View.
+
+#### Mask Texture Brush Angle
+
+Turns the texture of the Texture Mask panel with a radial control.
+
+> **Tip:** Press **Ctrl + V** in the 3D View.
+
+#### Swap Colors
+
+Swaps the primary and the secondary brush color.
+
+> **Tip:** Press **Ctrl + X** in the 3D View.
+
+#### Move, Rotate and Scale Stencil Texture
+
+Move, turn or scale the stencil of the brush texture with the mouse. These entries only show when **Mapping** of the brush texture is **Stencil**. You can also drag the cage gizmo on the stencil, see [Stencil Texture](#stencil-texture).
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** to rotate it, **Shift** to scale it.
+
+#### Reset Stencil Texture position
+
+Puts the stencil of the brush texture back to its start position, size and angle.
+
+#### Move, Rotate and Scale Stencil Mask Texture
+
+The same for the stencil of the texture in the Texture Mask panel. These entries only show when **Mask Mapping** is **Stencil**.
+
+> **Tip:** Hold **Shift + Ctrl + Alt** and drag with the right mouse button to move the mask stencil, **Ctrl + Alt** to rotate it, **Shift + Alt** to scale it.
+
+#### Reset Stencil Mask Texture position
+
+Puts the stencil of the mask texture back to its start position, size and angle.
 
 #### Color Picker
 
@@ -704,7 +740,7 @@ Resets the stencil image to its start position in the 3D view.
 
 ###### Rotation
 
-The angle of the stencil. It is the same angle as the handle above the cage turns. Older versions called this field Angle.
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value. Older versions called this field Angle.
 
 ###### Offset
 
@@ -878,7 +914,7 @@ A cage with handles sits on the stencil. Drag it to change the stencil:
 
 Only the handles take the click. Click and drag inside the stencil, away from the handles, and you paint as usual.
 
-The stencil of the mask texture gets a second cage in the secondary gizmo color. It shows in Texture Paint and Vertex Paint, where the mask stencil is drawn.
+In Texture Paint the stencil of the mask texture, from the **Texture Mask** panel, gets a second cage in another color.
 
 The cage follows every other way of changing the stencil: the hotkeys, the **Rotation**, **Offset** and **Size** fields in the sidebar, **Reset Transform**, **Image Aspect** and Python scripts.
 

@@ -37,9 +37,33 @@ Mesh › Vertex Paint: every menu, tool, sidebar tab and context menu of this mo
 
 The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it.
 
-- **Brush Radius** (`X`), **Brush Strength** (`C`) and **Texture Brush Angle** (`V`) start a radial control: move the mouse to change the value, then release the key.
-- **Move**, **Rotate** and **Scale Stencil Texture** (Alt, Ctrl and Shift + Right Mouse) change the stencil of the brush texture. They only show when **Mapping** of the texture is **Stencil**. You can also use the cage gizmo, see [Stencil Texture](texture-paint.md#stencil-texture).
-- **Reset Stencil Texture position** puts the stencil back to its start position.
+#### Brush Radius
+
+Changes the radius of the brush with a radial control. Move the mouse to set the size, then click to confirm.
+
+> **Tip:** Press **X** in the 3D View.
+
+#### Brush Strength
+
+Changes the strength of the brush with a radial control.
+
+> **Tip:** Press **C** in the 3D View.
+
+#### Texture Brush Angle
+
+Turns the brush texture with a radial control.
+
+> **Tip:** Press **V** in the 3D View.
+
+#### Move, Rotate and Scale Stencil Texture
+
+Move, turn or scale the stencil of the brush texture with the mouse. These entries only show when **Mapping** of the brush texture is **Stencil**. You can also drag the cage gizmo on the stencil, see [Stencil Texture](texture-paint.md#stencil-texture).
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** to rotate it, **Shift** to scale it.
+
+#### Reset Stencil Texture position
+
+Puts the stencil back to its start position, size and angle.
 
 #### Color Picker
 
@@ -754,19 +778,17 @@ Note that the texture in the 3d space is just visible when you are with the mous
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-vertex-paint-mode/brush-mapping-with-mapping-method-stencil-2.png)
 
-![Brush Mapping with mapping method Stencil](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-vertex-paint-mode/brush-mapping-with-mapping-method-stencil-3.png)
-
 ###### Image Aspect
 
 Adjust the stencil size to fit to the image aspect ratio.
 
 ###### Reset Transform
 
-Resets all transforms.
+Puts the stencil back to its start position, size and angle.
 
-###### Angle edit box
+###### Rotation
 
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value. Older versions called this field Angle.
 
 ###### Offset
 

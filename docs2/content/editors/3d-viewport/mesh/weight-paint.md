@@ -353,19 +353,25 @@ In Weight Paint the submenu is in the **Weights** menu. Before, these entries we
 
 ![Weight Paint Mode - Brush Menu](/docs2/images/editors/3d-viewport/header/mesh-weight-paint-mode-brush-menu/weight-paint-mode-brush-menu.png)
 
-The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it. Each entry starts a radial control: press the key, move the mouse to change the value, then release the key.
+The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it. Each entry starts a radial control: move the mouse to set the value, then click to confirm.
 
 #### Brush Radius
 
-Changes the brush radius. Key `X`.
+Changes the radius of the brush.
+
+> **Tip:** Press **X** in the 3D View.
 
 #### Brush Strength
 
-Changes the brush strength. Key `C`.
+Changes the strength of the brush.
+
+> **Tip:** Press **C** in the 3D View.
 
 #### Brush Weight
 
-Changes the weight the brush paints. Key `V`.
+Changes the weight the brush paints.
+
+> **Tip:** Press **V** in the 3D View.
 
 # Tool Shelf
 

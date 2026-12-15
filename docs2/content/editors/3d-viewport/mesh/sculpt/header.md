@@ -869,18 +869,28 @@ The **Brush** menu lists the brush controls. The key of an entry is shown at the
 
 ### Brush Radius
 
-Starts a radial control. Press `X`, move the mouse to change the brush radius, then release the key.
+Changes the radius of the brush with a radial control. Move the mouse to set the size, then click to confirm.
+
+> **Tip:** Press **X** in the 3D View.
 
 ### Brush Strength
 
-The same for the brush strength, with `C`.
+Changes the strength of the brush with a radial control.
+
+> **Tip:** Press **C** in the 3D View.
 
 ### Texture Brush Angle
 
-The same for the angle of the brush texture, with `V`.
+Turns the brush texture with a radial control.
 
-### Stencil Texture entries
+> **Tip:** Press **V** in the 3D View.
 
-Move, Rotate and Scale Stencil Texture change the stencil of the brush texture. They only show when **Mapping** of the texture is **Stencil**. Reset Stencil Texture position puts the stencil back to its start position. You can also use the cage gizmo on the stencil. The keys and the gizmo are explained in [Stencil Texture](../texture-paint.md#stencil-texture).
+### Move, Rotate and Scale Stencil Texture
 
-> **Tip:** **Alt** + right mouse drag moves the stencil, **Ctrl** + right mouse drag rotates it, **Shift** + right mouse drag scales it.
+Move, turn or scale the stencil of the brush texture with the mouse. These entries only show when **Mapping** of the brush texture is **Stencil**. You can also drag the cage gizmo on the stencil, see [Stencil Texture](../texture-paint.md#stencil-texture).
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** to rotate it, **Shift** to scale it.
+
+### Reset Stencil Texture position
+
+Puts the stencil back to its start position, size and angle.

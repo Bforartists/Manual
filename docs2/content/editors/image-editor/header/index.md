@@ -74,13 +74,37 @@ Paint mode allows to paint at your image material. The Paint mode is not availab
 
 ![Image Editor - Brush Menu](/docs2/images/editors/image-editor/header/image-editor-paint-mode-brush-menu.png)
 
-In Paint mode the header has a **Brush** menu. It lists the brush controls. The key of an entry is shown at the right of it.
+In Paint mode the header has a **Brush** menu. It lists the brush controls. The key of an entry is shown at the right of it. The entries work as in the [Brush menu of Texture Paint](../../3d-viewport/mesh/texture-paint.md#brush-menu).
 
-- **Brush Radius** (`X`), **Brush Strength** (`C`), **Texture Brush Angle** (`V`) and **Mask Texture Brush Angle** (Ctrl + V) start a radial control: move the mouse to change the value, then release the key.
-- **Swap Colors** (Ctrl + X) swaps the primary and the secondary brush color.
-- **Color Picker** (`S`) picks a color from the image.
-- **Move**, **Rotate** and **Scale Stencil Texture** and the same entries for the mask texture change the stencil of the brush texture. They only show when **Mapping** is **Stencil**. The keys and the cage gizmo are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
-- **Reset Stencil Texture position** and **Reset Stencil Mask Texture position** put the stencil back to its start position.
+##### Brush Radius, Brush Strength and Texture Brush Angle
+
+Change the radius and the strength of the brush and the angle of the brush texture with a radial control. Move the mouse to set the value, then click to confirm.
+
+> **Tip:** Press **X** for the radius, **C** for the strength and **V** for the angle.
+
+##### Mask Texture Brush Angle
+
+Turns the texture of the Texture Mask panel with a radial control.
+
+> **Tip:** Press **Ctrl + V**.
+
+##### Swap Colors
+
+Swaps the primary and the secondary brush color.
+
+> **Tip:** Press **Ctrl + X**.
+
+##### Color Picker
+
+Picks a color from the image.
+
+> **Tip:** Press **S**.
+
+##### Stencil Texture entries
+
+**Move**, **Rotate** and **Scale Stencil Texture** and **Reset Stencil Texture position** only show when **Mapping** of the brush texture is **Stencil**. The same entries for the stencil mask texture show when **Mask Mapping** is **Stencil**. The Image Editor has its own stencil, apart from the one of the 3D View. The cage gizmo and the keys are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** to rotate it, **Shift** to scale it. For the mask stencil, **Shift + Ctrl + Alt** moves, **Ctrl + Alt** rotates, **Shift + Alt** scales.
 
 ### Mask Mode
 

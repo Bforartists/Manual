@@ -3031,11 +3031,13 @@ Note that the texture in the 3d space is just visible when you are with the mous
 
 Adjust the stencil size to fit to the image aspect ratio.
 
-#### Angle edit box
+#### Reset Transform
 
-![Angle edit box](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/angle-edit-box-2.png)
+Puts the stencil back to its start position, size and angle.
 
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+#### Rotation
+
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value. Older versions called this field Angle.
 
 #### Offset
 

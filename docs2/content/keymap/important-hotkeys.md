@@ -195,16 +195,16 @@ C = Brush Strength
 
 ```keymap-keys
 X = Brush Size
-C = Brush Angle
-V = Brush Strength
+V = Brush Angle
+C = Brush Strength
 ```
 
 
 | Action | Keys |
 | -------------- | ---- |
 | Brush Size | `X` |
-| Brush Angle | `C` |
-| Brush Strength | `V` |
+| Brush Angle | `V` |
+| Brush Strength | `C` |
 
 
 ### Texture Paint Mode with a Mesh object
@@ -213,7 +213,7 @@ V = Brush Strength
 X = Brush Size
 V = Brush Angle
 C = Brush Strength
-Ctrl + Alt + F = Radial Control Mask Angle
+Ctrl + V = Radial Control Mask Angle
 ```
 
 
@@ -222,7 +222,7 @@ Ctrl + Alt + F = Radial Control Mask Angle
 | Brush Size | `X` |
 | Brush Angle | `V` |
 | Brush Strength | `C` |
-| Radial Control Mask Angle | Ctrl + Alt + F |
+| Radial Control Mask Angle | Ctrl + V |
 
 
 ### Paint modes when working with a stencil map
