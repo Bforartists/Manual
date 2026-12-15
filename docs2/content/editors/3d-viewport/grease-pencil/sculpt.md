@@ -51,11 +51,11 @@ The brushes names are pretty self expanatory
 
 Pastes a copy of the strokes copied in Edit Mode at the mouse position with every click.
 
-You first need to copy some strokes. Switch to Edit Mode, select the strokes and copy them. Then switch back to Sculpt Mode, pick the Clone tool and click in the viewport. Every click pastes another copy of the copied strokes at the mouse position.
+You first need to copy some strokes. Switch to Edit Mode, select the strokes and copy them with **Grease Pencil › Copy** in the header or the right-click menu. Then switch back to Sculpt Mode, pick the Clone tool and click in the viewport. Every click pastes another copy of the copied strokes at the mouse position.
 
 > **Tip:** Copy the selected strokes in Edit Mode with **Ctrl+C**.
 
-Note that it clones the whole stroke, and not just the selected stroke geometry. The clone brush is more of a copy and paste stroke tool.
+> **Note:** Copy copies what is selected. In the Stroke select mode it copies whole strokes, in the Point and Segment select modes only the selected points. The Clone brush is more of a copy and paste tool than a sculpt brush.
 
 #### Annotate tools
 
