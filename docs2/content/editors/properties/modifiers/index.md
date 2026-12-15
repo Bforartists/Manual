@@ -118,7 +118,7 @@ You might want to disable a modifier temporarily. Or just see the effect in the 
 
 Note that not all modifiers have the same header content. Fluid modifiers for example doesn't even have a remove button. They get removed by removing the fluid simulation in the physics tab.
 
-Elements are explained from left to right.
+Elements are explained from left to right. The Remove button is the last one, after the header menu.
 
 #### Collapse panel
 
@@ -147,6 +147,16 @@ The name of the modifier. You can rename modifiers by clicking into the edit fie
 | Render | Display the modifier in the rendered result. |
 | Apply | This will apply the modifier, and it destructively change the mesh. **Note:** *If multiple objects have the same modifier with the same name, they will be applied to the selection. If you want to apply to only the Active object, press and hold Alt then click on the operator.* |
 
+
+#### Pin to Last
+
+![Pin to Last](/docs2/images/ui/properties/modifiers/pin-to-last.png)
+
+Keep the modifier at the end of the list. You can pin multiple modifiers at the end of the stack. The order of the pinned modifiers is set by the order that you pin the modifiers.
+
+#### Change Context
+
+Some modifiers cannot be removed from the modifiers stack directly. Like fluid modifiers. You need to remove the fluid simulation instead, in the physics tab. With the change context button you jump to the required tab where you can now remove the simulation.
 
 #### Header menu
 
@@ -187,19 +197,9 @@ Hair modifier. Shows the node groups prop in the modifier
 
 #### Remove
 
-Removes the modifier from the stack on all selected objects.
+The plain X at the right end of the header, after the dropdown, like in the constraint stacks. It removes the modifier from the stack on all selected objects. Physics modifiers like Cloth have no Remove button in the header.
 
 > **Note:** If multiple objects have the same modifier with the same name, they will be removed from the selection. If you want to remove from only the Active object, press and hold Alt then click on the operator.
-
-#### Pin to Last
-
-![Pin to Last](/docs2/images/ui/properties/modifiers/pin-to-last.png)
-
-Keep the modifier at the end of the list. You can pin multiple modifiers at the end of the stack. The order of the pinned modifiers is set by the order that you pin the modifiers.
-
-#### Change Context
-
-Some modifiers cannot be removed from the modifiers stack directly. Like fluid modifiers. You need to remove the fluid simulation instead, in the physics tab. With the change context button you jump to the required tab where you can now remove the simulation.
 
 #### Reorder
 
