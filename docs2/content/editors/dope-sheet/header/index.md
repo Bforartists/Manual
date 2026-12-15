@@ -137,6 +137,12 @@ Include channels from objects / bones that are not visible. This feature just wo
 
 Only display F-Curves and Drivers that have errors or are disabled.
 
+#### Minimal Grouping
+
+> **Note:** This button is experimental. It only shows when **Preferences > Experimental > New Animfilter** is on.
+
+Hides channel groups that hold only one channel. The channel then shows directly in the list, without its group above it. This makes lists with many single-channel groups shorter. The same button is in the Graph Editor and the NLA editor header.
+
 ## Filters - Dope Sheet Mode
 
 ![Filters - Dope Sheet Mode](/docs2/images/editors/dope-sheet/header/header-tools-and-options/filters-dope-sheet-mode.png)

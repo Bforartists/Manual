@@ -338,7 +338,7 @@ Maximum number of transmission bounces.
 
 #### Volume
 
-Maximum number of volume scattering bounces.
+Maximum number of volume scattering bounces. The default is 4. It used to be 0.
 
 #### Transparent
 

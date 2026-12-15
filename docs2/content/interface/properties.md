@@ -137,6 +137,8 @@ You can even mix units in the same expression. For example 1m, 3mm. Or do comple
 
 Units can be adjusted in the Properties Editor in the Scene tab in the Units panel.
 
+Some units do not depend on the scene: angles (degrees), time, camera values, wavelength, color temperature, frequency and decibel (dB) for audio. The unit scale of the scene does not change them. They also keep showing their unit when the unit system is **None**. Number fields for audio values can show decibel.
+
 Such units needs to be set in the scene settings. Metric or Imperial.
 
 #### Unit Names
@@ -215,6 +217,8 @@ Set handle type to Auto Clamped.
 ## Tree Lists
 
 Some lists show their items as a tree, with groups you can open and close. You find them for example in the **Grease Pencil layers**, the **Bone Collections** of an armature, **Light Linking** in the Object properties, and the socket list of a node group. Drag the grip at the bottom of the list to show more or fewer rows.
+
+> **Tip:** **Ctrl+click** the active item of a tree view, such as the Bone Collections list, to deselect it. Then no item is active.
 
 ### Filter Options
 
