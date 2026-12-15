@@ -8,7 +8,7 @@ path:
   - Render Properties Tab
   - Cycles
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.2.1 Editors - Properties Editor - Render Properties Tab - Cycles.odt
