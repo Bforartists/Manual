@@ -55,7 +55,7 @@ Shader AOVs (Arbitrary Output Variables) provide custom render passes for arbitr
 
 > **Tip:** The AOV Output node can be used in Material and World shader nodes.
 
-> **Note:** In EEVEE, light accumulation also works for AOV outputs. You can connect the result of a Light Accumulation node to an AOV Output, so the pass holds the lit result of your own per-light setup.
+> **Note:** In EEVEE, light accumulation also works for AOV outputs. You can connect the result of a [Light Accumulation](shader.md#light-accumulation) node to an AOV Output, so the pass holds the lit result of your own per-light setup.
 
 #### Inputs
 

@@ -488,7 +488,7 @@ Displays the current brush type (e.g., **Draw, **Blur, Average, Smear)
 
 #### Accumulate
 
-Accumulate stroke daubs on top of each other. With **Accumulate** off, the brush **Strength** is the limit for one stroke: going over the same spot again in the same stroke does not add more paint. With it on, every pass adds paint, so the spot gets stronger the more you go over it. This works in the experimental 3D Texture Paint.
+Accumulate stroke daubs on top of each other. With **Accumulate** off, the brush **Strength** is the limit for one stroke: going over the same spot again in the same stroke does not add more paint. With it on, every pass adds paint, so the spot gets stronger the more you go over it. This also works with the experimental 3D Texture Paint.
 
 #### Affect Alpha
 

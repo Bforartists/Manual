@@ -481,7 +481,7 @@ The output color format. Black and white (**BW**), black and white with alpha (*
 
 ###### Color
 
-The output color format. Black and white or rgb.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 #### Media Type Multilayer EXR
 
