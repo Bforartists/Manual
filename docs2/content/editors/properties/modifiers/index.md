@@ -118,7 +118,9 @@ You might want to disable a modifier temporarily. Or just see the effect in the 
 
 Note that not all modifiers have the same header content. Fluid modifiers for example doesn't even have a remove button. They get removed by removing the fluid simulation in the physics tab.
 
-Elements are explained from left to right. The Remove button is the last one, after the header menu.
+Elements are explained from left to right. The Remove button is the last button, after the header menu and just before the drag handle.
+
+> **Note:** Many pictures on the pages of the single modifiers were taken before the Remove button moved. There the X still sits between the pin and the header menu. The buttons work the same, only the X is now at the right end.
 
 #### Collapse panel
 
@@ -197,9 +199,9 @@ Hair modifier. Shows the node groups prop in the modifier
 
 #### Remove
 
-The plain X at the right end of the header, after the dropdown, like in the constraint stacks. It removes the modifier from the stack on all selected objects. Physics modifiers like Cloth have no Remove button in the header.
+Removes the modifier from the stack on all selected objects that have a modifier with the same name. It is the plain X at the right end of the header, after the header menu, like in the constraint stacks. Physics modifiers like Cloth have no Remove button in the header.
 
-> **Note:** If multiple objects have the same modifier with the same name, they will be removed from the selection. If you want to remove from only the Active object, press and hold Alt then click on the operator.
+> **Tip:** Hold **Alt** while you click the X to remove the modifier from the active object only.
 
 #### Reorder
 
