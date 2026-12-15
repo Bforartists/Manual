@@ -612,7 +612,7 @@ The stencil gets by default displayed down left. You have to position it where y
 
 ![Stencil cage in the Image Editor](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/stencil-gizmo.png)
 
-A cage gizmo sits on the stencil: drag the centre to move it, a corner or an edge to scale it, the handle above it to rotate it. Clicking inside the stencil still paints. The Image Editor in Paint mode has its own stencil position, size and angle. It does not change the stencil of the 3D View, and the other way round. The gizmo, the hotkeys and the cage are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
+A cage gizmo sits on the stencil: drag the center to move it, a corner or an edge to scale it, the handle above it to rotate it. Clicking inside the stencil still paints. The Image Editor in Paint mode has its own stencil position, size and angle. It does not change the stencil of the 3D View, and the other way round. The gizmo, the hotkeys and the cage are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
 
 ##### Image Aspect
 

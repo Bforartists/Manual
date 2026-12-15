@@ -908,7 +908,7 @@ With **Mapping** set to **Stencil**, the texture is not a brush tip. It hangs ab
 
 A cage with handles sits on the stencil. Drag it to change the stencil:
 
-- Drag the centre handle to move the stencil.
+- Drag the center handle to move the stencil.
 - Drag a corner or an edge to scale it.
 - Drag the handle above the cage to rotate it.
 
