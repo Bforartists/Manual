@@ -314,25 +314,31 @@ The opacity of the edges of the UV layer.
 
 Display existing metadata in the viewport.
 
-##### In Mask mode
+##### Mask Display
 
-![In Mask mode](/docs2/images/editors/image-editor/header/header-tools-and-options/in-mask-mode.png)
+![Mask Display](/docs2/images/editors/image-editor/header/header-tools-and-options/mask-display.png)
 
-##### Spline
+Display options for masks. Only in Mask mode, and only when a mask is selected. The Movie Clip Editor has the same section in its Overlays popover.
 
-###### Edge Display type
+###### Spline
 
-![Edge Display type](/docs2/images/editors/image-editor/header/header-tools-and-options/edge-display-type.png)
+![Edge Display Type](/docs2/images/editors/image-editor/header/header-tools-and-options/edge-display-type.png)
 
-How to display the spline.
+Display the spline of the mask. The drop down box next to it sets how the spline is drawn: outline, dash, black or white edges. Each style has an icon, drawn in the style it stands for.
 
-##### Overlay
+###### Overlay
 
-![Overlay](/docs2/images/editors/image-editor/header/header-tools-and-options/overlay.png)
+Display the mask as a filled overlay where a closed curve covers the image. The drop down box next to it sets the overlay mode.
 
-###### Alpha Channel
+**Alpha Channel** shows the alpha channel of the mask.
 
-Show the alpha channel of the mask.
+**Combined** combines the image with the mask.
+
+###### Blending Factor
+
+How strongly the mask is blended with the image. The slider only shows when the overlay mode is **Combined**, indented under the Overlay row.
+
+![Mask Display with the Alpha Channel overlay mode, no Blending Factor](/docs2/images/editors/image-editor/header/header-tools-and-options/mask-display-alpha-channel.png)
 
 ### Display Channels
 
@@ -363,30 +369,6 @@ Displays the green channel of the image.
 #### Blue
 
 Displays the blue channel of the image.
-
-### Mask Display
-
-![Mask Display](/docs2/images/editors/image-editor/header/header-tools-and-options/mask-display.png)
-
-In Mask mode and with a Render result. Adjust the display of the mask.
-
-#### Smooth
-
-Smoothens the outline of the mask curve.
-
-#### Overlay
-
-![Overlay](/docs2/images/editors/image-editor/header/header-tools-and-options/overlay-2.png)
-
-![Overlay](/docs2/images/editors/image-editor/header/header-tools-and-options/overlay-3.png)
-
-When it's a closed curve then this closed area gets displayed as filled where it covers the image. When you tick Overlay then the drop down box becomes active where you can choose the overlay method.
-
-#### Edge Display Type
-
-![Edge Display Type](/docs2/images/editors/image-editor/header/header-tools-and-options/edge-display-type-2.png)
-
-The mask curve can be displayed in different styles.
 
 ### Slot
 
