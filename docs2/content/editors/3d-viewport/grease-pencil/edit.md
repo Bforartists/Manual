@@ -265,6 +265,21 @@ Some snap operations shows a last operation panel, some not.
 | Offset | If the selection should snap as a whole, or if each individual element of the selection should snap. |
 | Rotation | If the selection should be rotated to match the cursor. |
 
+#### Snap Panel in the Tool Shelf
+
+![Snap Panel in the Tool Shelf](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-edit-mode/snap-panel.png)
+
+The **Snap** panel in the Object tab of the tool shelf has the same Grease Pencil snap entries as the Snap submenu, as icon buttons: Selection to Grid, Selection to Cursor, Selection to Cursor (Keep Offset), Cursor to Selected, Cursor to World Origin and Cursor to Grid. Hover a button to see its name.
+
+In Object Mode the panel shows the general snap entries again. Selection to Active and Cursor to Active do not work on strokes, so they are not in this panel.
+
+#### Snap Pie Menu
+
+![Snap Pie Menu](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-edit-mode/snap-pie-menu.png)
+
+The Snap pie menu has the same six Grease Pencil entries, with the same icons.
+
+> **Tip:** Press **Shift+E** with the mouse over the viewport to open the Snap pie menu.
 
 ### Active Layer
 
