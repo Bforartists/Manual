@@ -41,6 +41,12 @@ Grease Pencil › Edit Mode: every menu, tool, sidebar tab and context menu of t
 
 ![Transform submenu](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/transform-submenu.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Transforms the selected geometry into a sphere shape.

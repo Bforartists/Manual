@@ -1520,6 +1520,280 @@ There are lots of tools in this menu. And some content just shows with specific 
 
 The transform sub menu contains functionality for some kind of transformations.
 
+### Legacy
+
+![Transform > Legacy](/docs2/images/editors/3d-viewport/header/object-menu/transform-legacy.png)
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform of the selection, without a gizmo: move the mouse, then click to confirm. The same sub menu is in the Transform menu of Pose Mode and of the Edit Modes, see the links at the end of this section.
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
+#### Move
+
+Starts an interactive move. There is no gizmo, the selection follows the mouse until you click.
+
+##### Snapping
+
+Holding down Ctrl activates temporary global snapping.
+
+##### Precision movement
+
+When you hold down shift, then you will have a much slower but also much preciser movement.
+
+##### Header Values
+
+![Header Values](/docs2/images/editors/3d-viewport/header/navigation-menu/header-values.png)
+
+When you move your object then you will see some values in the header, which defines the current position of the object.
+
+The value m stands for the default metric system. Meters. You can change the units in the Properties editor in the Scene properties in the Units panel. When you choose kilometers here then you will see a km instead m.
+
+![Header Values](/docs2/images/editors/3d-viewport/header/navigation-menu/header-values-2.png)
+
+The value D stands for the distance of the current selected axis. This can also be two axis. Then you have two d values. The value in the brackets is then the direct distance to the starting point.
+
+These values are always relative to the starting point. You always start with zero, regardless of the real world position.
+
+##### Numerical Input
+
+When you move the object, and hold down the mouse and type in a value, like 20, then the movement will be performed by the value that you have typed in. In this case by 20 units in direction of the selected axis.
+
+##### Limit Axis
+
+![Limit Axis](/docs2/images/editors/3d-viewport/header/navigation-menu/limit-axis.png)
+
+![Limit Axis](/docs2/images/editors/3d-viewport/header/navigation-menu/header-values.png)
+
+When you want to move along a specific axis, then press X or Y or Z to limit the movement to this axis. You usually start in global orientation. But you can change this in the Orientation settings.
+
+By holding down the mouse button and pressing the X, Y or Z key twice you can toggle this to local. But also to other orientations. This depends in what orientation you start. With normal you can toggle that way between Normal and global.
+
+This can be combined with the numerical input. Type in X, type in X again to use the local space, type in 20 to move by 20 units in local orientation. Release the mouse to confirm.
+
+##### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/header/navigation-menu/orientation.png)
+
+The widget can have different orientations. The menu items should be self explaining.
+
+##### Adjust Last Operation - Move
+
+![Last Operator Move](/docs2/images/editors/3d-viewport/header/navigation-menu/last-operator-move.png)
+
+Change the settings of **Move** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+##### Move X, Y Z
+
+The position. Attention, the actual world orientation and rotation does not matter here. It always starts with a value of zero, and moves relative to this zero then. For the actual location values have a look in the sidebar in the transform panel.
+
+##### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/header/navigation-menu/orientation.png)
+
+The widget can have different orientations. The menu items should be self explaining.
+
+##### Mirror Editing
+
+Enables mirror editing.
+
+##### Proportional editing
+
+![Proportional editing](/docs2/images/editors/3d-viewport/header/navigation-menu/proportional-editing.png)
+
+Enables proportional editing. Activating proportional editing reveals further settings.
+
+###### Proportional Falloff
+
+Adjust the falloff methods.
+
+###### Proportional Size
+
+See and adjust the falloff radius.
+
+###### Connected
+
+The proportional falloff gets calculated for connected parts only.
+
+###### Projected(2D)
+
+The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
+
+#### Rotate
+
+Starts an interactive rotation. There is no gizmo, the selection rotates with the mouse until you click.
+
+##### Snapping
+
+![Snapping](/docs2/images/editors/3d-viewport/header/navigation-menu/snapping.png)
+
+Holding down Ctrl activates temporary global snapping. It snaps then by 5 degrees steps.
+
+When you use the white circle to rotate, then the widget also shows a division circle around the widget. This divisions shows even finer when you do precision rotation.
+
+##### Precision rotation
+
+When you hold down shift, then you will have a much slower but also much preciser rotation.
+
+##### Header Values
+
+![Header Values](/docs2/images/editors/3d-viewport/header/navigation-menu/header-values-3.png)
+
+When you rotate your object then you will see some values in the header, which defines the current rotation of the object. The rotation is shown in degrees.
+
+##### Numerical Input
+
+When you rotate the object, and hold down the mouse and type in a value, like 20, then the rotation will be performed by the value that you have typed in. In this case by 20 degree around the selected axis.
+
+##### Limit Axis
+
+![Limit Axis](/docs2/images/editors/3d-viewport/header/navigation-menu/limit-axis.png)
+
+![Limit Axis](/docs2/images/editors/3d-viewport/header/navigation-menu/limit-axis-2.png)
+
+When you want to rotate a specific axis, then press X or Y or Z to limit the rotation to this axis. You usually start in global orientation. But you can change this in the Orientation settings.
+
+By holding down the mouse button and pressing the X, Y or Z key twice you can toggle this to local. But also to other orientations. This depends in what orientation you start. With normal you can toggle that way between Normal and Global.
+
+This can be combined with the numerical input. Type in X, type in X again to use the local space, type in 20 to rotate by 20 degree. Release the mouse to confirm.
+
+##### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/header/navigation-menu/orientation.png)
+
+The 3d cursor can have different orientations. The menu items should be self explaining.
+
+##### Adjust Last Operation - Rotate
+
+![Last Operator Rotate](/docs2/images/editors/3d-viewport/header/navigation-menu/last-operator-rotate.png)
+
+Change the settings of **Rotate** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+
+| Entry | What it does |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Angle | The rotation. Attention, the actual world orientation and rotation does not matter here. It always starts with a value of zero, and rotates relative to this zero then. For the actual rotation values have a look in the sidebar in the transform panel. |
+| Axis | Which axis to rotate. |
+
+
+##### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/header/navigation-menu/orientation.png)
+
+The widget can have different orientations. The menu items should be self explaining.
+
+##### Mirror Editing
+
+Enables mirror editing.
+
+##### Proportional editing
+
+![Proportional editing](/docs2/images/editors/3d-viewport/header/navigation-menu/proportional-editing.png)
+
+Enables proportional editing. Activating proportional editing reveals further settings.
+
+###### Proportional Falloff
+
+Adjust the falloff methods.
+
+###### Proportional Size
+
+See and adjust the falloff radius.
+
+###### Connected
+
+The proportional falloff gets calculated for connected parts only.
+
+###### Projected(2D)
+
+The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
+
+#### Scale
+
+Starts an interactive scale. There is no gizmo, the selection scales with the mouse until you click.
+
+##### Snapping
+
+Holding down Ctrl activates temporary global snapping.
+
+##### Precision Scale
+
+When you hold down shift, then you will have a much slower but also much preciser scale.
+
+##### Header Values
+
+![Header Values](/docs2/images/editors/3d-viewport/header/navigation-menu/header-values-4.png)
+
+When you scale your object then you will see some values in the header, which defines the current scale of the object.
+
+These values are always relative to the starting point. You always start with 1, regardless of the real world scale.
+
+##### Numerical Input
+
+When you scale the object, and hold down the mouse and type in a value, like 20, then the scale will be performed by the value that you have typed in. In this case by factor 20 along the selected axis.
+
+##### Limit Axis
+
+![Limit Axis](/docs2/images/editors/3d-viewport/header/navigation-menu/limit-axis.png)
+
+![Limit Axis](/docs2/images/editors/3d-viewport/header/navigation-menu/limit-axis-2.png)
+
+When you want to scale a specific axis, then press X or Y or Z to limit the scale to this axis. You usually start in global orientation. But you can change this in the Orientation settings.
+
+By holding down the mouse button and pressing the X, Y or Z key twice you can toggle this to local. But also to other orientations. This depends in what orientation you start. With normal you can toggle that way between Normal and Global.
+
+This can be combined with the numerical input. Hold down mouse, type in X, type in X again to use the local space, type in 20 to scale by 20 units. Release the mouse to confirm.
+
+##### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/header/navigation-menu/orientation.png)
+
+The 3d cursor can have different orientations. The menu items should be self explaining.
+
+##### Adjust Last Operation - Resize
+
+![Last Operator Resize](/docs2/images/editors/3d-viewport/header/navigation-menu/last-operator-resize.png)
+
+Change the settings of **Resize** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+
+| Entry | What it does |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Angle | The rotation. Attention, the actual world orientation and rotation does not matter here. It always starts with a value of zero, and rotates relative to this zero then. For the actual rotation values have a look in the sidebar in the transform panel. |
+| Axis | Which axis to rotate. |
+
+
+##### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/header/navigation-menu/orientation.png)
+
+The widget can have different orientations. The menu items should be self explaining.
+
+##### Mirror Editing
+
+Enables mirror editing.
+
+##### Proportional editing
+
+![Proportional editing](/docs2/images/editors/3d-viewport/header/navigation-menu/proportional-editing.png)
+
+Enables proportional editing. Activating proportional editing reveals further settings.
+
+###### Proportional Falloff
+
+Adjust the falloff methods.
+
+###### Proportional Size
+
+See and adjust the falloff radius.
+
+###### Connected
+
+The proportional falloff gets calculated for connected parts only.
+
+###### Projected(2D)
+
+The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
+
 ### To Sphere
 
 Shapes a selection of objects into the shape of a sphere. The calculation happens with the object origins.

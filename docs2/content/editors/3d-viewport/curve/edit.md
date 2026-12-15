@@ -45,6 +45,12 @@ The curve menu just exists for curve objects.
 
 ![Transform](/docs2/images/editors/3d-viewport/header/curve-edit-mode-curve-menu/transform.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Shapes a selection of objects into the shape of a sphere. The calculation happens with the object origins.
@@ -754,6 +760,12 @@ Greyed out menu items are not available for surface objects. They are meant for 
 ### Transform
 
 ![Transform](/docs2/images/editors/3d-viewport/header/surface-edit-mode-surface-menu/transform.png)
+
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
 
 #### To Sphere
 

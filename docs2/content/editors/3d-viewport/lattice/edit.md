@@ -39,6 +39,12 @@ The added objects in edit mode becomes part of the current object geometry.
 
 ![Transform submenu](/docs2/images/editors/3d-viewport/header/lattice-edit-mode-lattice-menu/transform-submenu.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Shapes a selection of objects into the shape of a sphere. The calculation happens with the object origins.
