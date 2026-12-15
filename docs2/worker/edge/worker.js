@@ -23,8 +23,9 @@ function config(env) {
   const files = env.FILES_HOST || "img.bforartists.co";
   const prefixes = String(env.SITE_PREFIXES || "").split(",").map((s) => s.trim()).filter(Boolean);
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  // https://cdn.prod.website-files.com/<prefix>/  (also protocol-relative //cdn... and \/ escaped in JSON)
-  const find = new RegExp(`(https?:)?(\\\\?/\\\\?/)${esc(origin)}(\\\\?/)(${prefixes.map(esc).join("|")})(?=\\\\?/)`, "g");
+  // https://cdn.prod.website-files.com/<prefix>/  (also protocol-relative //cdn..., \/ escaped in JSON, and
+  // <prefix>%2F… as Webflow writes the addresses of registered custom scripts)
+  const find = new RegExp(`(https?:)?(\\\\?/\\\\?/)${esc(origin)}(\\\\?/)(${prefixes.map(esc).join("|")})(?=\\\\?/|%2[Ff])`, "g");
   return { origin, files, prefixes: new Set(prefixes), find };
 }
 
@@ -85,6 +86,9 @@ async function page(request, env, cfg) {
     .transform(res);
   const headers = new Headers(out.headers);
   headers.set("x-bfa-edge", "page");
+  // Preload hints (Link header, also used for Cloudflare Early Hints) point to the CSS: change them too.
+  const link = headers.get("link");
+  if (link) headers.set("link", rewriteText(link, cfg));
   return new Response(out.body, { status: out.status, statusText: out.statusText, headers });
 }
 
@@ -104,7 +108,7 @@ function fileHeaders(type, source, etag) {
 async function file(request, env, ctx, cfg) {
   const url = new URL(request.url);
   if (request.method !== "GET" && request.method !== "HEAD") return new Response("GET only", { status: 405 });
-  const prefix = url.pathname.split("/")[1];
+  const prefix = url.pathname.slice(1).split(/\/|%2F/i)[0];
   if (!cfg.prefixes.has(prefix)) return new Response("Not found", { status: 404 });
 
   const originUrl = `https://${cfg.origin}${url.pathname}`;
@@ -120,7 +124,11 @@ async function file(request, env, ctx, cfg) {
 
   // 1. Cloudflare cache in this data centre
   const hit = await cache.match(cacheKey);
-  if (hit) return head(hit);
+  if (hit) {
+    const h = new Headers(hit.headers);
+    h.set("x-bfa-edge", "cache"); // so a test can tell cache, R2 and Webflow apart
+    return head(new Response(hit.body, { status: hit.status, headers: h }));
+  }
 
   // 2. Our saved copy in R2
   if (env.FILES) {
