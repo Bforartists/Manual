@@ -205,6 +205,10 @@ The selected tree becomes active for the strip and is used to process its image 
 
 Dropdown to select or create a node group. Selecting a tree activates it for the current strip. You can also force save, add and duplicate a new tree or remove current tree from the modifier.
 
+##### Open Node Editor
+
+The button at the right end of the node tree selector. It opens the Compositor with this node tree, so you can edit the nodes without leaving the Sequencer. See [Data-Block Selector](../../interface/properties.md#open-node-editor).
+
 ##### Mask Input
 
 Optional section for applying the node tree selectively.   Supports both Strip and Mask modes, with time alignment options.
