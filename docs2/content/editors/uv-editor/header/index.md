@@ -1204,7 +1204,7 @@ The UV header menu contains all the UV related operators in the UV Editor.
 
 ![Legacy](/docs2/images/editors/uv-editor/header/uv-menu/legacy.png)
 
-#### UV Rip Move
+#### Rip UVs and Move
 
 This “cuts” the selection from the island so you can then move it. This can also be accessed by the modal operator in the tool shelf.
 

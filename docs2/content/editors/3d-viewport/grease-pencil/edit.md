@@ -381,50 +381,6 @@ Change the settings of **Paste Strokes** right after you use it, in the Adjust L
 
 Choose between the paste methods again.
 
-#### Dissolve
-
-![Dissolve](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/dissolve.png)
-
-Dissolve is a union operation. Two edges becomes one edge by removing the vertice in between.
-
-##### Dissolve
-
-Dissolves the selection.
-
-##### Dissolve Between
-
-Dissolves the vertices between the selected vertices.
-
-##### Dissolve Unselect
-
-Dissolves the vertices that are not selected.
-
-###### Adjust Last Operation - Dissolve
-
-![Last Operator Dissolve](/docs2/images/editors/3d-viewport/context-menus/grease-pencil-object-edit-mode-point-context-menu/last-operator-dissolve.png)
-
-Change the settings of **Dissolve** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-###### Type
-
-Choose how you want to dissolve.
-
-#### Delete
-
-![Delete](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/delete.png)
-
-##### Delete
-
-Delete selected stroke points.
-
-##### Delete Active Key frame(Active Layer)
-
-Deletes the active key frame in the current active layer.
-
-##### Delete Active Key frame(All Layers)
-
-Deletes the active key frame in all layers.
-
 #### Cleanup sub menu
 
 ![Cleanup sub menu](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/cleanup-sub-menu.png)
@@ -588,6 +544,50 @@ Choose what goes into the new object.
 - **Selection**: Separates the selected points or strokes.
 - **By Material**: Separates each material into its own object.
 - **By Layer**: Separates each layer into its own object.
+
+#### Dissolve
+
+![Dissolve](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/dissolve.png)
+
+Dissolve is a union operation. Two edges becomes one edge by removing the vertice in between.
+
+##### Dissolve
+
+Dissolves the selection.
+
+##### Dissolve Between
+
+Dissolves the vertices between the selected vertices.
+
+##### Dissolve Unselect
+
+Dissolves the vertices that are not selected.
+
+###### Adjust Last Operation - Dissolve
+
+![Last Operator Dissolve](/docs2/images/editors/3d-viewport/context-menus/grease-pencil-object-edit-mode-point-context-menu/last-operator-dissolve.png)
+
+Change the settings of **Dissolve** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+###### Type
+
+Choose how you want to dissolve.
+
+#### Delete
+
+![Delete](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/delete.png)
+
+##### Delete
+
+Delete selected stroke points.
+
+##### Delete Active Key frame(Active Layer)
+
+Deletes the active key frame in the current active layer.
+
+##### Delete Active Key frame(All Layers)
+
+Deletes the active key frame in all layers.
 
 ## Point menu
 

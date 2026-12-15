@@ -1094,23 +1094,6 @@ Some snap operations shows a last operation panel, some not.
 
 ### Operators
 
-#### Spin
-
-Extrude selected boundary row around the pivot point and the current view axis.
-
-##### Adjust Last Operation - Spin
-
-![Last Operator Spin](/docs2/images/editors/3d-viewport/header/surface-edit-mode-surface-menu/last-operator-spin.png)
-
-Change the settings of **Spin** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-
-| Entry | What it does |
-| ------ | ------------------------------ |
-| Center | The center of the spin. |
-| Axis | The axis in global view space. |
-
-
 #### Duplicate
 
 Duplicates the current selection. This can be a single control point or a whole curve.
@@ -1136,8 +1119,29 @@ Choose the orientation.
 - **Mirror Editing**: Enable Mirror Editing.
 - **Proportional editing**: Enables proportional editing. Activating proportional editing reveals further settings. · **Proportional Falloff**: Adjust the falloff methods. · **Proportional Size**: See and adjust the falloff radius. · **Connected**: The proportional falloff gets calculated for connected parts only. · **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
 
-- **Split**: Splits the curve at the selected control point(s). You need to select two control points to select the segment between it.
-- **Separate**: Separates the selected control points, and creates a new curve object out of it. You need to select two control points to select the segment between it.
+#### Spin
+
+Extrude selected boundary row around the pivot point and the current view axis.
+
+##### Adjust Last Operation - Spin
+
+![Last Operator Spin](/docs2/images/editors/3d-viewport/header/surface-edit-mode-surface-menu/last-operator-spin.png)
+
+Change the settings of **Spin** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+
+| Entry | What it does |
+| ------ | ------------------------------ |
+| Center | The center of the spin. |
+| Axis | The axis in global view space. |
+
+#### Split
+
+Splits the curve at the selected control point(s). You need to select two control points to select the segment between it.
+
+#### Separate
+
+Separates the selected control points, and creates a new curve object out of it. You need to select two control points to select the segment between it.
 
 #### Toggle Cyclic
 
@@ -1744,9 +1748,7 @@ The proportional falloff gets calculated in the screen space. Depth doesn't play
 
 ### Curve context menus
 
-![Curve context menus](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/curve-context-menus.jpg)
-
-![Curve context menus](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/curve-context-menus-2.jpg)
+![Curve context menus](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/curve-context-menus.png)
 
 Call this menu with double right click in the 3D viewport. You need to be in Edit mode with a Curve or a Surface object.
 
@@ -2065,31 +2067,6 @@ Sets the curve’s Weight for the selected control point to the specified value.
 
 Sets the curve radius for the selected curve point to the specified value.
 
-#### Split
-
-Splits the curve at the selected control point(s). You need to select two control points to select the segment between it.
-
-#### Decimate Curve
-
-Decimates the currently selected geometry. It starts with a Ratio of 1. Which means no decimation. The lower the ratio the more decimation you will get.
-
-##### Adjust Last Operation - Decimate Curve
-
-Change the settings of **Decimate Curve** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-![Adjust Last Operation - Decimate Curve](/docs2/images/editors/3d-viewport/transform/adjust-last-operation-decimate-curve.png)
-
-###### Ratio
-
-![Ratio](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/ratio.png)
-
-Adjust the strength of decimation.
-
-- **Separate**: Separates the selected control points, and creates a new curve object out of it. You need to select two control points to select the segment between it.
-- **Dissolve Vertices**: Dissolves the selected vertices. When removing vertices in between then the curve stays intact and connected.
-- **Delete Segment**: Removes the segment between the selected vertices.
-- **Delete Point**: Dissolves the selected vertices. When removing vertices in between then the curve stays intact and connected.
-
 #### Show/Hide
 
 ![Show/Hide](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-edge-context-menu/show-hide.png)
@@ -2117,3 +2094,39 @@ Hides the not selected geometry.
 ##### Hide Unselected
 
 Hides the not selected geometry. The selected geometry stays visible.
+
+#### Separate
+
+Separates the selected control points, and creates a new curve object out of it. You need to select two control points to select the segment between it.
+
+#### Split
+
+Splits the curve at the selected control point(s). You need to select two control points to select the segment between it.
+
+#### Decimate Curve
+
+Decimates the currently selected geometry. It starts with a Ratio of 1. Which means no decimation. The lower the ratio the more decimation you will get.
+
+##### Adjust Last Operation - Decimate Curve
+
+Change the settings of **Decimate Curve** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+![Adjust Last Operation - Decimate Curve](/docs2/images/editors/3d-viewport/transform/adjust-last-operation-decimate-curve.png)
+
+###### Ratio
+
+![Ratio](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/ratio.png)
+
+Adjust the strength of decimation.
+
+#### Dissolve Vertices
+
+Dissolves the selected vertices. When removing vertices in between then the curve stays intact and connected.
+
+#### Delete Vertices
+
+Deletes the selected vertices.
+
+#### Delete Segment
+
+Removes the segment between the selected vertices.

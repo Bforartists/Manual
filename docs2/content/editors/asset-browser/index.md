@@ -604,16 +604,16 @@ Generates a preview icon from the content. Note that this will reset the custom 
 
 Creates a preview for the currently active object.
 
+#### Capture Screenshot Preview
+
+Allows the user to create a new preview by selecting any region,  
+the user interface fades with a crosshair cursor, simply click and drag.
+
 #### Remove Preview
 
 ![Remove Preview](/docs2/images/editors/asset-browser/remove-preview.png)
 
 Removes the current preview for the selected asset.
-
-#### Capture Screenshot Preview
-
-Allows the user to create a new preview by selecting any region,  
-the user interface fades with a crosshair cursor, simply click and drag.
 
 ### Tags Panel
 

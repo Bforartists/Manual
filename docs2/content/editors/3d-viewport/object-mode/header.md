@@ -3550,10 +3550,6 @@ Add Active adds a rigid body to the selected object. The type of this rigid body
 
 The rigid body type is a drop-down box choose if the type of the rigid body is active or passive.
 
-### Remove
-
-Remove simply removes the rigid body from the current object.
-
 ### Change shape
 
 ![Change shape](/docs2/images/editors/3d-viewport/header/object-menu/change-shape.png)
@@ -3586,6 +3582,10 @@ Change the settings of **Calculate Mass** right after you use it, in the Adjust 
 | Material Preset | Material Preset is a pop-up menu choose the type of preset again. |
 | Density | Set a custom density for the material preset. |
 
+
+### Remove
+
+Remove simply removes the rigid body from the current object.
 
 ## Quick Effects
 

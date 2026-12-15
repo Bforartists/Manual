@@ -343,6 +343,12 @@ Change the settings of **Set Spline Type** right after you use it, in the Adjust
 | Type | Type is a drop-down box . Choose the spline type |
 | Handles | Use Handles when converting Bezier curves into polygons. |
 
+#### Toggle Cyclic
+
+![Toggle Cyclic](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/toggle-cyclic.png)
+
+Toggle Cyclic closes or opens the curve.
+
 #### Set Attribute
 
 Set values of the attibute for selected elements. The selected geometry will be set to the chosen vector 3 value.
@@ -356,12 +362,6 @@ Change the settings of **Set Attribute** right after you use it, in the Adjust L
 ###### Position
 
 The vector 3 values.
-
-#### Toggle Cyclic
-
-![Toggle Cyclic](/docs2/images/editors/3d-viewport/context-menus/curve-surface-object-edit-mode-curve-context-menus/toggle-cyclic.png)
-
-Toggle Cyclic closes or opens the curve.
 
 ## Segments menu
 

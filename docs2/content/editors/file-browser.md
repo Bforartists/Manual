@@ -203,6 +203,24 @@ Add your own bookmarks. A direct bookmark towards the Downloads folder for examp
 
 ![Bookmarks](/docs2/images/editors/file-browser/bookmarks-2.png)
 
+#### Bookmarks Specials
+
+![Bookmarks Specials](/docs2/images/editors/file-browser/bookmarks-specials-menu.png)
+
+The arrow below the plus and minus buttons opens the Bookmarks Specials menu.
+
+##### Move to Top
+
+Moves the selected bookmark to the top of the list.
+
+##### Move to Bottom
+
+Moves the selected bookmark to the bottom of the list.
+
+##### Delete Invalid Bookmarks
+
+Removes all bookmarks that point to folders which no longer exist.
+
 ### Recent
 
 ![Recent](/docs2/images/editors/file-browser/recent.png)

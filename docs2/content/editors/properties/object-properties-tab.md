@@ -215,10 +215,6 @@ This deletes the collection from the object. Note that the collection still exis
 
 ![Collections Menu](/docs2/images/editors/properties/object-properties-tab/collections-menu.png)
 
-##### Delete
-
-This deletes the collection from the object. Note that the collection still exists.
-
 ##### Select Objects in Collection
 
 Selects all objects in the collection.
@@ -226,6 +222,10 @@ Selects all objects in the collection.
 ##### Set Offset From Cursor
 
 Set offset used for collection instance based on cursor position. Normally the offset is based at the center of the world when instancing, at 0/0/0. When you choose Set Offset From Cursor then this offset is set form the cursor position instead of the world center.
+
+##### Delete
+
+This deletes the collection from the object. Note that the collection still exists.
 
 #### Offset
 
