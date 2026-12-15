@@ -1197,7 +1197,7 @@ Adds one sound strip for every audio track of the file.
 
 ###### Single Track
 
-Adds only one audio track. The **Track Index** field appears and sets which track it is. The first track is 0. The strip keeps this index, see Track Index in the Strip tab of the sidebar.
+Adds only one audio track. The **Audio Track Index** field appears and sets which track it is. The first track is 0. The sound strip keeps this index as its [Track Index](../sidebar/index.md#track-index) in the Strip tab of the sidebar.
 
 ##### Use Movie Frame rate
 

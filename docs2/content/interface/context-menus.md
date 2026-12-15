@@ -35,6 +35,8 @@ Right-click an empty part of a header to show or hide the header, footer, tool s
 
 ![Context menu of the sidebar tabs](/docs2/images/ui/interface/context-menu-sidebar-tabs.png)
 
-Right-click one of the tabs of a sidebar or tool shelf to get the menu of that region. It has **Search**, **Reset Panel Zoom**, **Flip Region to Left** (or Right) and **Compact Tabs**. After a separator, the last entry flips the region to the other side of the editor again.
+Right-click one of the tabs of a sidebar or tool shelf to get the menu of that region. It has **Search**, **Reset Panel Zoom**, **Flip Region to Left** (or Right) and **Compact Tabs**. **Flip Region** moves the region to the other side of the editor.
 
-Right-click a button inside a sidebar or tool shelf and the button menu ends with **Flip Region**. With **Developer Extras** turned on in the Preferences, **Edit Source** comes after it, as the very last entry.
+> **Note:** The menu currently shows the flip entry twice. **Flip to Left** (or Right) at the end does the same as **Flip Region to Left**.
+
+Right-click a button inside a sidebar or tool shelf and the button menu also has **Flip to Left** (or Right), followed by **Reset Panel Zoom**. With **Developer Extras** turned on in the Preferences, **Edit Source** is the very last entry.

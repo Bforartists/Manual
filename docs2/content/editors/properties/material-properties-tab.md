@@ -533,7 +533,7 @@ Choose **Linear** for colors that run in a straight line, or **Radial** for colo
 
 **Base Color** is the base color of the fill. **Blend** is a slider that mixes the gradient with this base color.
 
-On the color ramp, click **+** to add a color stop and **–** to remove one. Drag the stops along the bar, and pick a stop to set its color.
+On the color ramp, click **+** to add a color stop and **–** to remove one. Drag the stops along the bar, and pick a stop to set its color. Double click a stop to open its color picker.
 
 **Location**, **Rotation** and **Scale** move, turn and stretch the gradient on the fill. Rotation only matters for Linear, since a radial gradient looks the same at any angle. **Holdout** turns the fill into a mask that removes the color underneath it.
 

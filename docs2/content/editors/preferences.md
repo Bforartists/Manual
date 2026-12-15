@@ -775,7 +775,7 @@ Eyedropper allows you to pick a color from the gradient.
 
 ![Tools Menu](/docs2/images/editors/preferences/tools-menu-4.png)
 
-In the **Color Ramp element** you will see the color ramp with the single color stops.
+In the **Color Ramp element** you will see the color ramp with the single color stops. Double click a color stop to open its color picker.
 
 ![Tools Menu](/docs2/images/editors/preferences/tools-menu-5.png)
 
@@ -2537,7 +2537,7 @@ This panel just shows when you turn on the Developer Extras in the Interface tab
 
 Here you may find some experimental settings from the Blender development. We will not cover them here. They change very quick. Use at own risk!
 
-Each setting has a link to the Blender discussion about it. A few of them change the interface in a way that is worth knowing:
+Each setting has a button that opens its Blender task or project page. A few of them change the interface in a way that is worth knowing:
 
 #### Use New Data-Block ID Selector
 
@@ -2545,7 +2545,7 @@ Replaces the row of quick buttons next to a data-block selector (single user, fa
 
 #### New Animfilter
 
-Turns on the new animation channel filtering. The Dope Sheet header gets a **Minimal Grouping** button then. See the [Dope Sheet](dope-sheet/index.md).
+Turns on the new animation channel filtering. The Dope Sheet, Graph Editor and NLA headers get a **Minimal Grouping** button then. See the [Dope Sheet header](dope-sheet/header/index.md).
 
 #### Dynamic Overrides
 

@@ -2134,10 +2134,6 @@ What data to export. The menu items should be self explaining.
 
 —
 
-###### GPU Instances
-
-—
-
 ###### Flatten Object Hierarchy
 
 —
@@ -2147,6 +2143,12 @@ What data to export. The menu items should be self explaining.
 —
 
 ##### Scene Graph Extensions sub panel
+
+This sub panel sits inside the Scene Graph sub panel.
+
+###### GPU Instances
+
+Exports instances with the `EXT_mesh_gpu_instancing` extension. It only works for objects that are children of the same Empty, and some materials can get lost.
 
 ###### KHR Node Visibility
 
