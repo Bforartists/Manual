@@ -195,16 +195,16 @@ C = Brush Strength
 
 ```keymap-keys
 X = Brush Size
-C = Brush Angle
-V = Brush Strength
+V = Brush Angle
+C = Brush Strength
 ```
 
 
 | Action | Keys |
 | -------------- | ---- |
 | Brush Size | `X` |
-| Brush Angle | `C` |
-| Brush Strength | `V` |
+| Brush Angle | `V` |
+| Brush Strength | `C` |
 
 
 ### Texture Paint Mode with a Mesh object
@@ -213,7 +213,7 @@ V = Brush Strength
 X = Brush Size
 V = Brush Angle
 C = Brush Strength
-Ctrl + Alt + F = Radial Control Mask Angle
+Ctrl + V = Radial Control Mask Angle
 ```
 
 
@@ -222,7 +222,7 @@ Ctrl + Alt + F = Radial Control Mask Angle
 | Brush Size | `X` |
 | Brush Angle | `V` |
 | Brush Strength | `C` |
-| Radial Control Mask Angle | Ctrl + Alt + F |
+| Radial Control Mask Angle | Ctrl + V |
 
 
 ### Paint modes when working with a stencil map
@@ -230,10 +230,10 @@ Ctrl + Alt + F = Radial Control Mask Angle
 ```keymap-keys
 Alt + RMB = Move stencil Texture
 Shift + Ctrl + Alt + RMB = Move secondary stencil Texture
-Shift + RMB = Rotate stencil Texture
-Shift + Alt + RMB = Rotate secondary stencil Texture
-Ctrl + RMB = Scale stencil Texture
-Ctrl + Alt + RMB = Scale secondary stencil Texture
+Ctrl + RMB = Rotate stencil Texture
+Ctrl + Alt + RMB = Rotate secondary stencil Texture
+Shift + RMB = Scale stencil Texture
+Shift + Alt + RMB = Scale secondary stencil Texture
 ```
 
 
@@ -241,10 +241,10 @@ Ctrl + Alt + RMB = Scale secondary stencil Texture
 | -------------------------------- | ------------------------ |
 | Move stencil Texture | Alt + RMB |
 | Move secondary stencil Texture | Shift + Ctrl + Alt + RMB |
-| Rotate stencil Texture | Shift + RMB |
-| Rotate secondary stencil Texture | Shift + Alt + RMB |
-| Scale stencil Texture | Ctrl + RMB |
-| Scale secondary stencil Texture | Ctrl + Alt + RMB |
+| Rotate stencil Texture | Ctrl + RMB |
+| Rotate secondary stencil Texture | Ctrl + Alt + RMB |
+| Scale stencil Texture | Shift + RMB |
+| Scale secondary stencil Texture | Shift + Alt + RMB |
 
 
 ## Global keys
