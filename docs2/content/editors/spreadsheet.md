@@ -8,7 +8,7 @@ path:
   - Editors
   - Spreadsheet
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 29 Editors - Spreadsheet.odt
