@@ -44,9 +44,9 @@ Adds an empty effect with a node group selector, so you can pick a node group of
 
 ## Scene effects
 
-![Two scene effects: the default Scene Effect with its node group selector, and Vignette with its inputs](/docs2/images/editors/properties/compositor-properties-tab/compositor-tab-effects.png)
+![Two scene effects: the default Scene Effect with its node group selector, and Night Vision with its inputs](/docs2/images/editors/properties/compositor-properties-tab/compositor-tab-effects.png)
 
-Each effect is a panel in the stack. Its header holds the buttons, and the panel shows the **inputs** of the node group as properties, like the Geometry Nodes modifier does. The **Open Scene Effect Compositor Editor** button at the end of the node group selector opens the node group in the Compositor. In the picture, the Vignette effect shows its Amount and Softness inputs. Inputs that the node group doesn't use with the current settings are hidden or greyed out.
+Each effect is a panel in the stack. Its header holds the buttons, and the panel shows the **inputs** of the node group as properties, like the Geometry Nodes modifier does. The **Open Scene Effect Compositor Editor** button at the end of the node group selector opens the node group in the Compositor. In the picture, the Night Vision effect shows its inputs, such as Tint, Animation Speed and Exposure, and the checkboxes that turn its parts on and off. Inputs that the node group doesn't use with the current settings are hidden or greyed out.
 
 ### Header
 

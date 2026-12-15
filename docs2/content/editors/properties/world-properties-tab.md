@@ -58,6 +58,8 @@ Create a new world file. · **Remove**: Note that this just sets the World file 
 
 #### Open Shader Editor
 
+![Open Shader Editor button](/docs2/images/ui/interface/controls/open-node-editor-button.png)
+
 The button with the node tree icon at the right end of the world selector. It opens a Shader Editor window with the nodes of the active world. Use it to edit the world nodes without switching to the Shading workspace. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 ## Viewport Display - Cycles, Workbench
