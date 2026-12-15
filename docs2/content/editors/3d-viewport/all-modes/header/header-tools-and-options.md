@@ -202,6 +202,44 @@ You can see, select and edit all key points of the particle paths.
 
 You can only see, select and edit the tip of the particles. This includes the brushes. The comb brush is a special case here. The other pat key points bends of course still in this mode. But affected by the brush is just the tip key.
 
+# Mesh Object - Edit Mode Tool Settings
+
+![Tool Settings bar](/docs2/images/editors/3d-viewport/header/header-tools-and-options/mesh-edit-tool-settings-bar.png)
+
+In Mesh Edit Mode the tool settings bar above the header has the Mirror toggles, the Auto Merge toggle and the Options popover. Show or hide the bar in the [View menu](view-menu.md#tool-settings). Mirror and Auto Merge each have their own dropdown arrow with their extra settings.
+
+## Mirror
+
+The three buttons **X**, **Y** and **Z** turn on mirror editing on the matching local axis: what you do to one side of the mesh is done to the other side too. The dropdown arrow next to them opens the extra setting.
+
+### Topology Mirror
+
+![Mirror dropdown](/docs2/images/editors/3d-viewport/header/header-tools-and-options/mesh-edit-mirror-dropdown.png)
+
+Finds the mirrored vertices by the topology of the mesh instead of by their position. Use it when both sides have the same, unique topology but the vertices are not exactly symmetrical. It is greyed out while no axis is on.
+
+## Auto Merge
+
+The toggle merges vertices that you move onto the same place as other vertices. The dropdown arrow next to it opens the extra settings. They are greyed out while Auto Merge is off.
+
+### Split Edges & Faces
+
+![Auto Merge dropdown](/docs2/images/editors/3d-viewport/header/header-tools-and-options/mesh-edit-auto-merge-dropdown.png)
+
+Splits edges and faces automatically while Auto Merge is on. Where the moved edges cross other edges, new vertices are made and the edges and faces are split there, so the parts connect.
+
+### Threshold
+
+How close vertices have to be to get merged.
+
+## Options
+
+![Options popover](/docs2/images/editors/3d-viewport/header/header-tools-and-options/mesh-edit-options-popover.png)
+
+The Options popover no longer repeats Mirror and Auto Merge, they have their dropdowns in the bar. It holds the **Correct Face Attributes** checkbox (Transform) and **Live Unwrap** (UVs).
+
+> **Note:** The Options panel in the sidebar Tool tab still has Mirror and Auto Merge, so they stay reachable while the tool settings are hidden. See [Mesh Edit Mode sidebar](../../mesh/edit/sidebar.md).
+
 # Grease Pencil Sub Modes
 
 The different modes can have some sub modes. For example different selection methods in mesh edit mode. Or a mask mode for texture painting. The sub mode settings can be found right from the Modes drop down box.
