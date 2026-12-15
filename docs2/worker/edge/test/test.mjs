@@ -50,7 +50,7 @@ const PAGE = `<html><head><link href="${CDN}/${S}/css/bforartists.webflow.shared
 globalThis.fetch = async (input, init) => {
   const url = typeof input === "string" ? input : input.url;
   originCalls.push(url);
-  if (url.startsWith("https://www.bforartists.co/")) return new Response(url.endsWith(".xml") ? "<xml/>" : PAGE, { headers: { "content-type": url.endsWith(".xml") ? "application/xml" : "text/html; charset=utf-8", link: `<${CDN}/${S}/css/site.css>; rel=preload; as=style` } });
+  if (url.startsWith("https://www.bforartists.co/")) return new Response(url.endsWith(".xml") ? "<xml/>" : PAGE, { headers: { "content-type": url.endsWith(".xml") ? "application/xml" : "text/html; charset=utf-8", link: `<${CDN}/${S}/css/site.css>; rel=preload; as=style; integrity="sha384-abc"; crossorigin, <https://fonts.example/x.css>; rel=preload; integrity="sha384-keep"` } });
   if (url.includes("/missing.png")) return new Response("nope", { status: 404 });
   if (url.endsWith(".css")) return new Response(`@font-face{src:url('${CDN}/${S}/font.woff2')}.a{background:url(${CDN}/${C}/b.webp)}`, { headers: { "content-type": "text/css", etag: '"e1"' } });
   if (url.startsWith(CDN)) return new Response(new Uint8Array([1, 2, 3, 4]), { headers: { "content-type": "image/webp" } });
@@ -76,7 +76,7 @@ assert.ok(html.includes("https://example.com/x.png"));
 assert.ok(!html.includes("integrity="), "integrity removed on rewritten css/js");
 assert.ok(html.includes(`content="https://img.bforartists.co/${C}/og.webp"`));
 assert.ok(html.includes(`src="https://img.bforartists.co/${S}%2F689e%2F6ac8%2Fbfa_prefs-1.0.0.js"`), "custom script with %2F");
-assert.equal(r.headers.get("link"), `<https://img.bforartists.co/${S}/css/site.css>; rel=preload; as=style`, "Link header");
+assert.equal(r.headers.get("link"), `<https://img.bforartists.co/${S}/css/site.css>; rel=preload; as=style; crossorigin, <https://fonts.example/x.css>; rel=preload; integrity="sha384-keep"`, "Link header: rewritten entries lose integrity, others keep it");
 assert.ok(html.includes(`url(https://img.bforartists.co/${S}/bg.webp)`), "inline style block");
 assert.ok(html.includes(`url(&quot;https://img.bforartists.co/${C}/hero.webp&quot;)`), "style attribute");
 console.log("✓ page rewrite");
