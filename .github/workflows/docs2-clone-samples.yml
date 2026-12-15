@@ -5,8 +5,9 @@ on:
   push:
     branches: [docs-clone]
     paths: [".github/workflows/docs2-clone-samples.yml"]
+# also by hand
 permissions:
-  contents: read
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -31,8 +32,10 @@ jobs:
           curl -s -o wf/_home_live.html https://www.bforartists.co/docs/home
           curl -s -o wf/_intro_live.html https://www.bforartists.co/docs/getting-started-introduction
           echo "fetched $n" ; grep -vc '^200' wf/status.txt || true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: webflow-docs
-          path: wf
-          retention-days: 3
+      - name: Push the pages to a temporary branch (docs-clone-data)
+        run: |
+          cd wf
+          git init -q -b docs-clone-data
+          git -c user.name=docs-bot -c user.email=docs-bot@users.noreply.github.com add -A
+          git -c user.name=docs-bot -c user.email=docs-bot@users.noreply.github.com commit -q -m "Webflow docs pages (temporary, for the clone comparison)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" docs-clone-data
