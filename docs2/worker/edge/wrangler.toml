@@ -1,0 +1,17 @@
+name = "bfa-edge"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# No routes here on purpose: the Worker deploys "asleep". It is switched on in the Cloudflare dashboard,
+# one address at a time (see README), so a merge can never change the live site by itself.
+
+[vars]
+FILES_HOST = "img.bforartists.co"            # where visitors get the files from
+ORIGIN_HOST = "cdn.prod.website-files.com"    # Webflow's file server, asked once per file
+SITE_PREFIXES = "650c5901cff33429a5e537f5,681d2459933b947ad169c45e"  # our Webflow site and its CMS files
+REWRITE = "on"                                # "off" = pages load files from Webflow again, as before
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "bfa-web-files"
