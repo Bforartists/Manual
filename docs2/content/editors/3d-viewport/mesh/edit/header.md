@@ -3145,6 +3145,16 @@ Change the settings of **Fill Holes** right after you use it, in the Adjust Last
 
 Define what face size will be filled.
 
+## Mesh Select Mode
+
+![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode.png)
+
+![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode-2.png)
+
+Mesh Select mode is a sub menu Set the current mesh select mode. Its functionality is equal to the mesh select mode buttons in the header. Just that you can't select more than one mode directly here.
+
+This menu just exists to show and to edit the hotkeys. Not to work with it.
+
 ## Delete
 
 ![Delete](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/delete.png)
@@ -3311,16 +3321,6 @@ Change the settings of **Dissolve Selection** right after you use it, in the Adj
 ### Collapse Edges & Faces
 
 Collapses the selected edges or faces to a vertice at the center of the selection.
-
-## Mesh Select Mode
-
-![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode.png)
-
-![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode-2.png)
-
-Mesh Select mode is a sub menu Set the current mesh select mode. Its functionality is equal to the mesh select mode buttons in the header. Just that you can't select more than one mode directly here.
-
-This menu just exists to show and to edit the hotkeys. Not to work with it.
 
 ## Smart Delete
 

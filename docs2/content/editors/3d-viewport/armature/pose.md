@@ -164,13 +164,14 @@ Enables proportional editing. Activating proportional editing reveals further se
 #### Align to Transform Orientation
 
 Rotates the selected bones so their axes line up with the current transform orientation, set in the header. Use it to straighten posed bones to the world, the view or a custom orientation. It is only in Pose Mode.
-### Clear Transform - Submenu
 
-#### Clear Transform
+### Clear - Submenu
 
-![Clear Transform](/docs2/images/editors/3d-viewport/header/armature-pose-mode-pose-menu/clear-transform.png)
+#### Clear
 
-Clear transform is a menu with some Clear functionality. You need to have the bones selected where you want to perform the operation. Unselected bones will not be calculated.
+![Clear](/docs2/images/editors/3d-viewport/header/armature-pose-mode-pose-menu/clear-transform.png)
+
+In the Pose menu this submenu is called Clear. It holds the Clear operators. You need to have the bones selected where you want to perform the operation. Unselected bones will not be calculated.
 
 ##### All
 

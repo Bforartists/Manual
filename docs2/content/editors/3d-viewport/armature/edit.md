@@ -351,6 +351,20 @@ Set the bone roll.
 
 ### Single Operators
 
+#### Subdivide
+
+Subdivide subdivides the current selection.
+
+##### Adjust Last Operation - Subdivide Multi
+
+![Last Operator Subdivide Multi](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/last-operator-subdivide-multi.png)
+
+Change the settings of **Subdivide Multi** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+###### Number of Cuts
+
+Adjust the number of subdivisions.
+
 #### Extrude
 
 Extrudes out a bone from the selected joints.
@@ -491,20 +505,6 @@ Change the settings of **Symmetrize** right after you use it, in the Adjust Last
 ###### Direction
 
 Define the calculation direction. From -X to + X or from +X to -X
-
-#### Subdivide
-
-Subdivide subdivides the current selection.
-
-##### Adjust Last Operation - Subdivide Multi
-
-![Last Operator Subdivide Multi](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/last-operator-subdivide-multi.png)
-
-Change the settings of **Subdivide Multi** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-###### Number of Cuts
-
-Adjust the number of subdivisions.
 
 #### Switch Direction
 
@@ -1143,6 +1143,45 @@ Enables proportional editing. Activating proportional editing reveals further se
 
 Call this menu with double right click in the 3D viewport. You need to be in Edit mode with a armature object.
 
+#### Extrude
+
+Extrudes out a bone from the selected joints.
+
+##### Adjust Last Operation - Extrude
+
+![Last Operator Extrude](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/last-operator-extrude.png)
+
+Change the settings of **Extrude** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+###### Forked
+
+You need to tick X Axis Mirror. When you tick Forked, then the bone that you extrude to the one side will now be extruded to the other side too. The extrude gets mirrored along the x axis. This allows you to create a symmetrical armature.
+
+![Forked](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/forked.png)
+
+![Forked](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/forked-2.png)
+
+###### Move X , Y, Z
+
+The transform values for the new created joint(s)
+
+###### Orientation
+
+![Orientation](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-vertex-context-menu/orientation.png)
+
+Choose the orientation.
+
+- **Mirror Editing**: Enable Mirror Editing.
+- **Proportional editing**: Enables proportional editing. Activating proportional editing reveals further settings. · **Proportional Falloff**: Adjust the falloff methods. · **Proportional Size**: See and adjust the falloff radius. · **Connected**: The proportional falloff gets calculated for connected parts only. · **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
+
+###### Fill between Joints
+
+![Fill between Joints](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/fill-between-joints.png)
+
+Fill between joints fills a bone between two selected joints.
+
+When there is just one joint selected, then the bone is created between this selected joint and the 3D cursor.
+
 #### Subdivide
 
 Subdivide subdivides the current selection.
@@ -1188,45 +1227,6 @@ Orientation is a drop-down box choose the type of orientation for the duplicate 
 
 - **Mirror Editing**: Enable Mirror Editing.
 - **Proportional editing**: Enables proportional editing. Activating proportional editing reveals further settings. · **Proportional Falloff**: Adjust the falloff methods. · **Proportional Size**: See and adjust the falloff radius. · **Connected**: The proportional falloff gets calculated for connected parts only. · **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
-
-#### Extrude
-
-Extrudes out a bone from the selected joints.
-
-##### Adjust Last Operation - Extrude
-
-![Last Operator Extrude](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/last-operator-extrude.png)
-
-Change the settings of **Extrude** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-###### Forked
-
-You need to tick X Axis Mirror. When you tick Forked, then the bone that you extrude to the one side will now be extruded to the other side too. The extrude gets mirrored along the x axis. This allows you to create a symmetrical armature.
-
-![Forked](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/forked.png)
-
-![Forked](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/forked-2.png)
-
-###### Move X , Y, Z
-
-The transform values for the new created joint(s)
-
-###### Orientation
-
-![Orientation](/docs2/images/editors/3d-viewport/context-menus/mesh-object-edit-mode-vertex-context-menu/orientation.png)
-
-Choose the orientation.
-
-- **Mirror Editing**: Enable Mirror Editing.
-- **Proportional editing**: Enables proportional editing. Activating proportional editing reveals further settings. · **Proportional Falloff**: Adjust the falloff methods. · **Proportional Size**: See and adjust the falloff radius. · **Connected**: The proportional falloff gets calculated for connected parts only. · **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
-
-###### Fill between Joints
-
-![Fill between Joints](/docs2/images/editors/3d-viewport/context-menus/armature-edit-mode-armature-context-menu/fill-between-joints.png)
-
-Fill between joints fills a bone between two selected joints.
-
-When there is just one joint selected, then the bone is created between this selected joint and the 3D cursor.
 
 #### Mirror sub menu
 

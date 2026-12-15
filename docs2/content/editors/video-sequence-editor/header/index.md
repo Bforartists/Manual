@@ -1513,10 +1513,6 @@ With preserve current retiming the strip changes length instead of changing next
 
 Adds a retiming key. Here you can change strip speeds in various locations within the strip to squash and stretch time dynamically. To edit a retiming key, click on it in the bottom row of the movie strip and drag left or right. A percentage overlay will show the amount of time change is happening between the keyframes.
 
-#### Delete Retiming Key
-
-Removes the selected retiming keys.
-
 #### Add Freezeframe
 
 ![Add Freezeframe](/docs2/images/editors/video-sequence-editor/header/strip-menu/add-freezeframe.png)
@@ -1537,11 +1533,15 @@ To do this, create 3 retiming keyframes, select the middle one, then use the ope
 
 > **Note:** This operator only shows when you have a retiming keyframe selected.
 
-#### Reset Timing
+#### Reset Retiming
 
-![Reset Timing](/docs2/images/editors/video-sequence-editor/header/strip-menu/reset-timing.png)
+![Reset Retiming](/docs2/images/editors/video-sequence-editor/header/strip-menu/reset-timing.png)
 
 Resets the movie strip to original playback speed.
+
+#### Delete Retiming Keys
+
+Removes the selected retiming keys. The entry is greyed out until retiming is enabled for the strip.
 
 ##### Split
 
@@ -1959,13 +1959,13 @@ Pastes a copied selection.
 
 Set the cursor at specific positions in the text. **Note:** *These operators are typically done through arrow keys, page up/down and home/end keys.*
 
-#### Delete Character
-
-Deletes the selected text.
-
 #### Insert Line Break
 
 Inserts a new line.
+
+#### Delete Text
+
+Deletes the selected text, or the character before the cursor when nothing is selected.
 
 # Scene Menu
 

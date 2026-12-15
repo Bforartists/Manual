@@ -1380,11 +1380,7 @@ The proportional falloff gets calculated in the screen space. Depth doesn't play
 
 ###### Duplicate
 
-Deletes the selected spline(s) or spline points.
-
-###### Delete
-
-Deletes the selected spline(s) or spline points.
+Duplicates the selected spline(s) or spline points and moves them.
 
 ###### Copy Splines
 
@@ -1483,3 +1479,7 @@ Hides the selected spline(s).
 ##### Hide Unselected
 
 Hides the not selected spline(s). The selected spline(s) stays visible.
+
+### Delete
+
+Deletes the selected spline(s) or spline points. Delete is the last entry of the Mask menu.

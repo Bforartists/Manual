@@ -702,9 +702,9 @@ Bakes all selected objects locations/scale/rotation animations to an action. To 
 
 Duplicate selected keyframes.
 
-### Linked Duplicate
+### Duplicate Linked
 
-![Linked Duplicate](/docs2/images/editors/nonlinear-animation-editor/linked-duplicate.png)
+![Duplicate Linked](/docs2/images/editors/nonlinear-animation-editor/linked-duplicate.png)
 
 Duplicates the selected strip(s), and creates a new track for the duplicates. This copy is linked to the original action strip. Modifications at the original will also affect the linked action strip.
 
