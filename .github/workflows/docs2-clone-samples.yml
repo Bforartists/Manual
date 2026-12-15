@@ -1,0 +1,38 @@
+# Temporary (branch docs-clone only): downloads every docs page as Webflow renders it on the staging
+# site, so the Cloudflare copy can be compared with Webflow's own HTML. Removed before merging.
+name: Docs clone · fetch Webflow pages
+on:
+  push:
+    branches: [docs-clone]
+    paths: [".github/workflows/docs2-clone-samples.yml"]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch every docs page from staging
+        run: |
+          mkdir -p wf
+          python3 - <<'PY'
+          import json, sys, os
+          sys.path.insert(0, "docs2/tools")
+          import sync
+          cfg = json.load(open("docs2/tools/webflow.json"))
+          b = sync.build(".", cfg)
+          open("wf/slugs.txt", "w").write("\n".join(p["slug"] for p in b["pages"]) + "\n")
+          PY
+          n=0
+          while read -r s; do
+            curl -s -L -o "wf/$s.html" -w "%{http_code} $s\n" "https://bforartists.webflow.io/docs/$s" >> wf/status.txt
+            n=$((n+1))
+          done < wf/slugs.txt
+          curl -s -o wf/_home_live.html https://www.bforartists.co/docs/home
+          curl -s -o wf/_intro_live.html https://www.bforartists.co/docs/getting-started-introduction
+          echo "fetched $n" ; grep -vc '^200' wf/status.txt || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: webflow-docs
+          path: wf
+          retention-days: 3
