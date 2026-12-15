@@ -80,13 +80,13 @@ The start and end frame of the generated curve.
 
 Fade the curve in or out for chosen frame numbers.
 
-## Built- in Function modifier
+## Built-in Function modifier
 
-![Built- in Function modifier](/docs2/images/editors/graph-editor/sidebar/modifiers-tab/built-in-function-modifier.png)
+![Built-in Function modifier](/docs2/images/editors/graph-editor/sidebar/modifiers-tab/built-in-function-modifier.png)
 
-Generate a curve by built in functions.
+Generate a curve by built-in functions.
 
-![Built- in Function modifier](/docs2/images/editors/graph-editor/sidebar/modifiers-tab/built-in-function-modifier-2.png)
+![Built-in Function modifier](/docs2/images/editors/graph-editor/sidebar/modifiers-tab/built-in-function-modifier-2.png)
 
 ### Curve Type
 
