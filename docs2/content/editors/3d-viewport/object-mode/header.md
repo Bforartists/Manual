@@ -3222,11 +3222,11 @@ The toggles behind the objects in the group is what you can control with include
 
 #### Include
 
-The entry shows a checked box, like the toggle in the Light Linking panel. Include selected receivers to receive light from the active emitter.
+Include selected receivers to receive light from the active emitter. The entry shows a checked box, like the toggle in the Light Linking panel.
 
 #### Exclude
 
-The entry shows an empty box, like the toggle in the Light Linking panel. Exclude selected receivers from receiving light from the active emitter.
+Exclude selected receivers from receiving light from the active emitter. The entry shows an empty box, like the toggle in the Light Linking panel.
 
 ### Link Blockers to Emitter sub menu
 
@@ -3246,11 +3246,11 @@ These objects are now the Blockers.
 
 #### Include
 
-The entry shows a checked box, like the toggle in the Shadow Linking panel. Include selected blockers to cast shadows from the active emitter.
+Include selected blockers to cast shadows from the active emitter. The entry shows a checked box, like the toggle in the Shadow Linking panel.
 
 #### Exclude
 
-The entry shows an empty box, like the toggle in the Shadow Linking panel. Exclude selected blockers from casting shadows from the active emitter.
+Exclude selected blockers from casting shadows from the active emitter. The entry shows an empty box, like the toggle in the Shadow Linking panel.
 
 ## Collection
 
