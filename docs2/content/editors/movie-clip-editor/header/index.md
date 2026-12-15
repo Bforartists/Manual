@@ -6,7 +6,7 @@ path:
   - Editors
   - Movie Clip Editor
   - Header
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -383,7 +383,7 @@ Displays an overlay overlays.
 
 ![Overlay Mode](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/overlay-mode.png)
 
-Show combined color channels or alpha channel. When using combined, the Blending Factor slider can be changed.
+Show combined color channels or alpha channel. With **Combined**, a **Blending Factor** slider shows under the Overlay row in the Overlays popover.
 
 ### Pivot Point
 
@@ -477,27 +477,71 @@ Display annotations.
 
 ##### Mask Display
 
-![Mask Display](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/mask-display.jpg)
+![Mask Display](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/mask-display.png)
 
-##### Spline
+Display options for masks. Only in Mask mode.
 
-###### Edge Display type
+###### Spline
 
 ![Edge Display type](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/edge-display-type.png)
 
-How to display the spline.
+Display the spline of the mask. The drop down box next to it sets how the spline is drawn: outline, dash, black or white edges.
 
-##### Overlay
+###### Overlay
 
 ![Overlay](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/overlay.png)
 
-###### Alpha Channel
+Display the mask as a filled overlay over the footage. The drop down box next to it sets the overlay mode.
 
-Show the alpha channel of the mask
+**Alpha Channel** shows the alpha channel of the mask.
 
-###### Combined
+**Combined** combines the footage with the mask.
 
-Combine space background image with the mask · **Blending Factor**: The blending factor between mask and space background.
+###### Blending Factor
+
+How strongly the mask is blended with the footage. The slider only shows when the overlay mode is **Combined**, indented under the Overlay row.
+
+![Mask Display with the Alpha Channel overlay mode, no Blending Factor](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/mask-display-alpha-channel.png)
+
+##### Marker Display
+
+![Marker Display](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/marker-display.png)
+
+Display options for the tracking markers.
+
+###### Pattern
+
+Show the pattern area of each marker, the part of the image that gets tracked.
+
+###### Search
+
+Show the search area of each marker, the area in which the tracker looks for the pattern in the next frame.
+
+###### Path
+
+Show the path the track moves along over the frames.
+
+###### Length
+
+How many frames of the path are shown. The slider only shows while **Path** is ticked, indented under it. With Path off, the row shows a small arrow instead, which says there is a setting behind the checkbox.
+
+![Marker Display with Path off](/docs2/images/editors/movie-clip-editor/header/header-tools-and-options/marker-display-path-off.png)
+
+###### Show Disabled
+
+Show tracks that are disabled for the current frame.
+
+###### Info
+
+Show the name and status of each track.
+
+###### 3D Markers
+
+Show the 3D markers of a solved camera projected into the footage. Not in Mask mode.
+
+###### Display Thin
+
+Draw the markers in a more compact way.
 
 # Quick Menu
 
