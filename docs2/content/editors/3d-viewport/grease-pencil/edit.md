@@ -1305,12 +1305,21 @@ The Gradient tool sets **where the fill gradient runs** on the selected strokes.
 
 ![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-edit-mode/options-panel.png)
 
-The **Options** panel in the Tool tab of the sidebar is closed by default. It holds:
+The **Options** panel in the Tool tab of the sidebar is closed by default.
 
-- **Multi-frame Editing**: Edit strokes of several frames at once. The key frames must be selected to be included. With it on, **Use Falloff** shows, to weaken the effect on frames farther away. A curve shows when Use Falloff is on.
-- **Scale Thickness**: Scale the stroke thickness when you transform strokes.
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
 
-> **Note:** These settings are also in the Tool Settings bar above the 3D View. The Options panel is for when the Tool Settings are hidden (**View > Tool Settings**). Each setting is explained on the [Header Tools and Options](../all-modes/header/header-tools-and-options.md) page, in the Grease Pencil sub modes.
+#### Multi-frame Editing
+
+Edit strokes of several frames at once. The keyframes must be selected to be included.
+
+#### Use Falloff
+
+Shows when Multi-frame Editing is on. Weakens the effect on frames that are farther away from the current frame. A curve shows when Use Falloff is on, to shape the falloff.
+
+#### Scale Thickness
+
+Scales the stroke thickness when you transform strokes.
 
 # Context Menus
 

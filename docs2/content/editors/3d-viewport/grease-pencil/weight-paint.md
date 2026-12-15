@@ -291,13 +291,17 @@ A dropdown menu where you can choose predefined falloff curves.
 
 ![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-weight-paint-mode/options-panel.png)
 
-The **Options** panel in the Tool tab of the sidebar is closed by default. Besides **Auto Normalize** it has **Multi-frame Editing** and **Use Falloff**.
+The **Options** panel in the Tool tab of the sidebar is closed by default.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
 
 #### Multi-frame Editing
 
-Paint weights on strokes of several frames at once. With it on, **Use Falloff** shows, to weaken the effect on frames farther away.
+Paint weights on strokes of several frames at once. The keyframes must be selected to be included.
 
-> **Note:** These settings are also in the Tool Settings bar above the 3D View. The Options panel is for when the Tool Settings are hidden (**View > Tool Settings**). Each setting is explained on the [Header Tools and Options](../all-modes/header/header-tools-and-options.md) page, in the Grease Pencil sub modes.
+#### Use Falloff
+
+Shows when Multi-frame Editing is on. Weakens the effect on frames that are farther away from the current frame. A curve shows when Use Falloff is on, to shape the falloff.
 
 #### Auto Normalize
 
