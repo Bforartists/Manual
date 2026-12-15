@@ -49,9 +49,11 @@ The brushes names are pretty self expanatory
 
 ![Clone](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-sculpt-mode/clone-2.png)
 
-Clones strokes. You first need to copy a stroke before you can clone it in sculpt mode.
+Pastes a copy of the strokes copied in Edit Mode at the mouse position with every click.
 
-This can be done in edit mode. Or you switch to one one of the mask selection modes. Then select a stroke. With circle select for example. Copy it with ctrl c. And then you should be able to clone the current stroke around with a mouse click.
+You first need to copy some strokes. Switch to Edit Mode, select the strokes and copy them. Then switch back to Sculpt Mode, pick the Clone tool and click in the viewport. Every click pastes another copy of the copied strokes at the mouse position.
+
+> **Tip:** Copy the selected strokes in Edit Mode with **Ctrl+C**.
 
 Note that it clones the whole stroke, and not just the selected stroke geometry. The clone brush is more of a copy and paste stroke tool.
 
