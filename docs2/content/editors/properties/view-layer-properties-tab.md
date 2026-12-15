@@ -7,7 +7,7 @@ path:
   - Properties Editor
   - View Layer Properties Tab
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.4 Editors - Properties Editor - View Layer Properties Tab.odt

@@ -8,7 +8,7 @@ path:
   - Physics Properties Tab
   - Fluid panel
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.12.6 Editors - Properties Editor - Physics Properties Tab - Fluid panel.odt

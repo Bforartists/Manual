@@ -6,7 +6,7 @@ path:
   - "Interface"
   - "Context Menus"
 version: "5.1"
-status: draft
+status: needs-review
 icon: menu
 summary: "Right-click menus with the operations that fit what is under the mouse."
 source:
