@@ -7,7 +7,7 @@ path:
   - Image Editor
   - Sidebar
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 8.3 Editors - Image Editor - Sidebar.odt
