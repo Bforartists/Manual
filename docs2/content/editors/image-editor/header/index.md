@@ -290,43 +290,49 @@ Shows the gizmo of the active node, for example the box of a Box Mask or the cor
 
 ![Overlays](/docs2/images/editors/image-editor/header/header-tools-and-options/overlays.png)
 
-Display the overlays in the viewport.
+**Overlays** are the helpers drawn over the image: the grid, the UVs and the mask. The overlay button shows or hides them all at once. The arrow next to it opens the Overlays popover with the settings below. Which sections show depends on the mode. The picture shows Paint mode.
 
-#### Overlays settings
+#### Guides
 
-##### Geometry
+##### Grid
 
-##### Display UV’s
+Display the grid. The grid settings are the same as in the UV Editor, see [Guides](../../uv-editor/header/index.md#guides).
 
-Display overlay of UV layer.
+#### Geometry
+
+Only in Paint mode.
+
+##### Display UVs
+
+Display the UVs of the active object over the image, so you can see where you paint.
 
 ###### Faces
 
-The opacity of the faces of the UV layer.
+The opacity of the faces of the UVs.
 
 ###### Edges
 
-The opacity of the edges of the UV layer.
+The opacity of the edges of the UVs.
 
-##### Image
+#### Image
 
 ##### Show Metadata
 
 Display existing metadata in the viewport.
 
-##### Mask Display
+#### Mask Display
 
 ![Mask Display](/docs2/images/editors/image-editor/header/header-tools-and-options/mask-display.png)
 
 Display options for masks. Only in Mask mode, and only when a mask is selected. The Movie Clip Editor has the same section in its Overlays popover.
 
-###### Spline
+##### Spline
 
 ![Edge Display Type](/docs2/images/editors/image-editor/header/header-tools-and-options/edge-display-type.png)
 
 Display the spline of the mask. The drop down box next to it sets how the spline is drawn: outline, dash, black or white edges. Each style has an icon, drawn in the style it stands for.
 
-###### Overlay
+##### Overlay
 
 Display the mask as a filled overlay where a closed curve covers the image. The drop down box next to it sets the overlay mode.
 
@@ -334,7 +340,7 @@ Display the mask as a filled overlay where a closed curve covers the image. The 
 
 **Combined** combines the image with the mask.
 
-###### Blending Factor
+##### Blending Factor
 
 How strongly the mask is blended with the image. The slider only shows when the overlay mode is **Combined**, indented under the Overlay row.
 
