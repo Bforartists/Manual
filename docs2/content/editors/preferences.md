@@ -2046,29 +2046,33 @@ Lists only the shortcuts that use the same key as another shortcut, so one of th
 
 ![Filter by section](/docs2/images/editors/preferences/keymap-section-filter.png)
 
-Below Add-ons and Conflicts, the dropdown lists 15 sections of Bforartists, each with an icon and a checkbox: Window & Interface, 3D View, Animation, Image & UV, Node Editor, Video Sequencer, Movie Clip, Grease Pencil, Outliner, Properties, File Browser, Text & Console, Spreadsheet, Modal & Tools and Other. Only the ticked sections are listed. The tree, the search results, the Add-ons and Conflicts lists and Set Key for All Shown use the ticked sections only.
+Below Add-ons and Conflicts, under the Sections label, the dropdown lists 15 sections, each with an icon and a checkbox. They are all ticked by default: Window & Interface, 3D View, Animation, Image & UV, Node Editor, Video Sequencer, Movie Clip, Grease Pencil, Outliner, Properties, File Browser, Text & Console, Spreadsheet, Modal & Tools and Other. Only the ticked sections are listed. The tree, the search results, the Add-ons and Conflicts lists and Set Key for All Shown use the ticked sections only.
 
 The All and None buttons tick or untick every section. This is the quick way to look at one editor without scrolling past all the others: click None, tick the section, and search. A key map that belongs to two editors, for example Image Paint, is listed when either section is ticked.
 
-##### Breadcrumb
+#### Breadcrumb
 
 ![Breadcrumb](/docs2/images/editors/preferences/keymap-breadcrumb.png)
 
 When a filter is on, the line below the search row shows where you are, in the style of the path in the Node Editor. For example All Shortcuts, Conflicts, One conflict. The earlier entries are buttons. All Shortcuts goes to the top level and turns the switch off if a filter would still narrow the list. The plain tree and a plain search show no breadcrumb.
 
-Clicking a conflict marker opens a temporary view of that one conflict across all sections. It changes no tick and not the switch.
+Clicking a [conflict marker](#conflict-marker) opens a temporary view of that one conflict across all sections. It changes no tick and not the switch.
 
-##### Set Key for All Shown
+#### Set Key for All Shown
 
-When a filtered list or a search shows two or more shortcuts, a button at the right of the status line gives one key to all of them. It opens the same dialog as the [Quick Shortcuts](#quick-shortcuts).
+When a search or a filtered list shows two or more shortcuts, the button Set Key for All N Shown stands at the right of the line below the search row. N is the number of listed shortcuts that can take a key. The button opens the same [Set Key](#set-key) dialog as the Quick Shortcuts, so you can give one key to many shortcuts in one step.
+
+Not every listed shortcut starts ticked in the dialog. A search by name ticks only the shortcuts whose name holds the searched words as whole words. Shortcuts of the mouse and shortcuts that are turned off are listed, but start unticked. The dialog says how many are unticked and why.
+
+The button is not shown for the Conflicts filter without a search, and not in the view of one conflict. One key for all the shortcuts of a conflict would not resolve it.
 
 ### Quick Shortcuts
 
 ![Quick Shortcuts](/docs2/images/editors/preferences/keymap-quick-shortcuts.png)
 
-Common actions like Move, Select All or Delete have one shortcut for each editor and mode. The Quick Shortcuts panel at the top of the tab lists 22 of these actions with their key, in the groups Selection, Transform, Edit, Visibility, View and General. Change a key here to change it in every editor and mode that uses the action, in one step, instead of editing a dozen or more rows. The panel is closed by default.
+Common actions like Move, Select All or Delete have one shortcut for each editor and mode. The Quick Shortcuts panel below the search row lists 22 of these actions with their key, in the groups Selection, Transform, Edit, Visibility, View and General. Change a key here to change it in every editor and mode that uses the action, in one step, instead of editing a dozen or more rows. The panel is closed by default. A search or a filter hides it.
 
-A key button shows Mixed when the editors do not agree on one key. The button with the list icon beside it lists the shortcuts of the action. A button shows None when the key map has no shortcut for the action. The keys stand in the same columns in every group: three in a wide editor, two or one in a narrow one.
+A key button shows Mixed when the editors do not agree on one key. A button with the list icon then stands beside it and lists the shortcuts of the action. A greyed out button shows None when the key map has no shortcut for the action. The keys stand in the same columns in every group: three in a wide editor, two or one in a narrow one.
 
 > **Note:** Orbit, Pan and Zoom of the views are not in the panel. They have several shortcuts per editor (a drag, a press, the trackpad), so one row per action would not show the one in use. Change them in the key map of the editor.
 
@@ -2096,7 +2100,7 @@ Two kinds of shortcuts are left alone, so nothing is lost by accident. Shortcuts
 
 ![Key map tree](/docs2/images/editors/preferences/keymap.png)
 
-Below the Quick Shortcuts, the key maps are listed as a tree, one entry for each editor, mode or tool. Every group shows an icon, in the tree and in the search results: its own, else the one of its editor, else the one of its parent group. So the editor or mode you look for is found at a glance. Four groups keep a dot because no icon fits yet: Gesture Straight Line, Gesture Polyline, Standard Modal Map and Transform Axis Target Modal Map.
+Below the Quick Shortcuts, the key maps are listed as a tree, one entry for each editor, mode or tool. Every group shows an icon, in the tree and in the search results: its own, else the one of its editor, else the one of its parent group. So the editor or mode you look for is found at a glance. A few groups keep a dot because no icon fits yet, for example Gesture Polyline and Standard Modal Map.
 
 Asset Shelf stands after User Interface. It holds the shortcuts of the pose library on the asset shelf.
 
@@ -2106,7 +2110,7 @@ Asset Shelf stands after User Interface. It holds the shortcuts of the pose libr
 
 The entry Other at the end of the tree lists every key map that is in no other entry, so no key map is ever hidden, also one that a later version adds. It can be collapsed, and it is not drawn when it would be empty. Today it holds five key maps that no tool uses, for example the mask tools of the Image Editor. They show a greyed Not used by any tool after the name, and changing their shortcuts has no effect. The note goes away by itself once a tool uses the key map.
 
-In the section filter, the section Other shows this entry.
+In the [Sections](#sections) filter, the section Other shows this entry. A key map under Other also shows with the section of its own editor, for example 3D View or Image & UV.
 
 ### Key map Editor
 
@@ -2170,7 +2174,7 @@ When you modify a key map item, then you will see a Restore button appear at the
 
 ![Rows in conflict](/docs2/images/editors/preferences/keymap-conflicts-list.png)
 
-Two shortcuts on the same key in the same editor are the most common reason why a shortcut does not work. The Keymap tab shows these conflicts and helps to resolve them. Only shortcuts that you, an add-on or a changed preset setting moved onto a key are reported. Pairs that share a key in the default key map on purpose are left alone, so a fresh install shows no conflicts.
+Two shortcuts on the same key in the same editor are the most common reason why a shortcut does not work. The Keymap tab shows these conflicts and helps to resolve them. Only shortcuts that you, an add-on or a changed preset setting moved onto a key are reported. Pairs that share a key in the default key map on purpose are left alone, so a fresh install shows no conflicts. To list all conflicts, use the [Conflicts](#conflicts) filter.
 
 #### Conflict Marker
 
@@ -2188,12 +2192,7 @@ The row that wins shows an info icon in the line. The row that loses shows a war
 
 #### Disable
 
-The shortcut that loses gets a button that turns the other shortcut off. The label names it, for example Disable "Delete: Confirm Off". The conflict is gone after you press it. Undo brings it back, see [Undo and Redo](#undo-and-redo).
-
-#### Find Conflicts
-
-Tick Conflicts in the [Filters](#filters) dropdown to list only the shortcuts in conflict. The line above the list reads Conflicts and the number.
-
+The shortcut that loses gets a button that turns the other shortcut off. The label names it, for example Disable "Delete: Confirm Off". When several shortcuts win over it, the button reads Disable and their number. The conflict is gone after you press it. Undo brings it back, see [Undo and Redo](#undo-and-redo).
 
 ## System
 
