@@ -120,7 +120,11 @@ async function file(request, env, ctx, cfg) {
 
   // 1. Cloudflare cache in this data centre
   const hit = await cache.match(cacheKey);
-  if (hit) return head(hit);
+  if (hit) {
+    const h = new Headers(hit.headers);
+    h.set("x-bfa-edge", "cache"); // so a test can tell cache, R2 and Webflow apart
+    return head(new Response(hit.body, { status: hit.status, headers: h }));
+  }
 
   // 2. Our saved copy in R2
   if (env.FILES) {

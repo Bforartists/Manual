@@ -90,7 +90,7 @@ originCalls = [];
 r = await run(`https://img.bforartists.co/${C}/a.webp`);
 assert.equal(r.status, 200); assert.equal(r.headers.get("x-bfa-edge"), "origin"); assert.equal(r.headers.get("access-control-allow-origin"), "*");
 assert.match(r.headers.get("cache-control"), /immutable/); assert.deepEqual([...new Uint8Array(await r.arrayBuffer())], [1, 2, 3, 4]);
-r = await run(`https://img.bforartists.co/${C}/a.webp?v=2`); assert.equal(r.headers.get("x-bfa-edge"), "origin"); await r.arrayBuffer();
+r = await run(`https://img.bforartists.co/${C}/a.webp?v=2`); assert.equal(r.headers.get("x-bfa-edge"), "cache"); await r.arrayBuffer();
 assert.equal(originCalls.length, 1, "second load served from cache, query string ignored");
 assert.ok(r2.has(`${C}/a.webp`), "saved to R2");
 cacheStore.clear(); // like Purge Everything after a publish
