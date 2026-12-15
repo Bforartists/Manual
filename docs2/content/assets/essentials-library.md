@@ -153,17 +153,25 @@ Modifier-ready node groups that build new geometry from the object. You can add 
 
 ![Generate](/docs2/images/editors/asset-browser/asset-browser-essentials-asset-library/generate.png)
 
+Added as a modifier, the panel of a node group lines up all its inputs in one column, including the Object, Menu and Image inputs. The pictures below show the modifier panels.
+
 #### Array
 
 Creates copies of the geometry, each one moved a bit further than the last. Good for fences, stairs or chains.
+
+![Array as a modifier](/docs2/images/editors/asset-browser/asset-browser-essentials-asset-library/array-modifier.png)
 
 #### Curve to Tube
 
 Turns curves into tube meshes, for example for cables, pipes or branches.
 
+![Curve to Tube as a modifier](/docs2/images/editors/asset-browser/asset-browser-essentials-asset-library/curve-to-tube-modifier.png)
+
 #### Scatter on Surface
 
 Scatters copies of another object over the surface of a mesh, for example stones on the ground or leaves on a branch.
+
+![Scatter on Surface as a modifier](/docs2/images/editors/asset-browser/asset-browser-essentials-asset-library/scatter-on-surface-modifier.png)
 
 ### Geometry
 
