@@ -1154,7 +1154,7 @@ The settings of a Compositor strip. The strip runs a compositor node group on it
 
 #### Node Group
 
-The node group the strip runs. Pick a group from the list, or press **New** to create one. The buttons next to the name make it a single user copy, keep it with a fake user, add a new group or unlink it. The last button, **Open Node Editor**, opens the Compositor with this node group, so you can edit the nodes without leaving the Sequencer. See [Data-Block Selector](../../../interface/properties.md#open-node-editor).
+The node group the strip runs. Pick a group from the list, or press **New** to create one. The buttons next to the name keep it with a fake user, add a new group or unlink it. The last button, **Open Node Editor**, opens the Compositor with this node group, so you can edit the nodes without leaving the Sequencer. See [Data-Block Selector](../../../interface/properties.md#open-node-editor).
 
 #### Input 1
 
@@ -1162,7 +1162,7 @@ The first input strip. Its image goes into the first Color input of the node gro
 
 #### Input 2
 
-The second input strip, if the strip has one. Its image goes into the second Color input of the node group.
+The second input strip, if the strip has one. Its image goes into the second Color input of the node group. With two inputs, the arrow buttons next to Input 1 and Input 2 swap them.
 
 #### Default Fade
 

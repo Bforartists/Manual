@@ -1275,9 +1275,9 @@ Or you can stack a primary color correction and several secondary color correcti
 
 ### Compositor
 
-A Compositor strip runs a compositor node group on the strips below it. Use it for an effect that is built with nodes, for example a custom color grade, a blur that follows a mask, or a look that you share between many shots. Select one or two strips first, then add it: they become its inputs. With three or more strips selected the entry is greyed out.
+A Compositor strip runs a compositor node group. Use it for an effect that is built with nodes, for example a custom color grade, a blur that follows a mask, or a look that you share between many shots. The strips that are selected when you add it become its inputs. Select one or two strips, or none. With three or more strips selected the entry is greyed out. Sound strips do not count.
 
-The strip has no image of its own. It takes the image of the first selected strip, and of the second one if you selected two, sends them through the node group and shows the result. You pick or create the node group in the Effect Strip panel of the Strip tab in the sidebar, see [Effect strip type Compositor](../sidebar/index.md#effect-strip-type-compositor).
+With one or two inputs, the strip sends their images through the node group and shows the result. With no input, the node group makes the image on its own, like a Color strip does. You pick or create the node group in the Effect Strip panel of the Strip tab in the sidebar, see [Effect strip type Compositor](../sidebar/index.md#effect-strip-type-compositor).
 
 > **Note:** The same node group can also be applied to a single strip as a Compositor modifier. See the [Strip Modifiers tab](../../properties/strip-modifiers-tab.md).
 
