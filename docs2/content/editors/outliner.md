@@ -1035,6 +1035,8 @@ Inverts the object state filter.
 
 This mode lists the loaded files when you work with the sequencer layout and have video material loaded.
 
+Strips that use the same file are grouped under one entry with the duplicate strip icon. Open the entry to see the single strips.
+
 ### Sync Outliner Selection
 
 Keep the selection in synchronization with the other editors. 3D View and VSE.
