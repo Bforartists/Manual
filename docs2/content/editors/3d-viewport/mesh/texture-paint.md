@@ -1194,12 +1194,11 @@ The **Advanced** panel of the sidebar has an **Auto-Masking** section with **Cav
 
 ![Randomize Color](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/randomize-color-panel.png)
 
-The **Color Picker** panel has a **Randomize Color** section. Tick it to change the color of the brush by chance. **Hue**, **Saturation** and **Value** set how much each one can change. The two buttons behind each field:
+With 3D Texture Paint on, the **Randomize Color** settings of the **Color Picker** panel also work with the 3D **Draw** brush. **Hue**, **Saturation** and **Value** set how much each one can change. The settings are described above, under Randomize Color – Subpanel.
 
-- **Stroke Random**: The color changes once for each stroke, not for each dab.
-- **Use Pressure**: Pen pressure changes how much the color varies.
+The randomization also works for the secondary color, which the brush paints when you invert the stroke.
 
-The randomization works for the primary color and for the secondary color of the brush.
+> **Tip:** Hold **Ctrl** while you paint to paint with the secondary color.
 
 #### Pressure Masking
 
@@ -1213,7 +1212,7 @@ The **Shape** panel gets **Hardness** and **Falloff Shape**. **Sphere** uses a r
 
 #### Texture color
 
-When the brush has a **Texture**, the brush paints with the color of the texture. The color is the brush color multiplied by the texture color and its alpha.
+When the brush has a **Texture**, the texture colors the paint. The painted color is the brush color multiplied by the texture color. Where the texture is transparent, nothing is painted.
 
 ### Symmetry Panel
 

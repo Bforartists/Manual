@@ -1401,9 +1401,9 @@ Limits painting to surfaces that face the view. With it on, these settings show:
 
 ![Auto-Masking pie menu](/docs2/images/editors/3d-viewport/header/header-tools-and-options/auto-masking-pie.png)
 
-The same switches are in a pie menu on the mouse position.
+The same switches are in a pie menu that opens at the mouse position. Open it from **View > Pie Menus > Automasking** in the 3D View header.
 
-> **Tip:** Press **Alt+A** in the 3D View to open the pie menu.
+> **Note:** The Bforartists keymap has no key for this pie menu in Texture Paint. You can add one in the keymap preferences.
 
 # Curve Object - Edit Mode
 
