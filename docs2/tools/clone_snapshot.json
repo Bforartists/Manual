@@ -1,0 +1,24 @@
+{
+ "_about": "Icons that live only in the Webflow CMS (Doc Sections and Doc Pages 'Icon' fields), captured once from the Webflow pages so the Cloudflare copy shows the same icons. Edit here from now on.",
+ "section_icons": {
+  "Getting Started": {
+   "src": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8610f79f0977d0d53767_68b8ce3c9b4a4c5d5f171a5d_startpoint.svg",
+   "panel_alt": "Getting Started"
+  }
+ },
+ "page_icons": {
+  "getting-started-about-documentation": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6b8_68b9b72e6ab175721a9bf7cb_documents.svg",
+  "getting-started-data-structure": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6c2_68b9b914800bf02ed23af7a4_object_contents.svg",
+  "getting-started-differences": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6c7_68b9b75e1fbad1825500819f_float_compare.svg",
+  "getting-started-installation": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6b5_68b9b7447b1a521a49f97e62_external_drive.svg",
+  "getting-started-introduction": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6bd_68b9b6e34c7998c9fca24560_blender.svg",
+  "getting-started-migrating-from-blender": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6d2_68b9b6c626e905f468288027_align_transform.svg",
+  "getting-started-quick-start": "https://cdn.prod.website-files.com/681d2459933b947ad169c45e/6aca8620acfc6696ba5eb6ca_68b9b93e77927c3a798e3261_pose_data.svg"
+ },
+ "placeholders": {
+  "crumb": "https://cdn.prod.website-files.com/webflow-prod-assets/650c5901cff33429a5e537f5/68b9b72e6ab175721a9bf7cb_documents.svg",
+  "panel": "https://cdn.prod.website-files.com/webflow-prod-assets/650c5901cff33429a5e537f5/68b9b78904c2c5c4f2aae80b_home.svg",
+  "panel_alt": "",
+  "tile": "https://cdn.prod.website-files.com/webflow-prod-assets/650c5901cff33429a5e537f5/68b9b78904c2c5c4f2aae80b_home.svg"
+ }
+}

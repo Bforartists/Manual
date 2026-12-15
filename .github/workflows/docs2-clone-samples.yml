@@ -1,41 +1,42 @@
-# Temporary (branch docs-clone only): downloads every docs page as Webflow renders it on the staging
-# site, so the Cloudflare copy can be compared with Webflow's own HTML. Removed before merging.
-name: Docs clone · fetch Webflow pages
+# Temporary (branch docs-clone only): builds the Cloudflare docs copy, serves it locally, and puts
+# screenshots of Webflow's pages next to the copy's. Results go to the branch docs-clone-data. Removed before merging.
+name: Docs clone · compare with Webflow
 on:
   push:
     branches: [docs-clone]
-    paths: [".github/workflows/docs2-clone-samples.yml"]
-# also by hand
+    paths: [".github/workflows/docs2-clone-samples.yml", "docs2/tools/clone*.py"]
 permissions:
   contents: write
 jobs:
-  fetch:
+  compare:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch every docs page from staging
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the copy
         run: |
-          mkdir -p wf
-          python3 - <<'PY'
-          import json, sys, os
-          sys.path.insert(0, "docs2/tools")
-          import sync
-          cfg = json.load(open("docs2/tools/webflow.json"))
-          b = sync.build(".", cfg)
-          open("wf/slugs.txt", "w").write("\n".join(p["slug"] for p in b["pages"]) + "\n")
-          PY
-          n=0
-          while read -r s; do
-            curl -s -L -o "wf/$s.html" -w "%{http_code} $s\n" "https://bforartists.webflow.io/docs/$s" >> wf/status.txt
-            n=$((n+1))
-          done < wf/slugs.txt
-          curl -s -o wf/_home_live.html https://www.bforartists.co/docs/home
-          curl -s -o wf/_intro_live.html https://www.bforartists.co/docs/getting-started-introduction
-          echo "fetched $n" ; grep -vc '^200' wf/status.txt || true
-      - name: Push the pages to a temporary branch (docs-clone-data)
+          pip install -q -r docs2/tools/requirements.txt playwright
+          python -m playwright install --with-deps chromium > /dev/null
+          curl -sf -o shell.html https://bforartists.webflow.io/docs/getting-started-introduction
+          python docs2/tools/clone.py . --shell shell.html --out _site
+      - name: Screenshots, Webflow vs copy
         run: |
-          cd wf
+          (cd _site && python -m http.server 8080 > /dev/null 2>&1 &)
+          sleep 2
+          python docs2/tools/clone_shots.py https://bforartists.webflow.io http://localhost:8080 results \
+            home getting-started getting-started-introduction interface-tool-shelf editors-python-console \
+            workspaces workspaces-main assets-compositor-library editors-3d-viewport-mesh-edit-header \
+            advanced-reporting-a-bug keymap
+          cat results/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the results on a temporary branch (docs-clone-data)
+        run: |
+          cd results
           git init -q -b docs-clone-data
           git -c user.name=docs-bot -c user.email=docs-bot@users.noreply.github.com add -A
-          git -c user.name=docs-bot -c user.email=docs-bot@users.noreply.github.com commit -q -m "Webflow docs pages (temporary, for the clone comparison)"
+          git -c user.name=docs-bot -c user.email=docs-bot@users.noreply.github.com commit -q -m "Webflow vs copy screenshots (temporary)"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" docs-clone-data
