@@ -8,7 +8,7 @@ path:
   - "Hair Curves"
   - "Sculpt Mode"
 version: "5.1"
-status: draft
+status: needs-review
 icon: sculptmode_hlt
 summary: "Sculpt the hair curves with brushes: the menus, brushes, tool settings and context menus of Sculpt Mode."
 order: 20

@@ -8,7 +8,7 @@ path:
   - "Grease Pencil"
   - "Weight Paint"
 version: "5.1"
-status: draft
+status: needs-review
 icon: wpaint_hlt
 summary: "Paint vertex group weights on the grease pencil: menus, brushes and settings."
 order: 50
