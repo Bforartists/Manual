@@ -1168,6 +1168,10 @@ The second input strip, if the strip has one. Its image goes into the second Col
 
 Fades the effect with the built-in default, like other effect strips. The first Float input of the node group receives the fade factor.
 
+#### Node group inputs
+
+The other inputs of the node group show below Default Fade, so you can set their values for this strip. The Color inputs that get the input strips and the Float input that gets the fade factor are not listed.
+
 ## Source Panel
 
 ![Source Panel](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/source-panel.png)
