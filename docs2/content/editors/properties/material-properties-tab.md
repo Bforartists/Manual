@@ -169,7 +169,9 @@ Different objects may share the same mesh data. And if the material is linked to
 
 #### Open Shader Editor
 
-Opens a Shader Editor window with the node tree of the active material. Use it to edit the material nodes without switching to the Shading workspace. It works with EEVEE and Cycles.
+![Open Shader Editor button](/docs2/images/ui/interface/controls/open-node-editor-button.png)
+
+The button with the node tree icon at the right end of the material selector. It opens a Shader Editor window with the nodes of the active material. Use it to edit the material nodes without switching to the Shading workspace. It works with EEVEE and Cycles. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 #### Right Click menus
 
