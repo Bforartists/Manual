@@ -51,11 +51,13 @@ The **Smooth** brush leaves the ends of a stroke alone when it smooths **Thickne
 
 ![Clone](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-sculpt-mode/clone-2.png)
 
-Clones strokes. You first need to copy a stroke before you can clone it in sculpt mode.
+Pastes a copy of the strokes copied in Edit Mode at the mouse position with every click.
 
-This can be done in edit mode. Or you switch to one one of the mask selection modes. Then select a stroke. With circle select for example. Copy it with ctrl c. And then you should be able to clone the current stroke around with a mouse click.
+You first need to copy some strokes. Switch to Edit Mode, select the strokes and copy them with **Grease Pencil › Copy** in the header or the right-click menu. Then switch back to Sculpt Mode, pick the Clone tool and click in the viewport. Every click pastes another copy of the copied strokes at the mouse position.
 
-Note that it clones the whole stroke, and not just the selected stroke geometry. The clone brush is more of a copy and paste stroke tool.
+> **Tip:** Copy the selected strokes in Edit Mode with **Ctrl+C**.
+
+> **Note:** Copy copies what is selected. In the Stroke select mode it copies whole strokes, in the Point and Segment select modes only the selected points. The Clone brush is more of a copy and paste tool than a sculpt brush.
 
 #### Annotate tools
 
