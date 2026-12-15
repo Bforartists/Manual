@@ -3045,7 +3045,7 @@ Fine tune the offset of the texture in the brush.
 
 #### Stencil Texture Controls
 
-You can find the controls to modify the position, rotation and scale of the stencil texture in the Brush menu in the 3D view. This happens by Hotkeys.
+You can move, rotate and scale the stencil texture with the cage gizmo on the stencil, with the hotkeys, or with the entries in the **Brush** menu of the 3D View. See [Stencil Texture](../texture-paint.md#stencil-texture) for the gizmo and the keys, and [Brush menu](header.md#brush-menu) for the menu.
 
 ## Brush Settings Panel - Stroke Sub panel
 

@@ -70,6 +70,18 @@ It is as the name says a pure view mode. You can view your content.
 
 Paint mode allows to paint at your image material. The Paint mode is not available when you have a render result selected. You cannot paint at a render result. The render result is a special kind of image in this regards.
 
+#### Brush menu
+
+![Image Editor - Brush Menu](/docs2/images/editors/image-editor/header/image-editor-paint-mode-brush-menu.png)
+
+In Paint mode the header has a **Brush** menu. It lists the brush controls. The key of an entry is shown at the right of it.
+
+- **Brush Radius** (`X`), **Brush Strength** (`C`), **Texture Brush Angle** (`V`) and **Mask Texture Brush Angle** (Ctrl + V) start a radial control: move the mouse to change the value, then release the key.
+- **Swap Colors** (Ctrl + X) swaps the primary and the secondary brush color.
+- **Color Picker** (`S`) picks a color from the image.
+- **Move**, **Rotate** and **Scale Stencil Texture** and the same entries for the mask texture change the stencil of the brush texture. They only show when **Mapping** is **Stencil**. The keys and the cage gizmo are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
+- **Reset Stencil Texture position** and **Reset Stencil Mask Texture position** put the stencil back to its start position.
+
 ### Mask Mode
 
 This mode comes with masking functionality. You can mask out parts of the image.

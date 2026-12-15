@@ -35,6 +35,12 @@ Mesh › Vertex Paint: every menu, tool, sidebar tab and context menu of this mo
 
 ![Vertex Paint Mode - Brush Menu](/docs2/images/editors/3d-viewport/header/mesh-vertex-paint-mode-brush-menu/vertex-paint-mode-brush-menu.png)
 
+The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it.
+
+- **Brush Radius** (`X`), **Brush Strength** (`C`) and **Texture Brush Angle** (`V`) start a radial control: move the mouse to change the value, then release the key.
+- **Move**, **Rotate** and **Scale Stencil Texture** (Alt, Ctrl and Shift + Right Mouse) change the stencil of the brush texture. They only show when **Mapping** of the texture is **Stencil**. You can also use the cage gizmo, see [Stencil Texture](texture-paint.md#stencil-texture).
+- **Reset Stencil Texture position** puts the stencil back to its start position.
+
 #### Color Picker
 
 Allows you to pick a color in the 3D view. Hotkey tool!
@@ -744,7 +750,7 @@ The size of the texture in the brush.
 
 The former methods uses the textures for the brush. The method Stencil works different. You have your texture displayed in the workspace above the object, and you paint this texture onto your object with your pencil strokes.
 
-Note that the texture in the 3d space is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. See Brush menu, Stencil Texture controls.
+Note that the texture in the 3d space is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. Move, rotate and scale it with the cage gizmo or the hotkeys, see [Stencil Texture](texture-paint.md#stencil-texture).
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-vertex-paint-mode/brush-mapping-with-mapping-method-stencil-2.png)
 

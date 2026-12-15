@@ -858,3 +858,29 @@ Recalculate the sculpt BVH to improve performance.
 Switch to another object in Sculpt mode. The tool calls an object picker with which you can choose the object that you want to switch to.
 
 There is also a hotkey that works directly. Hover with the mouse over the object, and press `D` or `Z`. `Z` works the same way in the other modes, see [Transfer Mode](../../all-modes/header/select-menu.md#transfer-mode).
+
+# Brush menu
+
+## Sculpt Mode - Brush Menu
+
+![Sculpt Mode - Brush Menu](/docs2/images/editors/3d-viewport/header/mesh-sculpt-mode-brush-menu/sculpt-mode-brush-menu.png)
+
+The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it.
+
+### Brush Radius
+
+Starts a radial control. Press `X`, move the mouse to change the brush radius, then release the key.
+
+### Brush Strength
+
+The same for the brush strength, with `C`.
+
+### Texture Brush Angle
+
+The same for the angle of the brush texture, with `V`.
+
+### Stencil Texture entries
+
+Move, Rotate and Scale Stencil Texture change the stencil of the brush texture. They only show when **Mapping** of the texture is **Stencil**. Reset Stencil Texture position puts the stencil back to its start position. You can also use the cage gizmo on the stencil. The keys and the gizmo are explained in [Stencil Texture](../texture-paint.md#stencil-texture).
+
+> **Tip:** **Alt** + right mouse drag moves the stencil, **Ctrl** + right mouse drag rotates it, **Shift** + right mouse drag scales it.

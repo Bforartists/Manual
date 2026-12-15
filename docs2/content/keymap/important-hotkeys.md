@@ -230,10 +230,10 @@ Ctrl + Alt + F = Radial Control Mask Angle
 ```keymap-keys
 Alt + RMB = Move stencil Texture
 Shift + Ctrl + Alt + RMB = Move secondary stencil Texture
-Shift + RMB = Rotate stencil Texture
-Shift + Alt + RMB = Rotate secondary stencil Texture
-Ctrl + RMB = Scale stencil Texture
-Ctrl + Alt + RMB = Scale secondary stencil Texture
+Ctrl + RMB = Rotate stencil Texture
+Ctrl + Alt + RMB = Rotate secondary stencil Texture
+Shift + RMB = Scale stencil Texture
+Shift + Alt + RMB = Scale secondary stencil Texture
 ```
 
 
@@ -241,10 +241,10 @@ Ctrl + Alt + RMB = Scale secondary stencil Texture
 | -------------------------------- | ------------------------ |
 | Move stencil Texture | Alt + RMB |
 | Move secondary stencil Texture | Shift + Ctrl + Alt + RMB |
-| Rotate stencil Texture | Shift + RMB |
-| Rotate secondary stencil Texture | Shift + Alt + RMB |
-| Scale stencil Texture | Ctrl + RMB |
-| Scale secondary stencil Texture | Ctrl + Alt + RMB |
+| Rotate stencil Texture | Ctrl + RMB |
+| Rotate secondary stencil Texture | Ctrl + Alt + RMB |
+| Scale stencil Texture | Shift + RMB |
+| Scale secondary stencil Texture | Shift + Alt + RMB |
 
 
 ## Global keys
