@@ -8,7 +8,7 @@ path:
   - Header
   - Add Menu
   - Input
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: node
 summary: "Input nodes: Constant, Scene."
@@ -1173,7 +1173,7 @@ Depending on the Render passes that are enabled, other sockets are available. Se
 
 ![Render Layers with EEVEE light passes](/docs2/images/editors/compositor/header/add-menu-input-scene/render-passes-eevee.png)
 
-With EEVEE, the Light passes in the View Layer properties give these sockets: Diffuse Direct and Color, Glossy Direct and Color, and the new **Transmission Direct** and **Transmission Color**. The two Transmission sockets carry the light that goes through a surface, like glass. See [View Layer properties](../../../properties/view-layer-properties-tab.md).
+With EEVEE, the Light passes in the View Layer properties give these sockets: Diffuse Direct and Color, Glossy Direct and Color, and **Transmission Direct** and **Transmission Color**. The two Transmission sockets carry the light that goes through a surface, like glass. See [View Layer properties](../../../properties/view-layer-properties-tab.md).
 
 ##### Depth
 
