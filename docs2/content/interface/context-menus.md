@@ -30,3 +30,11 @@ Right-click any button, field or property to get:
 ## Context menus in headers
 
 Right-click an empty part of a header to show or hide the header, footer, tool shelf and sidebar, collapse the menus, or flip the header to the bottom.
+
+## Context menus in sidebars and tool shelves
+
+![Context menu of the sidebar tabs](/docs2/images/ui/interface/context-menu-sidebar-tabs.png)
+
+Right-click one of the tabs of a sidebar or tool shelf to get the menu of that region. It has **Search**, **Reset Panel Zoom**, **Flip Region to Left** (or Right) and **Compact Tabs**. After a separator, the last entry flips the region to the other side of the editor again.
+
+Right-click a button inside a sidebar or tool shelf and the button menu ends with **Flip Region**. With **Developer Extras** turned on in the Preferences, **Edit Source** comes after it, as the very last entry.

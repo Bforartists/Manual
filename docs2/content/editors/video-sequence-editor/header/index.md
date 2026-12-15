@@ -1187,6 +1187,18 @@ Replace selected strips at import.
 
 Import sound. A video is usually made of an image part and an audio part.
 
+![Sound options of Add Movie](/docs2/images/editors/video-sequence-editor/header/add-menu/movie-sound-tracks.png)
+
+When **Sound** is on, two buttons choose which audio tracks of the file become sound strips.
+
+###### All Tracks
+
+Adds one sound strip for every audio track of the file.
+
+###### Single Track
+
+Adds only one audio track. The **Track Index** field appears and sets which track it is. The first track is 0. The strip keeps this index, see Track Index in the Strip tab of the sidebar.
+
 ##### Use Movie Frame rate
 
 Use the frame rate of the video to keep video and audio in sync.
@@ -1424,6 +1436,10 @@ Moves the selected strip(s).
 ##### Move/Extend from Current Frame
 
 Extends the selected strips relative to the frame indicator and the mouse position. All selected strip handles to the mouse side of the current frame indicator will transform together.
+
+While you extend, the moving strip ends snap to other strips, to markers and to the frame indicator. Only the strips and handles that move are used as snap sources.
+
+> **Tip:** Press **E** to start Time Extend. Hold **Ctrl** to turn the snapping off, or on again when snapping is off.
 
 ##### Slip Strip Contents
 

@@ -503,7 +503,7 @@ Read USD PrimVars as mesh attributes.
 
 ##### Subdivision
 
-Import Subdivision.
+Import Subdivision. A mesh with the `bilinear` scheme comes in with a **Simple** subdivision, a mesh with `catmullClark` with a Catmull-Clark subdivision.
 
 ##### Validate Meshes
 
@@ -623,6 +623,8 @@ The scale of the svg import.
 
 FBX is a proprietary file format from Autodesk. FBX is a general file format that is able to store and load animation.
 
+![Import FBX options](/docs2/images/editors/topbar-and-statusbar/topbar-menus/file-menu/fbx-import-options.png)
+
 #### General
 
 ![General](/docs2/images/editors/topbar-and-statusbar/topbar-menus/file-menu/general-2.png)
@@ -631,6 +633,10 @@ FBX is a proprietary file format from Autodesk. FBX is a general file format tha
 
 Scale factor at import.
 
+##### Bake Space Transform
+
+Applies the unit, scale and axis conversion to the geometry and the bones. Without it, the conversion is stored in the root transforms of the objects, so they can show a rotation or scale after the import.
+
 ##### Custom Properties
 
 Import User properties as Custom properties
@@ -638,6 +644,18 @@ Import User properties as Custom properties
 ##### Enums as Strings
 
 Store enumeration values as strings.
+
+#### Manual Orientation
+
+Tick the checkbox in the panel header to set the orientation of the FBX file yourself, instead of using the one stored in the file. Use it when a file comes in rotated.
+
+##### Forward Axis
+
+The axis of the file that points forward. The default is -Z.
+
+##### Up Axis
+
+The axis of the file that points up. The default is Y.
 
 #### Geometry
 
@@ -682,6 +700,10 @@ Adjust an offset in frames for the imported animation.
 #### Armature
 
 ![Armature](/docs2/images/editors/topbar-and-statusbar/topbar-menus/file-menu/armature.png)
+
+##### Auto Bone Orientation
+
+Rotates the bones so that they point along the skeleton. This gives bones with a better direction and length after the import. It is on by default.
 
 ##### Ignore Leaf Bones
 
@@ -1385,6 +1407,8 @@ Import meshes.
 
 Export lights.
 
+Area lights are written with the USD shaping settings. The **Spread** of the light becomes the cone angle, so the shape of the light beam is kept.
+
 ##### World Dome Light
 
 Export World Dome Light.
@@ -1438,6 +1462,8 @@ Export the geometry triangulated.
 ![Subdivision](/docs2/images/editors/topbar-and-statusbar/topbar-menus/file-menu/subdivision.png)
 
 How Subdivision will be mapped to USD.
+
+**Best Match** writes a Catmull-Clark subdivision as `catmullClark` and a **Simple** subdivision as `bilinear`. **Ignore** and **Tessellate** write no subdivision scheme.
 
 #### Rigging
 
@@ -2120,6 +2146,16 @@ What data to export. The menu items should be self explaining.
 
 —
 
+##### Scene Graph Extensions sub panel
+
+###### KHR Node Visibility
+
+Writes the visibility of the objects into the file with the `KHR_node_visibility` extension. Hidden objects stay hidden in apps that support the extension. It is off by default. When you import a glTF file, Bforartists reads the extension and hides the objects that the file marks as hidden.
+
+##### Point Clouds sub panel
+
+Tick the checkbox in the panel header to export point clouds. A point cloud that has the Gaussian splat attributes (position, scale, rotation, opacity and the spherical harmonics colors) is written as a Gaussian splat with the `KHR_gaussian_splatting` extension. Any other point cloud is written as plain points, with its color attribute if it has one. On import, a file that holds Gaussian splats comes in as a point cloud displayed as splats.
+
 ##### Mesh sub panel
 
 ![Mesh sub panel](/docs2/images/editors/topbar-and-statusbar/topbar-menus/file-menu/mesh-sub-panel.png)
@@ -2268,6 +2304,8 @@ Remove Armature object if possible. If Armature has multiple root bones, object 
 ###### Flatten Bone Hierarchy
 
 Flattens bone hierarchy. Useful in cases of non-decomposable transformation matrices.
+
+> **Note:** The visibility of a bone follows its bone collections. When one of the collections is set to **Solo**, only the solo state counts, and the bones of the soloed collections are the visible ones.
 
 ##### Skinning sub panel
 

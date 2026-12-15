@@ -43,6 +43,8 @@ Sculpt brushes.
 
 The brushes names are pretty self expanatory
 
+The **Smooth** brush leaves the ends of a stroke alone when it smooths **Thickness**, **Strength** or **UVs**. The thickness at the start and the end of a stroke stays the same, which keeps strokes looking clean.
+
 #### Clone
 
 ![Clone](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-sculpt-mode/clone.png)

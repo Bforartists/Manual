@@ -2537,3 +2537,17 @@ This panel just shows when you turn on the Developer Extras in the Interface tab
 
 Here you may find some experimental settings from the Blender development. We will not cover them here. They change very quick. Use at own risk!
 
+Each setting has a link to the Blender discussion about it. A few of them change the interface in a way that is worth knowing:
+
+#### Use New Data-Block ID Selector
+
+Replaces the row of quick buttons next to a data-block selector (single user, fake user, new copy and unlink) with one drop-down menu at the end of the selector. See [Data-Block Selector](../interface/properties.md#data-block-selector) in the Interface chapter.
+
+#### New Animfilter
+
+Turns on the new animation channel filtering. The Dope Sheet header gets a **Minimal Grouping** button then. See the [Dope Sheet](dope-sheet/index.md).
+
+#### Dynamic Overrides
+
+Turns on a new override system by Blender. A **Scene Dynamic Overrides** panel shows up in the Scene properties. It is in an early state.
+
