@@ -418,7 +418,7 @@ The opacity of the UV wireframe.
 
 ![Display as](/docs2/images/editors/uv-editor/header/header-tools-and-options/display-as.png)
 
-How to display the UV wireframe.
+How to display the UV wireframe. Each style has an icon, drawn in the style it stands for: **Outline**, **Dash**, **Black** and **White**.
 
 ##### Modified Edges
 
