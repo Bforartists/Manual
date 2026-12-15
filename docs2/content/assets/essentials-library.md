@@ -153,7 +153,7 @@ Modifier-ready node groups that build new geometry from the object. You can add 
 
 ![Generate](/docs2/images/editors/asset-browser/asset-browser-essentials-asset-library/generate.png)
 
-Added as a modifier, the panel of a node group lines up all its inputs in one column, including the Object, Menu and Image inputs. The pictures below show the modifier panels.
+Added as a modifier, the panel of a node group shows each input with its name on the left and its value on the right. Object, Menu and Image inputs line up with the other inputs, so all values start at the same place. The pictures below show the modifier panels.
 
 #### Array
 
