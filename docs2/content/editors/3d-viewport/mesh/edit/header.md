@@ -57,7 +57,7 @@ Simply expand the add menu by clicking it, and start to type in the term that yo
 
 ![Legacy](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-edge-menu/legacy.png)
 
-The legacy sub menu contains tools that exists in the tool shelf already. It has four entries: Inset Faces, Extrude Faces, Extrude Faces Along Normals and Extrude Individual Faces. It's the old way to do things. Different to the tools in the tool shelf, these tools are usually modal. And performs once. You have to call them again in case you want to repeat the tool.
+The legacy sub menu contains tools that exists in the tool shelf already. It's the old way to do things. Different to the tools in the tool shelf, these tools are usually modal. And performs once. You have to call them again in case you want to repeat the tool.
 
 #### Bevel Edges
 
@@ -640,7 +640,7 @@ The faces menu is just visible for Mesh objects. It provides tools to work with 
 
 ![Legacy](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/legacy.png)
 
-The legacy sub menu contains tools that exists in the tool shelf already.
+The legacy sub menu contains tools that exists in the tool shelf already: Inset Faces, Extrude Faces, Extrude Faces Along Normals and Extrude Individual Faces.
 
 It's the old way to do things. Different to the tools in the tool shelf, these tools are usually modal. And performs once. You have to call them again in case you want to repeat the tool.
 
