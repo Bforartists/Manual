@@ -6,8 +6,8 @@ path:
   - Editors
   - Properties Editor
   - View Layer Properties Tab
-version: "5.1"
-status: draft
+version: "5.4"
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.4 Editors - Properties Editor - View Layer Properties Tab.odt
@@ -142,6 +142,12 @@ Deliver Grease Pencil pass.
 #### Specular
 
 **Light**: Deliver specular direct pass. · **Color**: Deliver specular color pass.
+
+#### Transmission
+
+Passes for light that goes through a surface, like glass. **Light**: Deliver transmission direct pass. · **Color**: Deliver transmission color pass.
+
+> **Note:** In the Compositor, the Render Layers node shows these passes as the **Transmission Direct** and **Transmission Color** sockets. See [Render Layers](../compositor/header/add-menu/input.md).
 
 #### Volume
 
