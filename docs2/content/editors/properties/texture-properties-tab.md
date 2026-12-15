@@ -881,7 +881,7 @@ Uses a Constant Interpolation for the color stops.
 
 ![Color Ramp](/docs2/images/ui/properties/modifiers/grease-pencil-color/color-ramp.png)
 
-The color band. A click at one of the color stops makes it the active one. You can move the color stops by clicking at them and dragging them around.
+The color band. A click at one of the color stops makes it the active one. You can move the color stops by clicking at them and dragging them around. Double click a color stop to open its color picker.
 
 #### Active Color Stop elements
 

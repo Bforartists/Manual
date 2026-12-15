@@ -550,6 +550,8 @@ Add a new folder.
 
 Adds a bookmark in the file browser tool shelf in the Bookmark panel.
 
+If the folder is already in the list, no second bookmark is made. Bforartists shows the message **Already bookmarked** with the folder path instead.
+
 
 
 ### Display Mode

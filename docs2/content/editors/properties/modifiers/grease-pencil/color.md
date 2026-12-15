@@ -9,7 +9,7 @@ path:
   - Modifiers tab
   - Color modifiers
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.9.10 Editors - Properties Editor - Modifiers Properties Tab - Grease Pencil - Color Modifiers.odt
@@ -311,7 +311,7 @@ Defines the tint gradient color for mixing with the original vertex color.
 
 ![Color Ramp](/docs2/images/ui/properties/modifiers/grease-pencil-color/color-ramp.png)
 
-The color band. A click at one of the color stops makes it the active one. You can move the color stops by clicking at them and dragging them around.
+The color band. A click at one of the color stops makes it the active one. You can move the color stops by clicking at them and dragging them around. Double click a color stop to open its color picker.
 
 ###### Active Color Stop elements
 

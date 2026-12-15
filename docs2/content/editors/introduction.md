@@ -205,6 +205,10 @@ Adds the operator to the quick favourites menu.
 
 Allows you to assign a shortcut or edit the existing shortcut.
 
+![Assign Shortcut on a brush property](/docs2/images/editors/introduction/assign-shortcut-brush-property.png)
+
+Brush properties can get a shortcut too. Right click a brush setting in the sidebar, for example **Direction**, and choose **Assign Shortcut**.
+
 #### Online Python Reference
 
 Opens the Blender Python Reference. Note that this link goes to the Blender page.

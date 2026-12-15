@@ -8,7 +8,7 @@ path:
   - "Grease Pencil"
   - "Sculpt Mode"
 version: "5.1"
-status: draft
+status: needs-review
 icon: sculptmode_hlt
 summary: "Sculpt the grease pencil with brushes: the menus, brushes, tool settings and context menus of Sculpt Mode."
 order: 30
@@ -42,6 +42,8 @@ The brushes settings are covered in the chapter 25.1.8 Editors - Properties Edit
 Sculpt brushes.
 
 The brushes names are pretty self expanatory
+
+The **Smooth** brush leaves the ends of a stroke alone when it smooths **Thickness**, **Strength** or **UVs**. The thickness at the start and the end of a stroke stays the same, which keeps strokes looking clean.
 
 #### Clone
 

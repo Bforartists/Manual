@@ -85,6 +85,8 @@ The button is greyed out when the data can't be edited, for example linked data 
 
 You may stumble across color pickers in the UI. When you do a painting job for example. This allows you to adjust color for the specific task. Like adjusting the brush color.
 
+The picker has two modes, **RGB** and **HSV** (**HSL** when the picker type in the Preferences is set to HSL). Sliders can show **Linear** or **Perceptual** values. The picker remembers the mode and the color space you used last, and opens with them the next time.
+
 ## Widgets
 
 There are various widget types in Bforartists to find. Most of them in the 3D View. Widgets allows you to manipulate the transformation along one or more axis.
