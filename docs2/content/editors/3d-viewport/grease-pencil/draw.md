@@ -1520,7 +1520,7 @@ Show transparent lines to use as boundary for filling.
 
 ##### Limit to Viewport
 
-Threshold to consider a color as transparent for filling.
+Fills only the areas that you see in the viewport. Only with the Pixel fill solver.
 
 ##### Auto-Remove Fill Guides
 
