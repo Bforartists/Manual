@@ -1,0 +1,11 @@
+{
+ "pages": {
+  "docs2/content/editors/3d-viewport/grease-pencil/draw.md": "editors/3d-viewport/grease-pencil/draw.html",
+  "docs2/content/editors/3d-viewport/grease-pencil/edit.md": "editors/3d-viewport/grease-pencil/edit.html",
+  "docs2/content/editors/3d-viewport/grease-pencil/sculpt.md": "editors/3d-viewport/grease-pencil/sculpt.html",
+  "docs2/content/editors/3d-viewport/grease-pencil/vertex-paint.md": "editors/3d-viewport/grease-pencil/vertex-paint.html",
+  "docs2/content/editors/3d-viewport/grease-pencil/weight-paint.md": "editors/3d-viewport/grease-pencil/weight-paint.html",
+  "docs2/content/editors/3d-viewport/hair-curves/sculpt.md": "editors/3d-viewport/hair-curves/sculpt.html"
+ },
+ "images": 352
+}
