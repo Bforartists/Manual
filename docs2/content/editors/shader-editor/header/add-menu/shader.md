@@ -519,7 +519,7 @@ Shader output.
 
 The OpenPBR BSDF is an all-in-one surface shader that follows the **OpenPBR Surface** standard (version 1.1.2). Use it when you share materials with other programs that speak OpenPBR, or when you want a material that looks the same in every renderer that supports the standard. Like the Principled BSDF, it stacks several layers: a base of metal or dielectric (non-metal), with optional transmission, subsurface, coat, fuzz, emission and thin film on top. Each layer has its own panel on the node; open a panel to see its inputs.
 
-> **Note:** EEVEE does not support all of the node. It ignores Specular and Coat Roughness Anisotropy, the Transmission Depth, Scatter, Scatter Anisotropy and Dispersion inputs, and the whole Thin Film panel. Cycles supports everything.
+> **Note:** EEVEE does not support all of the node. It ignores Specular and Coat Roughness Anisotropy (and so the Coat Tangent), the Transmission Depth, Scatter, Scatter Anisotropy and Dispersion inputs, and the whole Thin Film panel. Cycles supports everything.
 
 #### Inputs
 
@@ -559,7 +559,7 @@ The shiny reflection of the base.
 
 Data type: Float (factor).
 
-Strength of the specular reflection. At 0.0 the reflection disappears; above 1.0 the surface reflects more than the IOR alone would give.
+Strength of the specular reflection. At 0.0 the reflection disappears. A linked value above 1.0 makes the surface reflect more than the IOR alone would give.
 
 ###### Color
 
