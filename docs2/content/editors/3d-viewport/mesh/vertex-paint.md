@@ -656,7 +656,7 @@ The brush mapping method Tiled tiles the brush stroke at the surface. The mappin
 
 ###### Angle
 
-The angle of the brush.
+The angle is in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -676,15 +676,7 @@ The brush mapping method View Plane simply paints onto the surface. The mapping 
 
 ###### Angle
 
-The angle of the brush.
-
-###### Rake
-
-The angle follows the direction of the brush stroke.
-
-###### Random
-
-The brush angle gets set random.
+The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -720,15 +712,7 @@ The brush mapping method Random paints onto the surface, and randomizes the text
 
 ###### Angle
 
-The angle of the brush.
-
-###### Rake
-
-The angle follows the direction of the brush stroke.
-
-###### Random
-
-The brush angle gets set random.
+The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -932,11 +916,23 @@ Average multiple input samples together to smooth the brush stroke.
 
 The brush lags behind the mouse position, and produces a much smoother stroke by that. · **Smooth Stroke Radius Edit Box**: Is just active when Smooth Stroke is activated. Adjust the radius of the smoothing. · **Smooth Stroke Factor Edit Box**: Is just active when Smooth Stroke is activated. Adjust the factor of the smoothing.
 
-### Brush Settings Panel - Falloff Sub panel
+### Brush Settings Panel - Shape Sub panel
 
-![Brush Settings Panel - Falloff Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-vertex-paint-mode/brush-settings-panel-falloff-sub-panel.png)
+![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-vertex-paint-mode/brush-settings-panel-shape-sub-panel.png)
 
-The curve panel allows you to define different falloffs methods for the border of the brush.
+The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. The curve below the presets defines how the border of the brush fades out.
+
+#### Rake
+
+The angle of the brush follows the direction of the stroke. The checkbox is aligned to the left.
+
+#### Angle
+
+The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in the Texture and Texture Mask panels. They belong to the brush now, not to the texture.
+
+#### Random Angle
+
+The angle of the brush is random for each dab. The checkbox is aligned to the left. Tick it to show the field with the largest random angle.
 
 #### Selecting Points
 

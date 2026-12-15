@@ -602,9 +602,7 @@ The brush mapping method Tiled tiles the brush stroke at the surface. The mappin
 
 ##### Angle
 
-![Angle](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/angle.png)
-
-The angle of the brush.
+The angle is in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -622,7 +620,7 @@ The brush mapping method View Plane simply paints onto the surface. The mapping 
 
 ###### Angle
 
-The angle of the brush. · **Rake**: The angle follows the direction of the brush stroke. · **Random**: The brush angle gets set random.
+The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -656,17 +654,7 @@ The brush mapping method Random paints onto the surface, and randomizes the text
 
 ##### Angle
 
-![Angle](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/angle-3.png)
-
-The angle of the brush.
-
-###### Rake
-
-The angle follows the direction of the brush stroke.
-
-###### Random
-
-The brush angle gets set random.
+The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ##### Brush Mapping with mapping method Stencil
 
@@ -780,7 +768,7 @@ A dropdown box to choose the mask pressure mode for tablets.
 
 ###### Angle
 
-The angle of the brush. · **Rake**: The angle follows the direction of the brush stroke. · **Random**: The brush angle gets set random.
+The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -806,7 +794,7 @@ A dropdown box to choose the mask pressure mode for tablets.
 
 ###### Angle
 
-The angle of the brush. · **Rake**: The angle follows the direction of the brush stroke. · **Random**: The brush angle gets set random.
+The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -1054,11 +1042,23 @@ Jitter in screen space, or relative to the brush size.
 - **Smooth Stroke Radius Edit Box**: Is just active when Smooth Stroke is activated. Adjust the radius of the smoothing.
 - **Smooth Stroke Factor Edit Box**: Is just active when Smooth Stroke is activated. Adjust the factor of the smoothing.
 
-### Brush Settings Panel - Falloff Sub panel
+### Brush Settings Panel - Shape Sub panel
 
-![Brush Settings Panel - Falloff Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-settings-panel-falloff-sub-panel.png)
+![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-settings-panel-shape-sub-panel.png)
 
-The Falloff panel allows you to define different falloffs methods for the border of the brush.
+The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. The **Normal Falloff** sub panel is part of it.
+
+#### Rake
+
+The angle of the brush follows the direction of the stroke. The checkbox is aligned to the left.
+
+#### Angle
+
+The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in the Texture and Texture Mask panels. They belong to the brush now, not to the texture.
+
+#### Random Angle
+
+The angle of the brush is random for each dab. The checkbox is aligned to the left. Tick it to show the field with the largest random angle.
 
 #### Presets
 

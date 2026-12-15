@@ -1154,11 +1154,23 @@ Adjust the radius of the smoothing.
 
 Adjust the factor of the smoothing.
 
-## Brush Settings Panel - Falloff Sub panel
+## Brush Settings Panel - Shape Sub panel
 
-![Brush Settings Panel - Falloff Sub panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-settings-panel-falloff-sub-panel.png)
+![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-settings-panel-shape-sub-panel.png)
 
-The curve panel allows you to define different falloffs methods for the border of the brush.
+The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. In the Image Editor tool header it is the **Shape** popover. It replaces the Falloff popover. The curve below the presets defines how the border of the brush fades out.
+
+### Rake
+
+The angle of the brush follows the direction of the stroke. The checkbox is aligned to the left.
+
+### Angle
+
+The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in the Texture and Texture Mask panels. They belong to the brush now, not to the texture.
+
+### Random Angle
+
+The angle of the brush is random for each dab. The checkbox is aligned to the left. Tick it to show the field with the largest random angle.
 
 ### Selecting Points
 
