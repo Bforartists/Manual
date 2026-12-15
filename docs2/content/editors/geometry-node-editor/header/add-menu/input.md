@@ -215,6 +215,26 @@ Data type: Material.
 
 The material output.
 
+### Menu
+
+![Menu](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/menu.png)
+
+Provides one choice of a menu for nodes that have a menu socket, for example a Menu Switch node or a group input of type Menu. Use it to set the same choice for several nodes at once. The node shows Menu Undefined until you connect it to a menu socket. Then it takes over the list of choices of that socket, and you pick one in the node.
+
+#### Properties
+
+##### Menu
+
+The list of choices and the one that is picked.
+
+#### Outputs
+
+##### Menu
+
+Data type: Menu.
+
+The picked choice.
+
 ### Object
 
 ![Object](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/object.png)
@@ -265,7 +285,7 @@ Gives you a sound from the file as a socket. Use it to feed a sound into nodes t
 
 ##### Sound
 
-The sound to output. Pick one that is already in the file, or use the folder button to open an audio file.
+The sound to output. Pick one that is already in the file, or click **Open** to load an audio file.
 
 #### Outputs
 
