@@ -18,36 +18,48 @@ You can tear off almost anything: header menus and their submenus, popovers, dro
 
 ## Tear off a menu
 
-![The Tear Off Menu row at the top of the Object menu](/docs2/images/ui/interface/tear-off/tear-off-menu-row.png)
+![The grip bar at the top of the Object menu](/docs2/images/ui/interface/tear-off/tear-off-menu-row.png)
 
-Every menu starts with a **Tear Off Menu** row, above its first entry.
+Every menu starts with a thin **Tear Off** row above its first entry. It holds a short, dim **grip bar**, like the handle on the edge of a region that you can resize. It takes little room, so the real entries of the menu stay at the top.
+
+![The grip bar under the mouse: it fills the row and gets brighter](/docs2/images/ui/interface/tear-off/tear-off-row-hover.png "small")
+
+When the mouse moves over the row, the bar grows to the full width of the menu and gets brighter. That shows you where to grab. With **Reduce Motion** on in the Preferences, the bar changes at once, without the short animation.
 
 - **Click** the row: the menu turns into a tear-off right where it is.
 - **Drag** the row: you carry the new tear-off away with the mouse, and it lands where you let go.
 
 ![The Snap menu as a tear-off over the 3D View](/docs2/images/ui/interface/tear-off/tear-off-snap.png)
 
-A torn-off menu works like the menu it came from: click an entry to run it. It just doesn't close afterwards. Its title bar holds the name of the menu, a grip to move it, a pin and an **X** to close it.
+A torn-off menu works like the menu it came from: click an entry to run it. It just doesn't close afterwards. Its title bar holds a grip to move it, the name of the menu, the **Pin to Mode** button, a pin to collapse it and an **X** to close it.
 
 ### Submenus
 
-![The Snap submenu of a torn-off Object menu, with its own Tear Off Menu row](/docs2/images/ui/interface/tear-off/tear-off-submenu.png)
+![The Snap submenu of a torn-off Object menu, with its own grip bar](/docs2/images/ui/interface/tear-off/tear-off-submenu.png)
 
-Submenus open from a tear-off as usual, and they have their own **Tear Off Menu** row too. So you can tear off a whole menu, or only the one submenu that you need.
+Submenus open from a tear-off as usual, and they have their own grip bar too. So you can tear off a whole menu, or only the one submenu that you need.
 
 ### Dropdowns and popovers
 
 ![The Transform Pivot Point dropdown as a tear-off, following the header](/docs2/images/ui/interface/tear-off/tear-off-enum.png)
 
-Dropdowns of a setting, such as the Transform Pivot Point in the 3D View header, also have a **Tear Off Menu** row. A torn-off dropdown stays live: it always shows the current value, and when you pick a value in it, the header shows the new one too. In the picture, 3D Cursor was picked in the tear-off, and the header button changed with it.
+Dropdowns of a setting, such as the Transform Pivot Point in the 3D View header, also start with the grip bar. A torn-off dropdown stays live: it always shows the current value, and when you pick a value in it, the header shows the new one too. In the picture, 3D Cursor was picked in the tear-off, and the header button changed with it.
 
-Popovers, such as the Viewport Gizmos and Viewport Overlays popovers of the 3D View header, start with a **Tear Off Panel** row instead. It works the same way: click it, or drag it away.
+Popovers, such as the Viewport Gizmos and Viewport Overlays popovers of the 3D View header, start with the same grip bar. It works the same way: click it, or drag it away.
+
+### Specials menus of lists
+
+![The Material Specials menu, with the grip bar at the top](/docs2/images/ui/interface/tear-off/tear-off-specials.png)
+
+The small dropdown menus next to a list, such as **Material Specials**, **Vertex Group Specials** or **Shape Key Specials**, also start with the grip bar. Tear one off to keep the list tools at hand while you work in the list. A torn-off specials menu is saved with the file like any other tear-off.
+
+The context menus that open with a right-click have no grip bar. They can't be torn off.
 
 ## Tear off a panel
 
 ![Tear Off Panel in the context menu of a sidebar panel](/docs2/images/ui/interface/tear-off/tear-off-panel-entry.png)
 
-Panels have no Tear Off row. Tear them off in one of two ways:
+Panels have no grip bar. Tear them off in one of two ways:
 
 - **Shift+drag** the panel header out of its place.
 - **Right-click** the panel header and choose **Tear Off Panel**.
@@ -97,7 +109,30 @@ When tear-offs overlap, the one you clicked last is on top, as with windows. Any
 
 ## Where tear-offs show
 
-A tear-off belongs to the **workspace**, the **editor** and the **mode** where you made it. Switch to another workspace, change the editor or leave the mode, and it hides. Come back, and it shows again where you left it. So a tear-off from Edit Mode doesn't get in your way in Object Mode, and a tear-off of the 3D View doesn't float over the Shader Editor.
+A tear-off belongs to the **workspace** and the **editor** where you made it. Switch to another workspace or change the editor, and it hides. Come back, and it shows again where you left it. So a tear-off of the 3D View doesn't float over the Shader Editor.
+
+Some tear-offs also belong to a **mode**. Bforartists picks this for you when you tear them off:
+
+- **Pinned to the mode:** the menus and dropdowns of the 3D View, and the 3D View panels that belong to a mode, such as the tool settings and the Options panel. They also count as pinned when you tear them off the Tool tab of the Properties editor. A tear-off from Edit Mode doesn't get in your way in Object Mode.
+- **Shown in all modes:** everything else. These are the tear-offs of other editors (Properties, Outliner, the node editors, the top bar), and the 3D View panels that don't belong to a mode, such as Item > Transform, View, the tool shelf and most add-on tabs.
+
+### Pin to Mode
+
+![The Pin to Mode button and its tooltip in the title bar of a tear-off](/docs2/images/ui/interface/tear-off/tear-off-pin-to-mode.png)
+
+The **Pin to Mode** button in the title bar, left of the pin, shows and changes this choice. Click it to switch between the two:
+
+![A tear-off pinned to Object Mode](/docs2/images/ui/interface/tear-off/tear-off-mode-object.png)
+
+- **The icon of a mode:** the tear-off is pinned to that mode and shows only there.
+
+![A tear-off that shows in all modes: the hand icon](/docs2/images/ui/interface/tear-off/tear-off-mode-all.png)
+
+- **A hand:** the tear-off is "at hand" and shows in all modes. Click the hand to pin the tear-off to the mode you are in now.
+
+A collapsed tear-off shows the same icon. In a narrow tool shelf there is no room for the button, so the tear-off keeps its title instead. The choice is saved with the file and the startup file.
+
+> **Note:** Tear-offs from files saved with an older build stay pinned to their mode until you click the button. Other kinds of modes, such as UV or Paint in the Image Editor, don't count here.
 
 ### Panels of the Properties editor
 
@@ -126,4 +161,4 @@ The tear-offs are stored in a way that Blender doesn't read, so a file with tear
 
 **Preferences > Interface > Display > Tear-Off Menus and Panels** switches the feature on and off. It is on by default.
 
-When it is off, menus have no Tear Off row and panels no Tear Off Panel entry, and menus behave as in Blender. Open tear-offs close, and come back when you turn the option on again.
+When it is off, menus have no grip bar and panels no Tear Off Panel entry, and menus behave as in Blender. Open tear-offs close, and come back when you turn the option on again.

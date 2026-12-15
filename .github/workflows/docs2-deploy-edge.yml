@@ -1,0 +1,46 @@
+# ☁️ Deploys the "serve the website's files from Cloudflare" Worker (docs2/worker/edge).
+#
+# Runs after a merge that changes the Worker, or by hand (Actions → this workflow → Run workflow).
+# Uses the repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same as the edit gateway).
+# The Worker is deployed without routes: it is switched on in the Cloudflare dashboard (see its README),
+# so a merge never changes the live site by itself.
+
+name: Docs 2.0 deploy edge
+
+on:
+  push:
+    branches: [master]
+    paths: ["docs2/worker/edge/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test the Worker
+        run: node docs2/worker/edge/test/test.mjs
+      - name: Deploy the Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "3.114.0"
+          workingDirectory: docs2/worker/edge
+          command: deploy
+      - name: Check it answers
+        run: |
+          # A new workers.dev address can take a minute to answer after the first deploy: try for 2 minutes.
+          for i in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" https://bfa-edge.trinumedia.workers.dev/)
+            [ "$code" = "200" ] && break
+            sleep 10
+          done
+          echo "bfa-edge answers on workers.dev: HTTP $code (200 = deployed)" >> "$GITHUB_STEP_SUMMARY"
+          [ "$code" = "200" ]

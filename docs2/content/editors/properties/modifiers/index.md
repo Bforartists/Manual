@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties
   - Modifiers tab
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -289,9 +289,7 @@ Manage the nodes. If there is no geometry node tree for the current object, then
 
 ![Open Geometry Nodes Editor](/docs2/images/ui/properties/modifiers/open-geometry-nodes-editor.png)
 
-Opens a new window with a Geometry Node Editor that shows this modifier's node group. Handy when your workspace has no node editor: you can edit the nodes right away and close the window when you're done. 
-
-> **Important:** This will open the active geometry nodes modifier. If you have multiple geometry nodes modifiers, this button will open the active modifier outlined in blue. 
+The button with the node tree icon at the right end of the node group selector of the modifier. It opens a new window with a Geometry Node Editor that shows this modifier's node group. Handy when your workspace has no node editor: you can edit the nodes right away and close the window when you're done. Each Geometry Nodes modifier has its own button, so it always opens the node group of its own modifier. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 ### Geometry Nodes Assets
 

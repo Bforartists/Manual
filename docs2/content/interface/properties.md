@@ -6,7 +6,7 @@ path:
   - The Interface
   - Components
   - Menus, buttons and controls
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -53,6 +53,29 @@ When it's a default value between 0 and 1 then it usually snaps in 0.1 steps. Wh
 A drop down box is another kind of a menu. Usually you choose something here. Like a special setting. Or when you add a modifier. A list drop down box can show you the loaded textures for example. and allow you to choose another one.
 
 ![Drop down box](/docs2/images/ui/interface/controls/drop-down-box-2.png)
+
+## Data-Block Selector
+
+![Data-block selector of a material](/docs2/images/ui/interface/controls/data-block-selector.png)
+
+A **data-block selector** picks which data a property uses, for example the material of a slot, the world of the scene or the node group of a modifier. It is a row of buttons: the browse button opens the list of data of this kind, the name field shows and renames the data, and the buttons after it make the data a single user, keep it with a fake user, make a new copy or unlink it. Which buttons show depends on the property.
+
+### Open Node Editor
+
+![Open Node Editor button](/docs2/images/ui/interface/controls/open-node-editor-button.png)
+
+In the Properties editor, a selector for data that holds nodes has one more button at its right end, with the node tree icon. It opens a new window with the matching node editor and these nodes loaded, so you can edit the nodes without changing your workspace. Close the window when you are done; your changes stay.
+
+It shows for:
+
+- **Materials** and **worlds**: opens the Shader Editor.
+- **Brush textures** in the Texture tab: opens the Texture Node Editor.
+- The node group of a **Geometry Nodes modifier**: opens the Geometry Node Editor.
+- The node group of a **scene effect** (Compositor tab) and, in the Video Sequencer, of a **Compositor strip** or a strip's **Compositor modifier**: opens the Compositor.
+
+The button is greyed out when the data can't be edited, for example linked data from another file.
+
+> **Note:** With **Preferences > Experimental > Use New Data-Block ID Selector** turned on, the quick buttons are replaced by a drop-down menu at the end of the selector. **Open Node Editor** is then an entry at the bottom of that menu.
 
 ## Color Picker
 
