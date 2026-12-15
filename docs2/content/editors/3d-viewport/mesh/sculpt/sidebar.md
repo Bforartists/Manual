@@ -195,6 +195,8 @@ The second button behind the edit box enables global radius size. Any modificati
 
 ### Size Unit
 
+![Size Unit](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/size-unit.png)
+
 Display the radius value in view units or in scene units. View units are by default in pixels, scene units in meters.
 
 ### Strength
@@ -3593,25 +3595,25 @@ Starts the remesh operation.
 
 ![Symmetry Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/symmetry-panel.png)
 
-The Symmetry Lock panel contains tools around symmetry and lock features. Here you can turn on or off mirroring along axis, etc.
+The Symmetry panel contains the mirror, lock and tiling settings of Sculpt Mode, Radial Symmetry and the Symmetrize tool.
 
 ### Mirror
 
 ![Mirror](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/mirror.png)
 
-Mirror sculpt along activated axis. By default the mirroring is activated around X axis.
+Mirror sculpt along activated axis.
 
-The same buttons plus the whole Symmetry Lock Panel as a drop down menu can also be found in the tool settings bar as icon buttons. This allows quicker access and better visual control which mirror axis is currently active.
+The X, Y and Z mirror buttons are also in the tool settings bar. The arrow next to them opens the whole Symmetry panel as a popover (picture above).
 
-#### Lock
+### Lock
 
 Disallow vertices movement in locked axis direction.
 
-#### Tiling
+### Tiling
 
 Produces a mesh that is tilable in the activated directions.
 
-#### Feather
+### Feather
 
 Reduce the strength of the brush where it overlaps symmetrical daubs.
 
