@@ -8,7 +8,7 @@ path:
   - "Header"
   - "Add Menu"
   - "Shader"
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: node
 summary: "Shader nodes."
@@ -512,6 +512,306 @@ The fresnel type. Fresnel is a real life effect that adds a mirroring the more t
 Data type: Shader.
 
 Shader output.
+
+### OpenPBR BSDF
+
+![OpenPBR BSDF](/docs2/images/editors/shader-editor/header/add-menu-shader/openpbr-bsdf.png)
+
+The OpenPBR BSDF is an all-in-one surface shader that follows the **OpenPBR Surface** standard (version 1.1.2). Use it when you share materials with other programs that speak OpenPBR, or when you want a material that looks the same in every renderer that supports the standard. Like the Principled BSDF, it stacks several layers: a base of metal or dielectric (non-metal), with optional transmission, subsurface, coat, fuzz, emission and thin film on top. Each layer has its own panel on the node; open a panel to see its inputs.
+
+> **Note:** EEVEE does not support all of the node. It ignores Specular and Coat Roughness Anisotropy (and so the Coat Tangent), the Transmission Depth, Scatter, Scatter Anisotropy and Dispersion inputs, and the whole Thin Film panel. Cycles supports everything.
+
+#### Inputs
+
+##### Base
+
+The main material: a mix of a colored diffuse surface and metal.
+
+###### Weight
+
+Data type: Float (factor).
+
+Multiplies the Base Color. Lower it to darken the base.
+
+###### Color
+
+Data type: Color.
+
+The color of the diffuse surface, and the color of the metal reflection when you look straight at it.
+
+###### Metalness
+
+Data type: Float (factor).
+
+Blends between a non-metal (0.0) and a metal (1.0) material.
+
+###### Diffuse Roughness
+
+Data type: Float (factor).
+
+Roughness of the diffuse surface. At 0.0 the surface is evenly matte; higher values give a dusty, flat look like clay or the moon.
+
+##### Specular
+
+The shiny reflection of the base.
+
+###### Weight
+
+Data type: Float (factor).
+
+Strength of the specular reflection. At 0.0 the reflection disappears. A linked value above 1.0 makes the surface reflect more than the IOR alone would give.
+
+###### Color
+
+Data type: Color.
+
+Tints the reflection of a non-metal, and the edges of a metal reflection.
+
+###### Roughness
+
+Data type: Float (factor).
+
+How blurry the reflection is, for metal and non-metal. 0.0 is a perfect mirror, 1.0 is completely rough.
+
+###### Roughness Anisotropy
+
+Data type: Float (factor).
+
+Stretches the highlights along the tangent direction, like on brushed metal. 0.0 gives round highlights.
+
+###### IOR
+
+Data type: Float.
+
+Index of refraction of the non-metal. Most materials are between 1.0 (air) and 4.0 (germanium). The default 1.5 is a good value for glass.
+
+##### Transmission
+
+For materials that let light pass through and bend it, from clear or colored glass and liquids to cloudy materials like juice or murky water.
+
+###### Weight
+
+Data type: Float (factor).
+
+Blends between transmission and the opaque parts of the material.
+
+###### Color
+
+Data type: Color.
+
+Tints the light that passes through.
+
+###### Depth
+
+Data type: Float (distance).
+
+The depth inside the object at which the light reaches the Transmission Color. At 0.0 the color is a simple tint on the surface; a larger depth makes thick parts darker and richer than thin parts.
+
+###### Scatter
+
+Data type: Color.
+
+How much the inside of the object scatters light. Raise it for cloudy materials.
+
+###### Scatter Anisotropy
+
+Data type: Float (factor).
+
+The direction of the scattering inside. 0.0 scatters evenly, negative values scatter backward, positive values forward.
+
+###### Dispersion Scale
+
+Data type: Float (factor).
+
+Scales the dispersion, where light splits into its colors like in a prism.
+
+###### Dispersion Abbe Number
+
+Data type: Float.
+
+The Abbe number of the material. A smaller number gives stronger dispersion.
+
+##### Subsurface
+
+Light that enters the surface, scatters below it and comes out again. Gives the soft look of skin, milk or wax.
+
+###### Weight
+
+Data type: Float (factor).
+
+Blends between the diffuse surface and subsurface scattering.
+
+###### Color
+
+Data type: Color.
+
+The color you see on the surface from the scattered light.
+
+###### Radius
+
+Data type: Float (distance).
+
+The average distance light travels below the surface before it is absorbed or scattered. Together with Radius Scale it sets how dense the material looks. Not used when Thin Walled is on.
+
+###### Radius Scale
+
+Data type: Color.
+
+Multiplies the Radius for each color channel, so red light can travel further than blue, as in skin. Not used when Thin Walled is on.
+
+###### Scatter Anisotropy
+
+Data type: Float (factor).
+
+The direction of the scattering below the surface. 0.0 scatters evenly, positive values forward, negative values backward. Skin is about 0.8.
+
+##### Coat
+
+A clear or tinted layer on top of everything, like varnish or car paint.
+
+###### Weight
+
+Data type: Float (factor).
+
+How much of the surface the coat covers.
+
+###### Color
+
+Data type: Color.
+
+Tints the layers under the coat, as if the coat absorbs some light.
+
+###### Roughness
+
+Data type: Float (factor).
+
+How blurry the reflection of the coat is.
+
+###### Roughness Anisotropy
+
+Data type: Float (factor).
+
+Stretches the highlights of the coat along its tangent direction.
+
+###### IOR
+
+Data type: Float.
+
+Index of refraction of the coat.
+
+###### Darkening
+
+Data type: Float (factor).
+
+At 1.0 the coat darkens and saturates the layers below it, as a real coat does. At 0.0 the base is brightened, so the coated color matches the Base Color you set.
+
+##### Fuzz
+
+A soft layer of fine fibers on top, for velvet, fabric or dust.
+
+###### Weight
+
+Data type: Float (factor).
+
+How much of the surface the fuzz covers.
+
+###### Color
+
+Data type: Color.
+
+The color of the fuzz.
+
+###### Roughness
+
+Data type: Float (factor).
+
+Low values give a shiny fabric sheen, high values a dusty look.
+
+##### Emission
+
+Light given off by the surface.
+
+###### Luminance
+
+Data type: Float.
+
+How bright the surface glows.
+
+###### Color
+
+Data type: Color.
+
+The color of the light.
+
+##### Thin Film
+
+A very thin layer on top, like soap bubbles or oil on water, that gives rainbow colors.
+
+###### Weight
+
+Data type: Float (factor).
+
+How much of the surface the thin film covers.
+
+###### Thickness
+
+Data type: Float.
+
+Thickness of the film in micrometers. It decides which rainbow colors appear.
+
+###### IOR
+
+Data type: Float.
+
+Index of refraction of the film.
+
+##### Geometry
+
+Settings for the shape of the surface.
+
+###### Opacity
+
+Data type: Float (factor).
+
+How transparent the surface is. 0.0 is fully transparent, 1.0 fully opaque. Usually linked to the Alpha output of an Image Texture node, for leaves or cut-outs.
+
+###### Thin Walled
+
+Data type: Boolean.
+
+Treats the surface as a thin sheet with the same material on both sides, with no inside. Use it for thin objects such as windows, paper and leaves.
+
+###### Normal
+
+Data type: Vector.
+
+The shading normal of the base layers. Link a Normal Map or Bump node here.
+
+###### Tangent
+
+Data type: Vector.
+
+The direction of the anisotropic highlights of the base layers.
+
+###### Coat Normal
+
+Data type: Vector.
+
+The shading normal of the coat, so the coat can be smooth over a bumpy base.
+
+###### Coat Tangent
+
+Data type: Vector.
+
+The direction of the anisotropic highlights of the coat.
+
+#### Outputs
+
+##### BSDF
+
+Data type: Shader.
+
+The surface shader. Connect it to the Surface input of the Material Output node.
 
 ### Principled BSDF
 
