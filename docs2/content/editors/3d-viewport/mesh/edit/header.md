@@ -2037,6 +2037,8 @@ Shapes the selected vertices into a circle. Use it to make a round hole, a clean
 
 Change the settings of **To Circle** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
 
+![Adjust Last Operation - To Circle](/docs2/images/editors/3d-viewport/mesh/edit/adjust-last-operation-to-circle.png)
+
 | Entry | What it does |
 | --- | --- |
 | Factor | How strongly the selection is made round. 1 makes a full circle, lower values blend with the original shape. |
