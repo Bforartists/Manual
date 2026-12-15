@@ -87,8 +87,15 @@ async function page(request, env, cfg) {
   const headers = new Headers(out.headers);
   headers.set("x-bfa-edge", "page");
   // Preload hints (Link header, also used for Cloudflare Early Hints) point to the CSS: change them too.
+  // Each rewritten entry loses its integrity hash, like the <link> tags: the CSS is rewritten on the way, so
+  // the old hash would make the browser block the stylesheet (the whole site shows unstyled).
   const link = headers.get("link");
-  if (link) headers.set("link", rewriteText(link, cfg));
+  if (link) {
+    headers.set("link", link.split(/,(?=\s*<)/).map((entry) => {
+      const out = rewriteText(entry, cfg);
+      return out === entry ? entry : out.replace(/;\s*integrity=("[^"]*"|[^;,]*)/gi, "");
+    }).join(","));
+  }
   return new Response(out.body, { status: out.status, statusText: out.statusText, headers });
 }
 
