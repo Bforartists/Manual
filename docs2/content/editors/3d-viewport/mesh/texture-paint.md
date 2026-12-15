@@ -914,7 +914,7 @@ A cage with handles sits on the stencil. Drag it to change the stencil:
 
 Only the handles take the click. Click and drag inside the stencil, away from the handles, and you paint as usual.
 
-In Texture Paint the stencil of the mask texture, from the **Texture Mask** panel, gets a second cage in another color.
+The stencil of the mask texture, from the **Texture Mask** panel, gets a second cage in another color.
 
 The cage follows every other way of changing the stencil: the hotkeys, the **Rotation**, **Offset** and **Size** fields in the sidebar, **Reset Transform**, **Image Aspect** and Python scripts.
 
