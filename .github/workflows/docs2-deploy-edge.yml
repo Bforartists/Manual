@@ -36,6 +36,11 @@ jobs:
           command: deploy
       - name: Check it answers
         run: |
-          code=$(curl -s -o /dev/null -w "%{http_code}" https://bfa-edge.trinumedia.workers.dev/)
+          # A new workers.dev address can take a minute to answer after the first deploy: try for 2 minutes.
+          for i in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" https://bfa-edge.trinumedia.workers.dev/)
+            [ "$code" = "200" ] && break
+            sleep 10
+          done
           echo "bfa-edge answers on workers.dev: HTTP $code (200 = deployed)" >> "$GITHUB_STEP_SUMMARY"
           [ "$code" = "200" ]
