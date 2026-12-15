@@ -1162,7 +1162,7 @@ The first input strip. Its image goes into the first Color input of the node gro
 
 #### Input 2
 
-The second input strip, if the strip has one. Its image goes into the second Color input of the node group. With two inputs, the arrow buttons next to Input 1 and Input 2 swap them.
+The second input strip, if the strip has one. Its image goes into the second Color input of the node group.
 
 #### Default Fade
 
