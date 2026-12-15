@@ -1,0 +1,8 @@
+{
+ "pages": {
+  "docs2/content/editors/file-browser.md": "editors/file-browser.html",
+  "docs2/content/editors/preferences.md": "editors/preferences.html",
+  "docs2/content/editors/spreadsheet.md": "editors/spreadsheet.html"
+ },
+ "images": 259
+}
