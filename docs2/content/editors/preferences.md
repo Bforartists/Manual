@@ -2386,7 +2386,7 @@ Run the python scripts at loading a blend file that includes these scripts.
 
 ###### Excluded paths
 
-Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked.
+Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked. The funnel toggle behind each path enables wildcard matching for that path. It is crossed out in red while wildcards are off.
 
 ### File Browser
 
@@ -2400,7 +2400,7 @@ By activating this, the file dialog in the File Browser will only show appropria
 
 ![Filter Files](/docs2/images/editors/preferences/filter-files.png)
 
-The selection of file types can also be changed in the header of the file dialog.
+The selection of file types can also be changed in the header of the file dialog, with the funnel button and its dropdown. The funnel is crossed out in red while the filter is off.
 
 #### Show Hidden File/Data
 
