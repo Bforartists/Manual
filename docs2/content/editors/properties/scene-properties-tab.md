@@ -119,6 +119,8 @@ Here you define the units for the scene.
 
 The overall unit system that gets used.
 
+With **None** no length or mass units are shown. Units that do not depend on the scene, like degrees, time, camera values, wavelength and frequency, still show their unit.
+
 ### Unit Scale
 
 The standard unit scale.
