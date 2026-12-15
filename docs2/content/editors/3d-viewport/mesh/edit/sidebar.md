@@ -9,7 +9,7 @@ path:
   - "Edit Mode"
   - "Sidebar"
 version: "5.1"
-status: draft
+status: needs-review
 icon: sidebar
 summary: "The sidebar tabs and panels of Mesh › Edit Mode."
 order: 30
