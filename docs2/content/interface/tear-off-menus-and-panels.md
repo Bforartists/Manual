@@ -31,7 +31,7 @@ When the mouse moves over the row, the bar grows to the full width of the menu a
 
 ![The Snap menu as a tear-off over the 3D View](/docs2/images/ui/interface/tear-off/tear-off-snap.png)
 
-A torn-off menu works like the menu it came from: click an entry to run it. It just doesn't close afterwards. Its title bar holds a grip to move it, the name of the menu, the **Pin to Mode** button, a pin to collapse it and an **X** to close it.
+A torn-off menu works like the menu it came from: click an entry to run it. It just doesn't close afterwards. Its title bar holds a collapse arrow, the name of the menu, the mode button and an **X** to close it. Drag the title bar to move the tear-off.
 
 ### Submenus
 
@@ -72,19 +72,40 @@ A torn-off panel shows the same settings as the original panel, and both stay in
 
 The contents work as in the original panel: click buttons, drag sliders, and use its lists. Click an entry to select it, drag an entry to reorder it, and scroll a long list with the mouse wheel.
 
-> **Note:** Panels that belong to one item of a stack, such as a modifier, a constraint or a scene effect, can't be torn off.
+A data selector in a torn-off panel works as in the editor. The **Open** and **New** buttons of a selector, for example the folder button of an Image Texture node in a torn-off Surface panel, assign the picked or new data to the field of the torn-off panel.
+
+### Tear off a stack
+
+![Tear Off Stack in the context menu of a modifier header](/docs2/images/ui/interface/tear-off/tear-off-stack-entry.png)
+
+A stack is a list of entries that you add one by one: modifiers, constraints (object and bone), Grease Pencil effects, strip modifiers, compositor effects and the F-Curve modifiers of the Graph Editor sidebar. You can tear off the whole stack, not a single entry. Do one of these on the header of any entry:
+
+- **Right-click** the header and choose **Tear Off Stack**.
+- **Shift+drag** the header out of its place.
+
+![The Modifiers stack as a tear-off](/docs2/images/ui/interface/tear-off/tear-off-stack.png)
+
+The floating panel shows the whole stack: the Add row and every entry, with its header buttons, its body and its subpanels. It follows the active object. Like any torn-off panel, it can be collapsed, pinned to a mode and saved with the file.
+
+- **Reorder:** drag the header of an entry. The entry you hold follows the mouse and the others slide out of the way. Hold it at the top or the bottom edge of a long stack to scroll. A plain click on the header still opens and closes the entry. The order changes in the editor too, as one undo step.
+- **Open and close:** press the arrow of an entry to open or close it at once. Keep the mouse button down and drag over the other entries to set them all to the same state, as in the editor.
+- **Own state:** the floating panel keeps its own open and closed state for every entry and subpanel. It starts with the state of the editor when you tear it off.
+
+> **Tip:** Press **Esc** while you drag an entry to cancel the move.
+
+> **Note:** The hover shortcuts of the editor, such as apply, delete and duplicate over an entry, don't work in the floating stack.
 
 ## Work with tear-offs
 
 ### Move
 
-Drag the title bar, or the grip at its left, to move a tear-off. Tear-offs always stay inside the window, also when the window gets smaller.
+Drag the title bar to move a tear-off. It drags from anywhere except the arrow and the buttons. Tear-offs always stay inside the window, also when the window gets smaller.
 
 ### Collapse
 
 ![A collapsed tear-off: just the title bar](/docs2/images/ui/interface/tear-off/tear-off-collapsed.png)
 
-Click the **pin** icon, or double-click the title, to collapse a tear-off to its title bar. Click again to open it. Only the bottom edge moves, so the pin and the X stay under the mouse.
+Click the **arrow** left of the title, or double-click the title, to collapse a tear-off to its title bar. The arrow is the same as on every panel: green and pointing down when the tear-off is open, white and pointing right when it is collapsed. Click it again to open the tear-off. Only the bottom edge moves, so the arrow, the mode button and the X stay under the mouse.
 
 A collapsed tear-off fades to 60% when you don't use it, and comes back fully when the mouse moves over it. That way it stays out of the way of your work.
 
@@ -118,17 +139,17 @@ Some tear-offs also belong to a **mode**. Bforartists picks this for you when yo
 
 ### Pin to Mode
 
-![The Pin to Mode button and its tooltip in the title bar of a tear-off](/docs2/images/ui/interface/tear-off/tear-off-pin-to-mode.png)
+![The mode button and its tooltip in the title bar of a tear-off](/docs2/images/ui/interface/tear-off/tear-off-pin-to-mode.png)
 
-The **Pin to Mode** button in the title bar, left of the pin, shows and changes this choice. Click it to switch between the two:
+The mode button in the title bar, left of the **X**, shows and changes this choice. Click it to switch between the two:
 
 ![A tear-off pinned to Object Mode](/docs2/images/ui/interface/tear-off/tear-off-mode-object.png)
 
 - **The icon of a mode:** the tear-off is pinned to that mode and shows only there.
 
-![A tear-off that shows in all modes: the hand icon](/docs2/images/ui/interface/tear-off/tear-off-mode-all.png)
+![A tear-off that shows in all modes: the pin icon](/docs2/images/ui/interface/tear-off/tear-off-mode-all.png)
 
-- **A hand:** the tear-off is "at hand" and shows in all modes. Click the hand to pin the tear-off to the mode you are in now.
+- **A pin:** the tear-off is pinned to all modes and shows in all of them. Click the pin to pin the tear-off to the mode you are in now.
 
 A collapsed tear-off shows the same icon. In a narrow tool shelf there is no room for the button, so the tear-off keeps its title instead. The choice is saved with the file and the startup file.
 
