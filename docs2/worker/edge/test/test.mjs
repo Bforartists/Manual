@@ -18,7 +18,7 @@ globalThis.HTMLRewriter = class {
   on(sel, handler) { this.h.push([sel, handler]); return this; }
   transform(res) {
     const hs = this.h;
-    const p = res.text().then((html) => html.replace(/<([a-z0-9]+)((?:\s+[\w-]+(?:="[^"]*")?)*)\s*(\/?)>((?<=<(?:style|script)\b[^>]*>)[\s\S]*?(?=<\/(?:style|script)>))?/gi, (all, tag, attrStr, sc, inner) => {
+    const p = res.text().then((html) => html.replace(/<([a-z0-9]+)((?:\s+[\w-]+(?:="[^"]*")?)*)\s*(\/?)>((?<=<(?:style|script)\b[^>]*>)[^<]*)?/gi, (all, tag, attrStr, sc, inner) => {
       const attrs = {}; const order = [];
       attrStr.replace(/([\w-]+)(?:="([^"]*)")?/g, (_, k, v) => { attrs[k] = v ?? ""; order.push(k); });
       let text = inner;
@@ -46,11 +46,11 @@ const FILES = {
   put: async (k, body, o) => { r2.set(k, { body: new Uint8Array(body), meta: o.httpMetadata }); },
 };
 let originCalls = [];
-const PAGE = `<html><head><link href="${CDN}/${S}/css/bforartists.webflow.shared.abc.css" rel="stylesheet" type="text/css" integrity="sha384-x" crossorigin="anonymous"><meta property="og:image" content="${CDN}/${C}/og.webp"><style>.h{background:url(${CDN}/${S}/bg.webp)}</style></head><body><img src="${CDN}/${S}/logo.svg" loading="lazy" srcset="${CDN}/${C}/a-p-500.webp 500w, ${CDN}/${C}/a.webp 1200w"><img src="https://example.com/x.png"><img src="${CDN}/999/other.png"><div style="background-image:url(&quot;${CDN}/${C}/hero.webp&quot;)"></div><script type="application/json" class="w-json">{"url":"https:\\/\\/cdn.prod.website-files.com\\/${C}\\/light.webp"}</script><script src="${CDN}/${S}/js/webflow.schunk.1.js" type="text/javascript" integrity="sha384-y" crossorigin="anonymous"></script></body></html>`;
+const PAGE = `<html><head><link href="${CDN}/${S}/css/bforartists.webflow.shared.abc.css" rel="stylesheet" type="text/css" integrity="sha384-x" crossorigin="anonymous"><meta property="og:image" content="${CDN}/${C}/og.webp"><style>.h{background:url(${CDN}/${S}/bg.webp)}</style></head><body><img src="${CDN}/${S}/logo.svg" loading="lazy" srcset="${CDN}/${C}/a-p-500.webp 500w, ${CDN}/${C}/a.webp 1200w"><img src="https://example.com/x.png"><img src="${CDN}/999/other.png"><div style="background-image:url(&quot;${CDN}/${C}/hero.webp&quot;)"></div><script type="application/json" class="w-json">{"url":"https:\\/\\/cdn.prod.website-files.com\\/${C}\\/light.webp"}</script><script src="${CDN}/${S}%2F689e%2F6ac8%2Fbfa_prefs-1.0.0.js" type="text/javascript"></script><script src="${CDN}/${S}/js/webflow.schunk.1.js" type="text/javascript" integrity="sha384-y" crossorigin="anonymous"></script></body></html>`;
 globalThis.fetch = async (input, init) => {
   const url = typeof input === "string" ? input : input.url;
   originCalls.push(url);
-  if (url.startsWith("https://www.bforartists.co/")) return new Response(url.endsWith(".xml") ? "<xml/>" : PAGE, { headers: { "content-type": url.endsWith(".xml") ? "application/xml" : "text/html; charset=utf-8" } });
+  if (url.startsWith("https://www.bforartists.co/")) return new Response(url.endsWith(".xml") ? "<xml/>" : PAGE, { headers: { "content-type": url.endsWith(".xml") ? "application/xml" : "text/html; charset=utf-8", link: `<${CDN}/${S}/css/site.css>; rel=preload; as=style` } });
   if (url.includes("/missing.png")) return new Response("nope", { status: 404 });
   if (url.endsWith(".css")) return new Response(`@font-face{src:url('${CDN}/${S}/font.woff2')}.a{background:url(${CDN}/${C}/b.webp)}`, { headers: { "content-type": "text/css", etag: '"e1"' } });
   if (url.startsWith(CDN)) return new Response(new Uint8Array([1, 2, 3, 4]), { headers: { "content-type": "image/webp" } });
@@ -75,6 +75,8 @@ assert.ok(html.includes(`${CDN}/999/other.png`), "other sites untouched");
 assert.ok(html.includes("https://example.com/x.png"));
 assert.ok(!html.includes("integrity="), "integrity removed on rewritten css/js");
 assert.ok(html.includes(`content="https://img.bforartists.co/${C}/og.webp"`));
+assert.ok(html.includes(`src="https://img.bforartists.co/${S}%2F689e%2F6ac8%2Fbfa_prefs-1.0.0.js"`), "custom script with %2F");
+assert.equal(r.headers.get("link"), `<https://img.bforartists.co/${S}/css/site.css>; rel=preload; as=style`, "Link header");
 assert.ok(html.includes(`url(https://img.bforartists.co/${S}/bg.webp)`), "inline style block");
 assert.ok(html.includes(`url(&quot;https://img.bforartists.co/${C}/hero.webp&quot;)`), "style attribute");
 console.log("✓ page rewrite");
@@ -103,6 +105,12 @@ r = await run(`https://img.bforartists.co/${S}/css/site.css`); const css = await
 assert.ok(css.includes(`https://img.bforartists.co/${S}/font.woff2`) && css.includes(`https://img.bforartists.co/${C}/b.webp`), css);
 assert.ok(new TextDecoder().decode(r2.get(`${S}/css/site.css`).body).includes("img.bforartists.co"));
 console.log("✓ CSS rewritten and saved");
+
+// 4b. registered custom script address with %2F
+originCalls = [];
+r = await run(`https://img.bforartists.co/${S}%2F689e%2F6ac8%2Fbfa_prefs-1.0.0.js`); assert.equal(r.status, 200); await r.arrayBuffer();
+assert.equal(originCalls[0], `${CDN}/${S}%2F689e%2F6ac8%2Fbfa_prefs-1.0.0.js`, "fetched from Webflow with the same encoded path");
+console.log("✓ custom scripts (%2F addresses) and Link header");
 
 // 5. guards
 r = await run(`https://img.bforartists.co/999/x.png`); assert.equal(r.status, 404);
