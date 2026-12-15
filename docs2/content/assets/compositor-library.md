@@ -1653,6 +1653,11 @@ The highlights that the glare is made from.
 
 Connect an image to Image. Everything brighter than Threshold glows. Size sets how far the glow spreads, Strength how bright it is, and Tint colors it. Connect the Glare output to another node to use the glow on its own, or the Highlights output to see which parts of the image make it.
 
+An ordinary image, like a PNG photo, has no pixels brighter than 1, so it does not glow with the default Threshold of 1. Lower the Threshold for such images. The after picture below uses a Threshold of 0.3; all other values are the defaults.
+
+![Before: the example image](/docs2/images/assets/compositor-library/example-before.png)
+![After: Bloom with Threshold 0.3, the highlights glow softly](/docs2/images/assets/compositor-library/lenses/bloom-after.png)
+
 ## Bokeh
 
 ![Bokeh asset thumbnail](/docs2/images/assets/compositor-library/thumbs/bokeh.png)
