@@ -1,11 +1,13 @@
 name = "bfa-docs"
+main = "worker.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
-# 📚 The whole Docs 2.0 manual as plain files on Cloudflare (no Webflow, no CMS).
-# The deploy workflow builds the pages with docs2/tools/render.py into _site/ and uploads that folder.
-# No routes here on purpose: for now it is a review copy on workers.dev only (see README).
+# 📚 The docs as plain files on Cloudflare: an exact copy of the Webflow docs pages (docs2/tools/clone.py).
+# The deploy workflow builds them into _site/ and uploads that folder. Pictures are served from here too.
+# No routes here on purpose: a review copy on workers.dev until the switch (see README).
 
 [assets]
 directory = "./_site"
-not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"   # no file → worker.js decides (on the real site: Webflow answers)
