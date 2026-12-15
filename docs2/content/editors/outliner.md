@@ -251,6 +251,26 @@ Does not show on all objects and tree elements. Selects the linked elements.
 
 Scenes, Collections, Objects, Brushes, Materials, Nodegroups and Worlds can be marked as assets. View Layers cannot be stored in the asset library.
 
+### Outliner
+
+![Outliner](/docs2/images/editors/outliner/outliner-context-menu.png)
+
+This is the menu of the empty space below the items, in View Layer mode. It has two entries to add a collection, so you can do it without right clicking at a collection first. The rest of the menu holds the Library Override entries and Mark as Asset, as in the other menus.
+
+> **Note:** With the Blender keymap, a right click at the empty space opens this menu. The Bforartists keymap has no hotkey for it.
+
+#### New Collection
+
+Adds a new, empty collection directly to the **Scene Collection**. It is the same tool as **New** in the Collection right click menu.
+
+#### New Collection from Selection
+
+Adds a new collection to the Scene Collection and moves the objects that are selected in the Outliner into it. It is the same tool as **New from Selection** in the Collection right click menu.
+
+#### Paste Data-Blocks
+
+Pastes the data-blocks that you copied before.
+
 ### Collection
 
 ![Collection](/docs2/images/editors/outliner/collection.png)
@@ -281,7 +301,11 @@ The two **from Selection** entries have their own icon, a collection with the se
 
 The same four entries are in the menu that opens when you right click at the Scene Collection.
 
-> **Tip:** The **C** hotkey over the Outliner adds an empty collection like **New Nested**: inside the active collection, without moving any object. See the [Keymap Table](../keymap/keymap-table.md#outliner).
+After you add a collection, it is selected, but it does not become the active collection. So the next **New Nested** still goes into the same parent, and you can add several collections in a row. The new collection becomes the only selected item. So after one of the **from Selection** entries, the moved objects are deselected.
+
+All the entries of the menus and the header buttons start renaming the new collection right away. Type the name and confirm it.
+
+> **Tip:** The **C** hotkey over the Outliner adds an empty collection like **New Nested**: inside the active collection, without moving any object and without starting the rename. See the [Keymap Table](../keymap/keymap-table.md#outliner).
 
 #### Duplicate Collection
 
