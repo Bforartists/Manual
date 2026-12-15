@@ -1,11 +1,13 @@
 {
  "pages": {
+  "docs2/content/editors/3d-viewport/all-modes/header/header-tools-and-options.md": "editors/3d-viewport/all-modes/header/header-tools-and-options.html",
   "docs2/content/editors/3d-viewport/all-modes/more.md": "editors/3d-viewport/all-modes/more.html",
   "docs2/content/editors/3d-viewport/armature/edit.md": "editors/3d-viewport/armature/edit.html",
   "docs2/content/editors/3d-viewport/armature/pose.md": "editors/3d-viewport/armature/pose.html",
   "docs2/content/editors/3d-viewport/curve/edit.md": "editors/3d-viewport/curve/edit.html",
   "docs2/content/editors/3d-viewport/grease-pencil/edit.md": "editors/3d-viewport/grease-pencil/edit.html",
   "docs2/content/editors/3d-viewport/hair-curves/edit.md": "editors/3d-viewport/hair-curves/edit.html",
+  "docs2/content/editors/3d-viewport/lattice/edit.md": "editors/3d-viewport/lattice/edit.html",
   "docs2/content/editors/3d-viewport/mesh/edit/header.md": "editors/3d-viewport/mesh/edit/header.html",
   "docs2/content/editors/3d-viewport/object-mode/context-menus.md": "editors/3d-viewport/object-mode/context-menus.html",
   "docs2/content/editors/3d-viewport/object-mode/header.md": "editors/3d-viewport/object-mode/header.html",
@@ -23,6 +25,8 @@
   "docs2/content/editors/nonlinear-animation-editor/header/index.md": "editors/nonlinear-animation-editor/header.html",
   "docs2/content/editors/nonlinear-animation-editor/index.md": "editors/nonlinear-animation-editor.html",
   "docs2/content/editors/properties/object-data-properties-tab/armature-object.md": "editors/properties/object-data-properties-tab/armature-object.html",
+  "docs2/content/editors/properties/object-data-properties-tab/grease-pencil-object.md": "editors/properties/object-data-properties-tab/grease-pencil-object.html",
+  "docs2/content/editors/properties/object-data-properties-tab/lattice-object.md": "editors/properties/object-data-properties-tab/lattice-object.html",
   "docs2/content/editors/properties/object-data-properties-tab/mesh-object.md": "editors/properties/object-data-properties-tab/mesh-object.html",
   "docs2/content/editors/properties/object-properties-tab.md": "editors/properties/object-properties-tab.html",
   "docs2/content/editors/topbar-and-statusbar/index.md": "editors/topbar-and-statusbar.html",
@@ -31,5 +35,5 @@
   "docs2/content/editors/video-sequence-editor/header/index.md": "editors/video-sequence-editor/header.html",
   "docs2/content/workspaces/workspaces.md": "workspaces/workspaces.html"
  },
- "images": 2514
+ "images": 2834
 }
