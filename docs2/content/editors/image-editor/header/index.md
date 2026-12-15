@@ -1482,4 +1482,4 @@ Hides the not selected spline(s). The selected spline(s) stays visible.
 
 ### Delete
 
-Deletes the selected spline(s) or spline points. Delete is the last entry of the Mask menu.
+Deletes the selected spline(s) or spline points.

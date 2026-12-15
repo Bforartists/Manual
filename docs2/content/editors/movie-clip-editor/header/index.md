@@ -2152,4 +2152,4 @@ Hide selected or unselected curves.
 
 ### Delete
 
-Deletes the selected spline(s) or spline points. Delete is the last entry of the Mask menu.
+Deletes the selected spline(s) or spline points.

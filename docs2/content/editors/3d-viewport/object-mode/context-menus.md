@@ -1334,7 +1334,7 @@ Just default settings.
 
 ![Camera object](/docs2/images/editors/3d-viewport/context-menus/object-mode-object-context-menu/camera-object.png)
 
-The first three entries are camera specific. The picture shows the menu in camera view.
+The entries above Copy Objects are camera specific. The picture shows the menu in camera view.
 
 ### Set Active Camera
 
@@ -1360,7 +1360,7 @@ Changes the focus distance for depth of field. You can adjust it afterwards in t
 
 ### Pick DOF Distance
 
-When you look through the camera (camera view) and the camera has no Focus Object, **Adjust Focus Distance** is replaced by **Pick DOF Distance**. Choose it, then click a point in the scene. The distance from the camera to that point becomes the focus distance for depth of field. Earlier versions called this entry DOF Distance (Pick).
+When you look through the camera (camera view) and the camera has no Focus Object, **Adjust Focus Distance** is replaced by **Pick DOF Distance**. Choose it, then click a point in the scene. The distance from the camera to that point becomes the focus distance for depth of field.
 
 ## Object specific - Light object
 

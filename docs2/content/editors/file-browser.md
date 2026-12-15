@@ -217,7 +217,7 @@ Moves the selected bookmark to the bottom of the list.
 
 ##### Delete Invalid Bookmarks
 
-Removes all bookmarks that point to folders which no longer exist. This entry used to be called Cleanup. It is the last entry, after a separator.
+Removes all bookmarks that point to folders which no longer exist.
 
 ### Recent
 

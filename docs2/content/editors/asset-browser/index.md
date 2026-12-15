@@ -613,7 +613,7 @@ the user interface fades with a crosshair cursor, simply click and drag.
 
 ![Remove Preview](/docs2/images/editors/asset-browser/remove-preview.png)
 
-Removes the current preview for the selected asset. It is the last entry, after a separator.
+Removes the current preview for the selected asset.
 
 ### Tags Panel
 

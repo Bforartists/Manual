@@ -1524,4 +1524,4 @@ How much keyframes at the left or right are influenced.
 
 ### Delete
 
-Deletes the selected keyframes. Delete is the last entry of the Key menu.
+Deletes the selected keyframes.

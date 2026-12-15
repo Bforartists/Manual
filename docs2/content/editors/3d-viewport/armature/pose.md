@@ -171,7 +171,7 @@ Rotates the selected bones so their axes line up with the current transform orie
 
 ![Clear](/docs2/images/editors/3d-viewport/header/armature-pose-mode-pose-menu/clear-transform.png)
 
-In the Pose menu this submenu is called Clear. It holds the Clear operators. You need to have the bones selected where you want to perform the operation. Unselected bones will not be calculated.
+The Clear submenu resets the transforms of the selected bones. You need to have the bones selected where you want to perform the operation. Unselected bones will not be calculated.
 
 ##### All
 

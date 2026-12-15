@@ -1121,11 +1121,11 @@ Duplicate selected keyframes.
 
 ### Clean Keyframes
 
-Simplify FCurces by deleting keyframes that are close to each other in all channels
+Simplifies F-Curves by deleting keyframes that are close to each other, in all channels.
 
 ### Clean Channels
 
-Simplify FCurces by deleting keyframes that are close to each other in selected channels.
+Simplifies F-Curves by deleting keyframes that are close to each other, in the selected channels.
 
 ### Bake Keyframes
 

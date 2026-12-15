@@ -1094,23 +1094,6 @@ Some snap operations shows a last operation panel, some not.
 
 ### Operators
 
-#### Spin
-
-Extrude selected boundary row around the pivot point and the current view axis.
-
-##### Adjust Last Operation - Spin
-
-![Last Operator Spin](/docs2/images/editors/3d-viewport/header/surface-edit-mode-surface-menu/last-operator-spin.png)
-
-Change the settings of **Spin** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-
-| Entry | What it does |
-| ------ | ------------------------------ |
-| Center | The center of the spin. |
-| Axis | The axis in global view space. |
-
-
 #### Duplicate
 
 Duplicates the current selection. This can be a single control point or a whole curve.
@@ -1136,8 +1119,29 @@ Choose the orientation.
 - **Mirror Editing**: Enable Mirror Editing.
 - **Proportional editing**: Enables proportional editing. Activating proportional editing reveals further settings. · **Proportional Falloff**: Adjust the falloff methods. · **Proportional Size**: See and adjust the falloff radius. · **Connected**: The proportional falloff gets calculated for connected parts only. · **Projected(2D)**: The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
 
-- **Split**: Splits the curve at the selected control point(s). You need to select two control points to select the segment between it.
-- **Separate**: Separates the selected control points, and creates a new curve object out of it. You need to select two control points to select the segment between it.
+#### Spin
+
+Extrude selected boundary row around the pivot point and the current view axis.
+
+##### Adjust Last Operation - Spin
+
+![Last Operator Spin](/docs2/images/editors/3d-viewport/header/surface-edit-mode-surface-menu/last-operator-spin.png)
+
+Change the settings of **Spin** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+
+| Entry | What it does |
+| ------ | ------------------------------ |
+| Center | The center of the spin. |
+| Axis | The axis in global view space. |
+
+#### Split
+
+Splits the curve at the selected control point(s). You need to select two control points to select the segment between it.
+
+#### Separate
+
+Separates the selected control points, and creates a new curve object out of it. You need to select two control points to select the segment between it.
 
 #### Toggle Cyclic
 

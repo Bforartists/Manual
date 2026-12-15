@@ -219,7 +219,7 @@ Replaces the preview image of the brush asset.
 
 #### Delete Asset
 
-Deletes the brush asset from its library. Delete Asset is the last entry of the asset entries, after a separator.
+Deletes the brush asset from its library.
 
 #### Add to Quick Favorites and Assign Shortcut
 
