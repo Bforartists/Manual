@@ -1583,6 +1583,8 @@ The Viewport Overlays panel shows different content, dependent of mode and objec
 
 ## Mesh Edit Mode Overlays
 
+> **Note:** The Bevel, Crease, Seam and Sharp icons draw the marked edge in the colour set in **Preferences › Themes › 3D Viewport**. Change a colour there and the icons follow at once. The Mark and Clear entries in the Edge, Face and UV menus use the same icons with a green plus or a red minus badge.
+
 ### Bevel
 
 Display weights created for the Bevel Modifier.
