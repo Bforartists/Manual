@@ -573,9 +573,9 @@ Removes the light linking collection as the active collection. Note that the col
 
 The list of objects in the light linking collection.
 
-###### Link Receivers to Emitter
+###### Link Receiver Objects to Emitter
 
-Light link selected receivers to the active emitter object.
+Light link selected objects to the active emitter object.
 
 ###### Remove from light linking collection
 
@@ -621,9 +621,9 @@ Removes the light linking collection as the active collection. Note that the col
 
 The list of objects in the light linking collection.
 
-###### Link Receivers to Emitter
+###### Link Blockers to Emitter
 
-Light link selected receivers to the active emitter object.
+Light link selected blockers to the active emitter object.
 
 ###### Remove from light linking collection
 
