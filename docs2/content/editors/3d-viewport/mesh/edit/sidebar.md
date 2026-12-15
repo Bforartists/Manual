@@ -43,7 +43,7 @@ Mirror Editing. The same mirror buttons can also be found in the tool settings b
 
 #### Auto Merge
 
-Automatically merge vertices that are close to each other. The same checkbox can also be found in the tool settings bar as an icon button. This allows quicker access and better visual control which mirror axis is currently active. · **Split Edges and Faces**: When mirror editing then split edges and faces automatically. · **Threshold**: Limit for removing duplicates and 'Auto Merge'.
+Automatically merge vertices that are close to each other. The same checkbox can also be found in the tool settings bar as an icon button. This allows quicker access and better visual control which mirror axis is currently active. · **Split Edges & Faces**: Split edges and faces automatically while Auto Merge is on, where moved geometry crosses them. · **Threshold**: Limit for removing duplicates and 'Auto Merge'.
 
 ### UV subpanel
 

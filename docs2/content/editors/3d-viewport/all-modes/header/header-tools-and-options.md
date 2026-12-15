@@ -210,27 +210,27 @@ In Mesh Edit Mode the tool settings bar above the header has the Mirror toggles,
 
 ## Mirror
 
-The three buttons **X**, **Y** and **Z** turn on mirror editing on the matching axis. The dropdown arrow next to them opens the extra setting.
+The three buttons **X**, **Y** and **Z** turn on mirror editing on the matching local axis: what you do to one side of the mesh is done to the other side too. The dropdown arrow next to them opens the extra setting.
 
 ### Topology Mirror
 
 ![Mirror dropdown](/docs2/images/editors/3d-viewport/header/header-tools-and-options/mesh-edit-mirror-dropdown.png)
 
-Mirrors with the topology of the mesh instead of the position of the vertices. It is greyed out while no axis is on.
+Finds the mirrored vertices by the topology of the mesh instead of by their position. Use it when both sides have the same, unique topology but the vertices are not exactly symmetrical. It is greyed out while no axis is on.
 
 ## Auto Merge
 
-The toggle merges vertices that come close to each other while you move them. The dropdown arrow next to it opens the extra settings. They are greyed out while Auto Merge is off.
+The toggle merges vertices that you move onto the same place as other vertices. The dropdown arrow next to it opens the extra settings. They are greyed out while Auto Merge is off.
 
 ### Split Edges & Faces
 
 ![Auto Merge dropdown](/docs2/images/editors/3d-viewport/header/header-tools-and-options/mesh-edit-auto-merge-dropdown.png)
 
-Splits edges and faces automatically when you edit with mirror.
+Splits edges and faces automatically while Auto Merge is on. Where the moved edges cross other edges, new vertices are made and the edges and faces are split there, so the parts connect.
 
 ### Threshold
 
-The distance under which vertices are merged.
+How close vertices have to be to get merged.
 
 ## Options
 
