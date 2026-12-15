@@ -1,0 +1,29 @@
+{
+ "pages": {
+  "docs2/content/editors/3d-viewport/grease-pencil/sculpt.md": "editors/3d-viewport/grease-pencil/sculpt.html",
+  "docs2/content/editors/3d-viewport/mesh/sculpt/sidebar.md": "editors/3d-viewport/mesh/sculpt/sidebar.html",
+  "docs2/content/editors/compositor/header/add-menu/color.md": "editors/compositor/header/add-menu/color.html",
+  "docs2/content/editors/compositor/sidebar/index.md": "editors/compositor/sidebar.html",
+  "docs2/content/editors/dope-sheet/footer-tools-and-options.md": "editors/dope-sheet/footer-tools-and-options.html",
+  "docs2/content/editors/file-browser.md": "editors/file-browser.html",
+  "docs2/content/editors/geometry-node-editor/header/add-menu/color.md": "editors/geometry-node-editor/header/add-menu/color.html",
+  "docs2/content/editors/geometry-node-editor/sidebar/index.md": "editors/geometry-node-editor/sidebar.html",
+  "docs2/content/editors/graph-editor/footer-tools-and-options.md": "editors/graph-editor/footer-tools-and-options.html",
+  "docs2/content/editors/introduction.md": "editors/introduction.html",
+  "docs2/content/editors/nonlinear-animation-editor/nla-editor-footer-tools-and-options.md": "editors/nonlinear-animation-editor/nla-editor-footer-tools-and-options.html",
+  "docs2/content/editors/preferences.md": "editors/preferences.html",
+  "docs2/content/editors/properties/material-properties-tab.md": "editors/properties/material-properties-tab.html",
+  "docs2/content/editors/properties/modifiers/grease-pencil/color.md": "editors/properties/modifiers/grease-pencil/color.html",
+  "docs2/content/editors/properties/physics-properties-tab/fluid-panel.md": "editors/properties/physics-properties-tab/fluid-panel.html",
+  "docs2/content/editors/properties/texture-properties-tab.md": "editors/properties/texture-properties-tab.html",
+  "docs2/content/editors/properties/view-layer-properties-tab.md": "editors/properties/view-layer-properties-tab.html",
+  "docs2/content/editors/shader-editor/header/add-menu/color.md": "editors/shader-editor/header/add-menu/color.html",
+  "docs2/content/editors/shader-editor/sidebar/index.md": "editors/shader-editor/sidebar.html",
+  "docs2/content/editors/timeline/header.md": "editors/timeline/header.html",
+  "docs2/content/editors/topbar-and-statusbar/topbar-menus/index.md": "editors/topbar-and-statusbar/topbar-menus.html",
+  "docs2/content/editors/video-sequence-editor/header/index.md": "editors/video-sequence-editor/header.html",
+  "docs2/content/interface/context-menus.md": "interface/context-menus.html",
+  "docs2/content/interface/properties.md": "interface/properties.html"
+ },
+ "images": 1816
+}
