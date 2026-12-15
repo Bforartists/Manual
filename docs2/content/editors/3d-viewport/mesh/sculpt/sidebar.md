@@ -2889,6 +2889,8 @@ Our texture can be mapped in different methods. The Brush mapping is a drop down
 
 The settings vary. So we will go through them by the different brush mapping methods.
 
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
+
 ### Brush Mapping with mapping method View Plane and Area Plane
 
 ![Brush Mapping with mapping method View Plane and Area Plane](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-mapping-with-mapping-method-view-plane-and.png)
@@ -2899,23 +2901,19 @@ The brush mapping method View Plane maps the brush onto the surface of the objec
 
 The brush mapping method Area Plane maps the brush onto the surface of the object, calculating the mapping from the current view. The result is not distorted.
 
-#### Angle
-
-The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
-
-##### Offset
+#### Offset
 
 Fine tune the offset of the texture in the brush.
 
-##### Size
+#### Size
 
 Fine tune the size of the texture in the brush.
 
-##### Sample Bias
+#### Sample Bias
 
 Add to or subtract from the amount that gets added by the brush texture.
 
-##### Vector Displacement
+#### Vector Displacement
 
 Just Area Plane. Handles each pixel color as an individual vector for displacement.
 
@@ -2926,10 +2924,6 @@ Just Area Plane. Handles each pixel color as an individual vector for displaceme
 The brush mapping method View Plane maps the brush onto the surface of the object, and tiles the pencil onto the surface. The mapping happens from the View plane. Means you get distortions when you sculpt from an angle.
 
 ![Brush Mapping with mapping method Tiled](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-mapping-with-mapping-method-tiled-2.png)
-
-#### Angle edit box
-
-Adjust the angle of the brush.
 
 #### Offset
 
@@ -2970,10 +2964,6 @@ Add to or subtract from the amount that gets added by the brush texture.
 ![Brush Mapping with mapping method Random](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-mapping-with-mapping-method-random-2.png)
 
 The brush mapping method Random randomizes the texture position of the pencil texture. And so it sculpts random fragments of the pencil.
-
-#### Angle
-
-The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 #### Offset
 
@@ -3361,7 +3351,7 @@ Scales the brush tip along its X axis.
 
 ### Rake
 
-The angle of the brush follows the direction of the stroke. The checkbox is aligned to the left.
+The angle of the brush follows the direction of the stroke.
 
 ### Angle
 
@@ -3369,7 +3359,7 @@ The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in t
 
 ### Random Angle
 
-The angle of the brush is random for each dab. The checkbox is aligned to the left. Tick it to show the field with the largest random angle.
+The angle of the brush is random for each dab. Tick it to show the field with the largest random angle.
 
 ### Presets
 

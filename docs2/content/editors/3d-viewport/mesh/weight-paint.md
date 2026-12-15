@@ -961,9 +961,11 @@ Is just active when Smooth Stroke is activated. Adjust the radius of the smoothi
 
 Is just active when Smooth Stroke is activated. Adjust the factor of the smoothing.
 
-### Brush Settings Panel - Falloff Sub panel
+### Brush Settings Panel - Shape Sub panel
 
-The Falloff panel allows you to define different falloffs methods for the border of the brush.
+![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-weight-paint-mode/brush-settings-panel-shape-sub-panel.png)
+
+The **Shape** panel holds the shape of the brush: how its border fades out. It replaces the Falloff panel. Weight Paint has no brush angle, so the panel has no **Angle**, **Rake** or **Random Angle**.
 
 #### Presets
 
@@ -1013,13 +1015,9 @@ Deletes the selected curve point.
 
 Predefined curve presets as a starting point.
 
-##### Front Face Falloff
+#### Falloff Shape
 
-###### Angle
-
-![Angle](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/angle-4.png)
-
-Adjust the angle.
+**Sphere** applies the brush inside a sphere around the brush center. **Projected** applies it inside a circle projected from the view, so it reaches all surfaces under the circle.
 
 ### Brush Settings Panel - Cursor Sub panel
 

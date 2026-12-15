@@ -512,17 +512,13 @@ The Texture edit box is the edit box below the Image browser. When there's no im
 
 Our texture can be mapped in different methods. The Brush mapping is a drop down box where you can choose this different brush mapping methods. The settings vary. So we will go through them by the different brush mapping methods.
 
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
+
 #### Brush Mapping with mapping method Tiled
 
 ![Brush Mapping with mapping method Tiled](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-tiled.png)
 
 The brush mapping method Tiled tiles the brush stroke at the surface. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
-
-#### Angle
-
-![Angle](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle.png)
-
-The angle of the brush.
 
 ##### Offset
 
@@ -538,29 +534,11 @@ The size of the texture in the brush.
 
 The brush mapping method View Plane simply paints onto the surface. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
 
-##### Angle
-
-The angle of the brush.
-
-##### Rake
-
-![Rake](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/rake.png)
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random.
-
-##### Random Angle
-
-Brush texture random angle.
-
-###### Offset
+##### Offset
 
 The offset of the texture in the brush.
 
-###### Size
+##### Size
 
 The size of the texture in the brush.
 
@@ -585,20 +563,6 @@ The size of the texture in the brush.
 ![Brush Mapping with mapping method Random](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-random.png)
 
 The brush mapping method Random paints onto the surface, and randomizes the texture position in the brush while that. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
-
-##### Angle
-
-![Angle](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle-2.png)
-
-The angle of the brush.
-
-###### Rake
-
-The angle follows the direction of the brush stroke.
-
-###### Random
-
-The brush angle gets set random. · **Random Angle**: Brush texture random angle.
 
 #### Brush Mapping with mapping method Stencil
 
@@ -641,6 +605,8 @@ Fine tune the size of the texture in the brush.
 ![Texture Mask Panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/texture-mask-panel.png)
 
 The texture mask panel allows you to use a texture as a mask to define the strength of painting. It paints just where the mask texture is bright. You can also use gradients to define the paint strength.
+
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
 
 #### Browse Texture to be linked
 
@@ -686,29 +652,11 @@ Enable pressure masking when you use a tablet.
 
 ![Pressure Masking](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/pressure-masking.png)
 
-#### Angle
-
-The angle of the brush.
-
-##### Rake
-
-![Rake](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/rake-2.png)
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random.
-
-##### Random Angle
-
-Brush texture random angle.
-
-###### Offset
+##### Offset
 
 The offset of the texture in the brush.
 
-###### Size
+##### Size
 
 The size of the texture in the brush.
 
@@ -723,12 +671,6 @@ The brush mapping method Tiled tiles the brush stroke at the surface. The mappin
 ![Pressure Masking](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/pressure-masking.png)
 
 Enable pressure masking when you use a tablet.
-
-#### Angle
-
-![Angle](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle-3.png)
-
-The angle of the brush.
 
 ##### Offset
 
@@ -755,18 +697,6 @@ Enable pressure masking when you use a tablet.
 ![Mask Pressure Mode](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/mask-pressure-mode.png)
 
 A drop down box to choose the mask pressure mode for tablets.
-
-#### Angle
-
-The angle of the brush.
-
-##### Rake
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random. · **Random Angle**: Brush texture random angle.
 
 ##### Offset
 
@@ -1158,11 +1088,11 @@ Adjust the factor of the smoothing.
 
 ![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-settings-panel-shape-sub-panel.png)
 
-The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. In the Image Editor tool header it is the **Shape** popover. It replaces the Falloff popover. The curve below the presets defines how the border of the brush fades out.
+The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. In the tool header it is the **Shape** popover, which replaces the Falloff popover. The preset list sets how the border of the brush fades out. **Custom** shows a curve that you can edit.
 
 ### Rake
 
-The angle of the brush follows the direction of the stroke. The checkbox is aligned to the left.
+The angle of the brush follows the direction of the stroke.
 
 ### Angle
 
@@ -1170,7 +1100,7 @@ The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in t
 
 ### Random Angle
 
-The angle of the brush is random for each dab. The checkbox is aligned to the left. Tick it to show the field with the largest random angle.
+The angle of the brush is random for each dab. Tick it to show the field with the largest random angle.
 
 ### Selecting Points
 

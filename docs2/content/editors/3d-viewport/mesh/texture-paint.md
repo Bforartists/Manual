@@ -594,15 +594,13 @@ Our texture can be mapped in different methods. The Brush mapping is a dropdown 
 
 The settings vary. So we will go through them by the different brush mapping methods.
 
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
+
 ##### Brush Mapping with mapping method Tiled
 
 ![Brush Mapping with mapping method Tiled](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-mapping-with-mapping-method-tiled.png)
 
 The brush mapping method Tiled tiles the brush stroke at the surface. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
-
-##### Angle
-
-The angle is in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -617,10 +615,6 @@ The size of the texture in the brush.
 ![Brush Mapping with mapping method View Plane](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-mapping-with-mapping-method-view-plane.png)
 
 The brush mapping method View Plane simply paints onto the surface. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
-
-###### Angle
-
-The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -651,10 +645,6 @@ The size of the texture in the brush.
 ![Brush Mapping with mapping method Random](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-mapping-with-mapping-method-random.png)
 
 The brush mapping method Random paints onto the surface, and randomizes the texture position in the brush while that. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
-
-##### Angle
-
-The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ##### Brush Mapping with mapping method Stencil
 
@@ -693,6 +683,8 @@ Fine tune the size of the texture in the brush.
 ![Brush Settings Panel - Texture Mask Subanel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-settings-panel-texture-mask-subanel.png)
 
 The texture mask subpanel allows you to use a texture as a mask to define the strength of painting. In the shot example we use a tiled fishscale Texture as a pencil, and a stencil map as our texture mask. And it paints just where the mask texture is bright. You can of course use gradients here to define the paint strength.
+
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
 
 ![Brush Settings Panel - Texture Mask Subanel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-settings-panel-texture-mask-subanel-2.png)
 
@@ -740,10 +732,6 @@ The brush mapping method Tiled tiles the brush stroke at the surface. The mappin
 
 A dropdown box to choose the mask pressure mode for tablets.
 
-###### Angle
-
-The angle of the brush.
-
 ###### Offset
 
 The offset of the texture in the brush.
@@ -766,10 +754,6 @@ The brush mapping method View Plane simply paints onto the surface. The mapping 
 
 A dropdown box to choose the mask pressure mode for tablets.
 
-###### Angle
-
-The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
-
 ###### Offset
 
 The offset of the texture in the brush.
@@ -791,10 +775,6 @@ The brush mapping method Random paints onto the surface, and randomizes the text
 ![Pressure Masking](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/pressure-masking.png)
 
 A dropdown box to choose the mask pressure mode for tablets.
-
-###### Angle
-
-The angle, **Rake** and **Random Angle** are in the [Shape](#brush-settings-panel-shape-sub-panel) panel now.
 
 ###### Offset
 
@@ -1050,7 +1030,7 @@ The **Shape** panel holds the shape of the brush: how it is turned and how its b
 
 #### Rake
 
-The angle of the brush follows the direction of the stroke. The checkbox is aligned to the left.
+The angle of the brush follows the direction of the stroke.
 
 #### Angle
 
@@ -1058,7 +1038,7 @@ The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in t
 
 #### Random Angle
 
-The angle of the brush is random for each dab. The checkbox is aligned to the left. Tick it to show the field with the largest random angle.
+The angle of the brush is random for each dab. Tick it to show the field with the largest random angle.
 
 #### Presets
 
