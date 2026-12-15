@@ -143,6 +143,12 @@ Deliver Grease Pencil pass.
 
 **Light**: Deliver specular direct pass. · **Color**: Deliver specular color pass.
 
+#### Transmission
+
+Passes for light that goes through a surface, like glass. **Light**: Deliver transmission direct pass. · **Color**: Deliver transmission color pass.
+
+> **Note:** In the Compositor, the Render Layers node shows these passes as the **Transmission Direct** and **Transmission Color** sockets. See [Render Layers](../compositor/header/add-menu/input.md).
+
 #### Volume
 
 **Light**: Deliver volume direct light pass.
