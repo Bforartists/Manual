@@ -408,7 +408,7 @@ The second button behind the edit box enables global radius size. Any modificati
 
 ### Brush Settings Panel - Color Picker Sub panel
 
-![Brush Settings Panel - Color Picker Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-vertex-paint-mode/brush-settings-panel-color-picker-subpanel.png)
+![Brush Settings Panel - Color Picker Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-settings-panel-color-picker-subpanel.png)
 
 Define the color for your brush.
 

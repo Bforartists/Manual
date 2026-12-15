@@ -195,6 +195,8 @@ The second button behind the edit box enables global radius size. Any modificati
 
 ### Size Unit
 
+![Size Unit](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/size-unit.png)
+
 Display the radius value in view units or in scene units. View units are by default in pixels, scene units in meters.
 
 ### Strength
