@@ -1146,6 +1146,28 @@ Swap the two strips.
 
 Use the builtin default effect time, which is as long as the fade clip. Or adjust the effect time.
 
+### Effect strip type Compositor
+
+![Effect strip type Compositor](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/effect-strip-type-compositor.png)
+
+The settings of a Compositor strip. The strip runs a compositor node group on its input strips. See [Compositor](../header/index.md#compositor) in the Add menu.
+
+#### Node Group
+
+The node group the strip runs. Pick a group from the list, or press **New** to create one. The buttons next to the name make it a single user copy, keep it with a fake user, add a new group or unlink it. The last button, **Open Node Editor**, opens the Compositor with this node group, so you can edit the nodes without leaving the Sequencer. See [Data-Block Selector](../../../interface/properties.md#open-node-editor).
+
+#### Input 1
+
+The first input strip. Its image goes into the first Color input of the node group.
+
+#### Input 2
+
+The second input strip, if the strip has one. Its image goes into the second Color input of the node group.
+
+#### Default Fade
+
+Fades the effect with the built-in default, like other effect strips. The first Float input of the node group receives the fade factor.
+
 ## Source Panel
 
 ![Source Panel](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/source-panel.png)

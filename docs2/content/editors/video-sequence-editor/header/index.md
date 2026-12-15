@@ -1273,6 +1273,14 @@ Real-world use cases, you want to add some last finishing color correction on to
 
 Or you can stack a primary color correction and several secondary color corrections on top of each other (probably using the new mask input for area selection).
 
+### Compositor
+
+A Compositor strip runs a compositor node group on the strips below it. Use it for an effect that is built with nodes, for example a custom color grade, a blur that follows a mask, or a look that you share between many shots. Select one or two strips first, then add it: they become its inputs. With three or more strips selected the entry is greyed out.
+
+The strip has no image of its own. It takes the image of the first selected strip, and of the second one if you selected two, sends them through the node group and shows the result. You pick or create the node group in the Effect Strip panel of the Strip tab in the sidebar, see [Effect strip type Compositor](../sidebar/index.md#effect-strip-type-compositor).
+
+> **Note:** The same node group can also be applied to a single strip as a Compositor modifier. See the [Strip Modifiers tab](../../properties/strip-modifiers-tab.md).
+
 ### Effect Strip submenu
 
 ![Effect Strip submenu](/docs2/images/editors/video-sequence-editor/header/add-menu/effect-strip-submenu.png)
