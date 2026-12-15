@@ -231,7 +231,7 @@ In the sidebar you will for example find the special Import or Export settings f
 
 At the right you see the import dialog for FBX.
 
-The import and export options use the same panel look as the rest of the interface: the group headers (General, Geometry and so on) stand out from the panel background. Checkboxes sit on the left. Number fields, dropdowns and text fields keep their label in front, so a long label like **Clamp Bounding Box** is shown in full. The same options appear in Properties > Collection > Exporters.
+The import and export options use the same panel look as the rest of the interface: the group headers (General, Geometry and so on) stand out from the panel background. Checkboxes sit on the left. Number fields, dropdowns and text fields show their label in front of the field, not inside it. Widen the sidebar to see a long label such as **Clamp Bounding Box** in full. The same options appear in Properties > Collection > Exporters.
 
 ![Sidebar](/docs2/images/editors/file-browser/sidebar-3.png)
 
@@ -273,11 +273,9 @@ Double clicking at a file overwrites the chosen file when you are in a save dial
 
 ### Select and load more than one file
 
-Holding down shift allows you to select and to load more than one file.
+You can select and load more than one file at once. A click selects a file or a folder, in the list views and in the Thumbnails view. You can still drag a thumbnail, for example an image into the 3D Viewport.
 
-This works in the Thumbnails view too: a click selects a file or a folder. Dragging a thumbnail, for example an image into the 3D Viewport, still works.
-
-> **Tip:** **Ctrl+click** and **Shift+click** extend the selection in the Thumbnails view, as in the list views.
+> **Tip:** **Ctrl+click** adds a file to the selection, or removes it from the selection. **Shift+click** selects all files from the last selected one to the clicked one.
 
 
 
