@@ -255,6 +255,26 @@ Data type: Rotation.
 
 The output rotation vector.
 
+### Sound
+
+![Sound](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/sound.png)
+
+Gives you a sound from the file as a socket. Use it to feed a sound into nodes that read audio, for example Sample Sound Frequencies or Sound Info. It works like the Object, Material and Font nodes: you pick the sound in the node, and the node outputs it.
+
+#### Properties
+
+##### Sound
+
+The sound to output. Pick one that is already in the file, or use the folder button to open an audio file.
+
+#### Outputs
+
+##### Sound
+
+Data type: Sound.
+
+The selected sound.
+
 ### String
 
 ![String](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/string.png)
