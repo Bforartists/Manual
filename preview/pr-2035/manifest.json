@@ -1,0 +1,9 @@
+{
+ "pages": {
+  "docs2/content/editors/3d-viewport/mesh/texture-paint.md": "editors/3d-viewport/mesh/texture-paint.html",
+  "docs2/content/editors/properties/output-properties-tab.md": "editors/properties/output-properties-tab.html",
+  "docs2/content/editors/properties/scene-properties-tab.md": "editors/properties/scene-properties-tab.html",
+  "docs2/content/editors/shader-editor/header/add-menu/output.md": "editors/shader-editor/header/add-menu/output.html"
+ },
+ "images": 259
+}
