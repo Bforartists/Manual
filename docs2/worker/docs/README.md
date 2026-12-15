@@ -13,6 +13,8 @@ docs2/tools/clone_snapshot.json                   ──icons──▶  the few 
 ```
 - 🖌️ **Design stays in the Webflow Designer:** each build copies the current template from the staging site,
   so a design change there shows here at the next build.
+- 💾 **The repo keeps the design too:** the frame is saved as `docs2/webflow/docs-frame.html` whenever it changes.
+  If Webflow can't be reached, the build uses that saved frame, so the repo alone can always rebuild the docs.
 - 🔓 **Content doesn't need the CMS:** it comes from the repo, like the PR previews.
 - 🖼️ **Pictures** are served with the pages (`/docs/_repo/docs2/images/...`).
 - 🌐 Webflow file addresses become `img.bforartists.co`, the same as bfa-edge does on the rest of the site.

@@ -4,6 +4,8 @@
 # Uses the repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same as the edit gateway).
 # HOLD=on: a review copy on workers.dev, hidden from search engines; the live docs stay on Webflow.
 # Turn HOLD off at the switch (see docs2/worker/docs/README.md).
+# The design frame (one docs page from Webflow staging) is also saved as docs2/webflow/docs-frame.html when it
+# changes, so the repo holds the design too. If Webflow can't be reached, the build uses that saved frame.
 
 name: Docs 2.0 deploy docs site
 
@@ -18,7 +20,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: read
+  contents: write   # only to save docs2/webflow/docs-frame.html when the design changes
 
 env:
   HOLD: "on"
@@ -37,14 +39,33 @@ jobs:
       - name: Build the pages
         run: |
           pip install -q -r docs2/tools/requirements.txt
-          # The frame: one docs page as Webflow publishes it on the staging site (the Doc Pages template)
-          curl -sf -o shell.html https://bforartists.webflow.io/docs/getting-started-introduction
+          # The frame: one docs page as Webflow publishes it on the staging site (the Doc Pages template).
+          # Without the "Last Published" line, so the saved copy only changes when the design does.
+          if curl -sf https://bforartists.webflow.io/docs/getting-started-introduction | sed '1s/<!-- Last Published:[^>]*-->//' > shell.html \
+             && grep -q 'ui-doc-body' shell.html && grep -q 'data-wf-item-slug' shell.html; then
+            echo "🎨 Frame: from Webflow staging" >> "$GITHUB_STEP_SUMMARY"
+          else
+            cp docs2/webflow/docs-frame.html shell.html
+            echo "⚠️ Webflow staging didn't answer: built with the saved frame (docs2/webflow/docs-frame.html)" >> "$GITHUB_STEP_SUMMARY"
+          fi
           python docs2/tools/clone.py . --shell shell.html --out docs2/worker/docs/_site
           if [ "$HOLD" = "on" ]; then
             # Review copy: keep it out of search engines until it replaces the Webflow docs.
             printf '/*\n  X-Robots-Tag: noindex\n' > docs2/worker/docs/_site/_headers
           fi
           echo "Built $(find docs2/worker/docs/_site -type f | wc -l) files (HOLD=$HOLD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the frame in the repo when the design changed
+        continue-on-error: true
+        run: |
+          if ! cmp -s shell.html docs2/webflow/docs-frame.html; then
+            cp shell.html docs2/webflow/docs-frame.html
+            git config user.name "docs-bot"
+            git config user.email "docs-bot@users.noreply.github.com"
+            git add docs2/webflow/docs-frame.html
+            git commit -q -m "Docs: save the Webflow docs frame [docs-bot]"
+            git push -q origin HEAD:master
+            echo "💾 The design frame changed: saved docs2/webflow/docs-frame.html" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v3
         with:
