@@ -1,0 +1,11 @@
+name = "bfa-docs"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# 📚 The whole Docs 2.0 manual as plain files on Cloudflare (no Webflow, no CMS).
+# The deploy workflow builds the pages with docs2/tools/render.py into _site/ and uploads that folder.
+# No routes here on purpose: for now it is a review copy on workers.dev only (see README).
+
+[assets]
+directory = "./_site"
+not_found_handling = "404-page"

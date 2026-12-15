@@ -1,0 +1,54 @@
+# 📚 Builds the whole manual with docs2/tools/render.py and deploys it to Cloudflare (docs2/worker/docs).
+#
+# Runs after a merge that changes docs2/, or by hand (Actions → this workflow → Run workflow).
+# Uses the repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same as the edit gateway).
+# For now this is a review copy on workers.dev, hidden from search engines; the live docs stay on Webflow.
+
+name: Docs 2.0 deploy docs site
+
+on:
+  push:
+    branches: [master]
+    paths: ["docs2/content/**", "docs2/images/**", "docs2/nav.yml", "docs2/home.md", "docs2/tools/render.py", "docs2/tools/html_build.py", "docs2/worker/docs/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: docs-site
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the pages
+        run: |
+          pip install -q -r docs2/tools/requirements.txt
+          python docs2/tools/render.py . --out docs2/worker/docs/_site --branch master --title "Bforartists Docs"
+          # Review copy: keep it out of search engines until it replaces the Webflow docs.
+          printf '/*\n  X-Robots-Tag: noindex\n' > docs2/worker/docs/_site/_headers
+          echo "Built $(find docs2/worker/docs/_site -type f | wc -l) files" >> "$GITHUB_STEP_SUMMARY"
+      - name: Deploy to Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "3.114.0"
+          workingDirectory: docs2/worker/docs
+          command: deploy
+      - name: Check it answers
+        run: |
+          for i in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" https://bfa-docs.trinumedia.workers.dev/)
+            [ "$code" = "200" ] && break
+            sleep 10
+          done
+          echo "Docs on Cloudflare: https://bfa-docs.trinumedia.workers.dev (HTTP $code)" >> "$GITHUB_STEP_SUMMARY"
+          [ "$code" = "200" ]
