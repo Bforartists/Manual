@@ -14,6 +14,7 @@ from playwright.sync_api import sync_playwright
 
 SIZES = {"desktop": dict(viewport={"width": 1440, "height": 900}),
          "phone": dict(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)}
+MAX_H = 6000   # px from the top of each page, enough to see the frame and the start of the content
 CALM = "*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}"
 
 
@@ -21,7 +22,8 @@ def shot(page, url, path):
     page.goto(url, wait_until="networkidle", timeout=90000)
     page.add_style_tag(content=CALM)
     page.wait_for_timeout(2500)
-    page.screenshot(path=path, full_page=True)
+    h = min(page.evaluate("document.documentElement.scrollHeight"), MAX_H)
+    page.screenshot(path=path, full_page=True, clip={"x": 0, "y": 0, "width": page.viewport_size["width"], "height": h})
 
 
 def compare(a, b, out):
@@ -49,7 +51,7 @@ def main(wf, copy, out, slugs):
                 os.makedirs(d, exist_ok=True)
                 try:
                     shot(page, f"{wf}/docs/{s}", f"{d}/webflow.png")
-                    shot(page, f"{copy}/docs/{s}" + (".html" if "localhost" in copy else ""), f"{d}/copy.png")
+                    shot(page, f"{copy}/docs/{s}", f"{d}/copy.png")
                     pct, sizes = compare(f"{d}/webflow.png", f"{d}/copy.png", f"{d}/diff.png")
                     lines.append(f"| {s} | {name} | {pct:.3f} % | {sizes[0][0]}×{sizes[0][1]} | {sizes[1][0]}×{sizes[1][1]} |")
                 except Exception as e:  # keep going, report it

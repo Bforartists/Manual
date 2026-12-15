@@ -26,7 +26,7 @@ jobs:
           python docs2/tools/clone.py . --shell shell.html --out _site
       - name: Screenshots, Webflow vs copy
         run: |
-          (cd _site && python -m http.server 8080 > /dev/null 2>&1 &)
+          (python docs2/tools/clone_serve.py _site 8080 &)
           sleep 2
           python docs2/tools/clone_shots.py https://bforartists.webflow.io http://localhost:8080 results \
             home getting-started getting-started-introduction interface-tool-shelf editors-python-console \
