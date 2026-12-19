@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Collection Properties Tab
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -113,7 +113,13 @@ Removes the importer from the collection, and deletes the data it imported.
 
 This panel contains the collection settings to assign an exporter per collection, where you can batch export collections in multiple file formats.
 
-Collections where an exporter is added to shows the export symbol in the outliner.
+The Outliner shows an icon next to each collection that has an importer or an exporter, so you can see at a glance what is linked to a file:
+
+- **Importer**: a white arrow that points down into a blue tray.
+- **Exporter**: a white arrow that points up out of an orange tray.
+- **Importer and exporter**: a half blue, half orange tray with one arrow down and one arrow up.
+
+The same colors are used in the File menu and in the toolbar: blue is import, orange is export.
 
 > **Note:** You can also batch export collections from the Topbar File header menu.
 
