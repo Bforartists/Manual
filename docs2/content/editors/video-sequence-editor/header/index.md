@@ -6,7 +6,7 @@ path:
   - Editors
   - Video Sequence Editor
   - Header
-version: 5.2.3
+version: "5.4"
 status: needs-review
 screenshots: 5.2.3
 source:
@@ -1183,6 +1183,26 @@ In which channel to insert.
 
 Replace selected strips at import.
 
+##### Fit Method
+
+How the picture is fitted into the frame when its size is different from the render size. Bforartists remembers your choice for the next import.
+
+###### Scale to Fit
+
+Scales the picture until all of it is visible. Nothing gets cut off, but you can see empty borders at two sides. This is the default.
+
+###### Scale to Fill
+
+Scales the picture until it covers the whole frame. There are no empty borders, but parts of the picture can get cut off.
+
+###### Stretch to Fill
+
+Stretches the picture to the exact size of the frame. Nothing gets cut off and there are no borders, but the picture can look squashed or stretched.
+
+###### Use Original Size
+
+Keeps the picture at its own size. One pixel of the picture is one pixel of the frame.
+
 ##### Sound
 
 Import sound. A video is usually made of an image part and an audio part.
@@ -1262,6 +1282,10 @@ End frame of the strip.
 ##### Replace Selection
 
 Replace selected strips at import.
+
+##### Fit Method
+
+How the picture is fitted into the frame. The choices are the same as for a movie. See [Fit Method](#fit-method).
 
 ##### Use Placeholders
 
@@ -1929,15 +1953,23 @@ Resets the rotation of the image.
 
 Resets all transformations of the image.
 
-#### Scale to Fit
+### Scale to Fit
 
 Scales the image to fit in the preview window in at least one direction.
 
-#### Scale to Fill
+#### Adjust Last Operation - Scale to Fit
+
+Change the fit method after you used Scale to Fit, Scale to Fill or Stretch to Fill. All three entries share this panel.
+
+| Property | Description |
+| --- | --- |
+| Fit Method | How the image is fitted into the frame: Scale to Fit, Scale to Fill, Stretch to Fill or Use Original Size. See [Fit Method](#fit-method). |
+
+### Scale to Fill
 
 Scales the image so that the whole preview window is covered.
 
-#### Stretch to Fill
+### Stretch to Fill
 
 Stretches the image so that the whole preview window is covered.
 
