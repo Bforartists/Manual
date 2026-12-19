@@ -1167,6 +1167,10 @@ Import a video.
 
 ![Import settings](/docs2/images/editors/video-sequence-editor/header/add-menu/import-settings.png)
 
+##### Move Strips After Add
+
+On by default. The new strip sticks to the mouse after the import, and you place it with a click. Turn it off to set the place with numbers. Then the settings Start Frame, Channel, Replace Selection and Skip Locked/Muted Channels show up.
+
 ##### Relative Path
 
 Use a relative path to the blend file.
@@ -1181,7 +1185,11 @@ In which channel to insert.
 
 ##### Replace Selection
 
-Replace selected strips at import.
+Deselects the strips that were selected before, so only the new strip is selected.
+
+##### Skip Locked/Muted Channels
+
+Puts the strip on the nearest channel that is not locked and not muted.
 
 ##### Fit Method
 
@@ -1203,6 +1211,18 @@ Stretches the picture to the exact size of the frame. Nothing gets cut off and t
 
 Keeps the picture at its own size. One pixel of the picture is one pixel of the frame.
 
+##### Set View Transform
+
+Sets the view transform of the scene to one that fits the colors of the file.
+
+##### Adjust Playback Rate
+
+Plays the movie at its normal speed, also when the scene has a different frame rate.
+
+##### Set Scene Frame Rate
+
+Sets the frame rate of the scene to the frame rate of the movie.
+
 ##### Sound
 
 Import sound. A video is usually made of an image part and an audio part.
@@ -1218,10 +1238,6 @@ Adds one sound strip for every audio track of the file.
 ###### Single Track
 
 Adds only one audio track. The **Audio Track Index** field appears and sets which track it is. The first track is 0. The sound strip keeps this index as its [Track Index](../sidebar/index.md#track-index) in the Strip tab of the sidebar.
-
-##### Use Movie Frame rate
-
-Use the frame rate of the video to keep video and audio in sync.
 
 ### Sound
 
