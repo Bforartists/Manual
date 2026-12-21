@@ -1,7 +1,7 @@
-/* Bforartists website · docs-foot.js · @version 1.0.1 · Doc Pages template, page footer code (bfa-docs-v6). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
+/* Bforartists website · docs-foot.js · @version 1.0.2 · Doc Pages template, page footer code (bfa-docs-v6). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
 try{
 (function(){var d=document,R=d.documentElement,q=function(s,r){return(r||d).querySelector(s)},qa=function(s,r){return[].slice.call((r||d).querySelectorAll(s))};
-var CDN='https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/',IC={doc:'68b9b72e6ab175721a9bf7cb_documents.svg',caret:'68b9bbb397785a50ab1c6b64_tria_down.svg',back:'68b9b6dd5029e853d2e4ef85_back.svg',fwd:'68b9b76aa841ed4158a2f249_forward.svg',time:'68b9bb9cc5062fa217606ff2_time.svg',light:'68b9b7c5219bda8870e7cee9_light.svg',text:'68b9bb992ec361f6e58cd575_text.svg',comm:'68b9b70677b5a3b5b8606647_community.svg',zoom:'68b9bbd23fb07538f848b579_viewzoom.svg',x:'68b9b6f02b79e1972f80e83b_cancel.svg',world:'68b9b4b69f8eb147bccde6cf_world.svg'};
+var CDN='https://img.bforartists.co/650c5901cff33429a5e537f5/',IC={doc:'68b9b72e6ab175721a9bf7cb_documents.svg',caret:'68b9bbb397785a50ab1c6b64_tria_down.svg',back:'68b9b6dd5029e853d2e4ef85_back.svg',fwd:'68b9b76aa841ed4158a2f249_forward.svg',time:'68b9bb9cc5062fa217606ff2_time.svg',light:'68b9b7c5219bda8870e7cee9_light.svg',text:'68b9bb992ec361f6e58cd575_text.svg',comm:'68b9b70677b5a3b5b8606647_community.svg',zoom:'68b9bbd23fb07538f848b579_viewzoom.svg',x:'68b9b6f02b79e1972f80e83b_cancel.svg',world:'68b9b4b69f8eb147bccde6cf_world.svg'};
 function img(k,c){return'<img src="'+CDN+IC[k]+'" alt=""'+(c?' class="'+c+'"':'')+'>'}
 function esc(s){var e=d.createElement('i');e.textContent=s||'';return e.innerHTML}
 function el(tag,cls,html){var e=d.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}

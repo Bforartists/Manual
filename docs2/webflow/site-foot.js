@@ -1,4 +1,4 @@
-/* Bforartists website · site-foot.js · @version 1.0.2 · Site-wide footer code (Webflow Site settings, Custom code, Footer). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
+/* Bforartists website · site-foot.js · @version 1.0.3 · Site-wide footer code (Webflow Site settings, Custom code, Footer). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
 try{
 /* BFA IX Idle 1.0 - Webflow's interaction engine loops every frame even with no interactions on the page (75/s on Home). No targets here: switch it off. */
 addEventListener('load',function(){setTimeout(function(){try{var W=window.Webflow,ix=W&&W.require&&W.require('ix2');if(!ix||!ix.store||!ix.destroy)return;var D=document,ev=(ix.store.getState().ixData||{}).events||{},pg=D.documentElement.getAttribute('data-wf-page');
@@ -69,7 +69,7 @@ try{
    the page name opens the section's pages (from the same mega menu). Esc / outside click close it; arrow keys move in it. */
 (function(){var d=document,R=d.documentElement,m=location.pathname.match(/^\/(about|community|support)(?:\/|$)/);if(!m)return;
 function go(){var main=d.querySelector('main.layout-page');if(!main||d.querySelector('[data-site-path]'))return;
-var U='https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/',sec=m[1],names={about:'About',community:'Community',support:'Support'},nav=d.querySelector('.ui-nav'),path=location.pathname.replace(/\/+$/,''),DOC=U+'68b9b72e6ab175721a9bf7cb_documents.svg';
+var U='https://img.bforartists.co/650c5901cff33429a5e537f5/',sec=m[1],names={about:'About',community:'Community',support:'Support'},nav=d.querySelector('.ui-nav'),path=location.pathname.replace(/\/+$/,''),DOC=U+'68b9b72e6ab175721a9bf7cb_documents.svg';
 var top=[].slice.call(d.querySelectorAll('.ui-nav [data-nav-toggle]')).filter(function(a){return a.textContent.trim()===names[sec]})[0];
 var row=d.querySelector('.ui-nav a.ui-nav-sublink[href="'+path+'"]'),h1=main.querySelector('h1');
 var name=row?(row.querySelector('.ui-mega-label')||row).textContent.trim():((h1&&h1.textContent.trim())||d.title.split(' · ')[0]);
