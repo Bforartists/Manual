@@ -70,6 +70,42 @@ It is as the name says a pure view mode. You can view your content.
 
 Paint mode allows to paint at your image material. The Paint mode is not available when you have a render result selected. You cannot paint at a render result. The render result is a special kind of image in this regards.
 
+#### Brush menu
+
+![Image Editor - Brush Menu](/docs2/images/editors/image-editor/header/image-editor-paint-mode-brush-menu.png)
+
+In Paint mode the header has a **Brush** menu. It lists the brush controls. The key of an entry is shown at the right of it. The entries work as in the [Brush menu of Texture Paint](../../3d-viewport/mesh/texture-paint.md#brush-menu).
+
+##### Brush Radius, Brush Strength and Texture Brush Angle
+
+Change the radius and the strength of the brush and the angle of the brush texture with a radial control. Move the mouse to set the value, then click to confirm.
+
+> **Tip:** Press **X** for the radius, **C** for the strength and **V** for the angle.
+
+##### Mask Texture Brush Angle
+
+Turns the texture of the Texture Mask panel with a radial control.
+
+> **Tip:** Press **Ctrl + V**.
+
+##### Swap Colors
+
+Swaps the primary and the secondary brush color.
+
+> **Tip:** Press **Ctrl + X**.
+
+##### Color Picker
+
+Picks a color from the image.
+
+> **Tip:** Press **S**.
+
+##### Stencil Texture entries
+
+**Move**, **Rotate** and **Scale Stencil Texture** and **Reset Stencil Texture position** only show when **Mapping** of the brush texture is **Stencil**. The same entries for the stencil mask texture show when **Mask Mapping** is **Stencil**. The Image Editor has its own stencil, apart from the one of the 3D View. The cage gizmo and the keys are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** to rotate it, **Shift** to scale it. For the mask stencil, **Shift + Ctrl + Alt** moves, **Ctrl + Alt** rotates, **Shift + Alt** scales.
+
 ### Mask Mode
 
 This mode comes with masking functionality. You can mask out parts of the image.

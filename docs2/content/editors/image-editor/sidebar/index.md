@@ -570,13 +570,13 @@ The brush mapping method Random paints onto the surface, and randomizes the text
 
 The former methods uses the textures for the brush. The method Stencil works different. You have your texture displayed in the workspace above the object, and you paint this texture onto your object with your pencil strokes.
 
-Note that the texture in the 3d space is just visible when you are with the mouse over the viewport.
+Note that the stencil is just visible when you are with the mouse over the image.
 
-The stencil map gets by default displayed down left in the 3d view. You have to position it where you need it.
+The stencil gets by default displayed down left. You have to position it where you need it.
 
-Hotkeys ctrl right mouse, shift right mouse and alt right mouse.
+![Stencil cage in the Image Editor](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/stencil-gizmo.png)
 
-![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil-2.png)
+A cage gizmo sits on the stencil: drag the center to move it, a corner or an edge to scale it, the handle above it to rotate it. Clicking inside the stencil still paints. The Image Editor in Paint mode has its own stencil position, size and angle. It does not change the stencil of the 3D View, and the other way round. The gizmo, the hotkeys and the cage are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
 
 ##### Image Aspect
 
@@ -584,11 +584,11 @@ Adjust the stencil size to fit to the image aspect ratio.
 
 ##### Reset Transform
 
-Resets the stencil image to be down right in the 3D view.
+Puts the stencil back to its start position, size and angle.
 
-##### Angle edit box
+##### Rotation
 
-Adjust the angle of the brush.
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value.
 
 ##### Offset
 
@@ -710,11 +710,9 @@ The size of the texture in the brush.
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil-3.png)
 
-![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil-4.png)
-
 The former methods uses the textures for the brush. The method Stencil works different. You have your texture displayed in the workspace above the image, and you paint this texture onto your object with your pencil strokes.
 
-Note that the stencil texture is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. See Brush menu, Stencil Texture controls.
+Note that the stencil texture is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. Use the cage gizmo or the hotkeys, see [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
 
 ##### Image Aspect
 
@@ -722,7 +720,7 @@ Adjust the stencil size to fit to the image aspect ratio.
 
 ##### Reset Transform
 
-Resets the stencil image to be down right in the 3D view.
+Resets the stencil image to its start position.
 
 #### Pressure Masking
 
@@ -730,11 +728,9 @@ Resets the stencil image to be down right in the 3D view.
 
 Enable pressure masking when you use a tablet.
 
-##### Angle edit box
+##### Rotation
 
-![Angle edit box](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle-edit-box.png)
-
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+The angle of the mask stencil.
 
 ###### Offset
 

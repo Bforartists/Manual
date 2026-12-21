@@ -33,7 +33,57 @@ Mesh › Texture Paint: every menu, tool, sidebar tab and context menu of this m
 
 ![Texture Paint Mode - Brush Menu](/docs2/images/editors/3d-viewport/header/mesh-texture-paint-mode-brush-menu/texture-paint-mode-brush-menu.png)
 
-With texture mapping type stencil you will see the navigation controls to navigate the stencil map. Same for the texture mask mapping type stencil. These navigation types are hotkey only tools.
+The **Brush** menu lists the brush controls. The key of an entry is shown at the right of it.
+
+#### Brush Radius
+
+Changes the radius of the brush with a radial control. Move the mouse to set the size, then click to confirm.
+
+> **Tip:** Press **X** in the 3D View.
+
+#### Brush Strength
+
+Changes the strength of the brush with a radial control.
+
+> **Tip:** Press **C** in the 3D View.
+
+#### Texture Brush Angle
+
+Turns the brush texture with a radial control.
+
+> **Tip:** Press **V** in the 3D View.
+
+#### Mask Texture Brush Angle
+
+Turns the texture of the Texture Mask panel with a radial control.
+
+> **Tip:** Press **Ctrl + V** in the 3D View.
+
+#### Swap Colors
+
+Swaps the primary and the secondary brush color.
+
+> **Tip:** Press **Ctrl + X** in the 3D View.
+
+#### Move, Rotate and Scale Stencil Texture
+
+Move, turn or scale the stencil of the brush texture with the mouse. These entries only show when **Mapping** of the brush texture is **Stencil**. You can also drag the cage gizmo on the stencil, see [Stencil Texture](#stencil-texture).
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** to rotate it, **Shift** to scale it.
+
+#### Reset Stencil Texture position
+
+Puts the stencil of the brush texture back to its start position, size and angle.
+
+#### Move, Rotate and Scale Stencil Mask Texture
+
+The same for the stencil of the texture in the Texture Mask panel. These entries only show when **Mask Mapping** is **Stencil**.
+
+> **Tip:** Hold **Shift + Ctrl + Alt** and drag with the right mouse button to move the mask stencil, **Ctrl + Alt** to rotate it, **Shift + Alt** to scale it.
+
+#### Reset Stencil Mask Texture position
+
+Puts the stencil of the mask texture back to its start position, size and angle.
 
 #### Color Picker
 
@@ -652,7 +702,7 @@ The former methods uses the textures for the brush. The method Stencil works dif
 
 Note that the texture in the 3d space is just visible when you are with the mouse over the viewport.
 
-It gets by default displayed down left. You have to position it where you need it.
+It gets by default displayed down left. You have to position it where you need it. Use the cage gizmo or the hotkeys, see [Stencil Texture](#stencil-texture).
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-mapping-with-mapping-method-stencil.png)
 
@@ -664,11 +714,11 @@ Adjust the stencil size to fit to the image aspect ratio.
 
 ###### Reset Transform
 
-Resets the stencil image to be down right in the 3D view.
+Resets the stencil image to its start position in the 3D view.
 
-###### Angle edit box
+###### Rotation
 
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value. Older versions called this field Angle.
 
 ###### Offset
 
@@ -790,7 +840,7 @@ The size of the texture in the brush.
 
 The former methods uses the textures for the brush. The method Stencil works different. You have your texture displayed in the workspace above the object, and you paint this texture onto your object with your pencil strokes.
 
-Note that the texture in the 3d space is just visible when you are with the mouse over the viewport. Note that the texture in the 3d space is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it.
+Note that the texture in the 3d space is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. The mask stencil has its own cage and its own hotkeys, see [Stencil Texture](#stencil-texture).
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/brush-mapping-with-mapping-method-stencil-4.png)
 
@@ -804,9 +854,9 @@ Resets the stencil transformation to default.
 
 A dropdown box to choose the mask pressure mode for tablets.
 
-###### Angle edit box
+###### Rotation
 
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+The angle of the mask stencil.
 
 ###### Offset
 
@@ -815,6 +865,49 @@ Fine tune the offset of the texture in the brush.
 ###### Size
 
 Fine tune the size of the texture in the brush.
+
+### Stencil Texture
+
+![Stencil cages in Texture Paint](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/stencil-gizmo.png)
+
+With **Mapping** set to **Stencil**, the texture is not a brush tip. It hangs above the model like a projected picture, and you paint it onto the surface. This section is the same for Texture Paint, Vertex Paint, Sculpt Mode and the Image Editor in Paint mode. Position, size and angle of the stencil are stored in the brush. The texture in the **Texture Mask** panel has its own stencil with the same controls.
+
+#### Cage gizmo
+
+A cage with handles sits on the stencil. Drag it to change the stencil:
+
+- Drag the center handle to move the stencil.
+- Drag a corner or an edge to scale it.
+- Drag the handle above the cage to rotate it.
+
+Only the handles take the click. Click and drag inside the stencil, away from the handles, and you paint as usual.
+
+The stencil of the mask texture, from the **Texture Mask** panel, gets a second cage in another color.
+
+The cage follows every other way of changing the stencil: the hotkeys, the **Rotation**, **Offset** and **Size** fields in the sidebar, **Reset Transform**, **Image Aspect** and Python scripts.
+
+The cage shows only while the stencil is shown. It is hidden when:
+
+- viewport gizmos are off, or the **Active Tools** gizmos are off in the 3D View,
+- the brush **Cursor** is off,
+- no texture is set, or **Mapping** is not **Stencil**,
+- the tool has no brush (for example Annotate), or the brush is the Fill brush.
+
+#### Hotkeys
+
+> **Tip:** Hold **Alt** and drag with the right mouse button to move the stencil, **Ctrl** and drag to rotate it, **Shift** and drag to scale it.
+>
+> For the stencil of the mask texture, hold **Shift + Ctrl + Alt** to move, **Ctrl + Alt** to rotate and **Shift + Alt** to scale.
+
+The same entries are in the **Brush** menu with their keys, see [Brush menu](#brush-menu).
+
+#### One stencil for each editor
+
+The 3D View and the Image Editor in Paint mode keep their own stencil position, size and angle, for the brush texture and for the mask texture. The gizmo, the hotkeys, the sidebar fields and painting work on the stencil of the editor the mouse is in. The cage of the other editor stays where it is.
+
+Both start with the same stencil, the one stored in the brush. Only an Image Editor in Paint mode has its own stencil. The UV Editor, an Image Editor in View mode and all other editors use the 3D View stencil.
+
+> **Note:** The file stores the stencil of the 3D View. The stencil of the Image Editor is kept for the session only. Several 3D Views share one stencil.
 
 ### Brush Settings Panel - Stroke Sub panel
 
