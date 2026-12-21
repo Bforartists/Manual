@@ -3325,6 +3325,34 @@ Data type: Float.
 
 The strength of the sound in the chosen range.
 
+### Sound Info
+
+![Sound Info](/docs2/images/editors/geometry-node-editor/header/add-menu-utilities-sound/sound-info.png)
+
+Tells you how long a sound is and how many samples it has per second. Use it to match an animation to the length of a sound, or to check the quality of the file. The node reads these values from the sound you connect.
+
+#### Inputs
+
+##### Sound
+
+Data type: Sound.
+
+The sound to read the values from. Use the folder button to open an audio file.
+
+#### Outputs
+
+##### Duration
+
+Data type: Float (time).
+
+The length of the sound in seconds.
+
+##### Sample Rate
+
+Data type: Integer.
+
+The number of samples per second of the sound, in Hz.
+
 # Matrix
 
 ## Add menu - Utilities - Matrix
