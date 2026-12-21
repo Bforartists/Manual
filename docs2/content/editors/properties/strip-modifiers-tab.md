@@ -536,3 +536,34 @@ Options include:
 - **High:** prioritize high-quality pitch processing. Slower but better preservation of audio quality.
 - Consistent: prioritize consistency for dynamic pitch changes
 
+### Compressor
+
+![Compressor](/docs2/images/editors/properties/strip-modifiers-tab/compressor.png)
+
+Lowers the loud parts of a sound, so the volume is more even. Useful for speech and music that jumps between quiet and loud, or to make a sound feel stronger without it clipping. The modifier watches the level of the sound. When it goes above the Threshold, it reduces the part above it by the Ratio.
+
+Volume values show in decibels (dB), time values in milliseconds (ms).
+
+#### Threshold
+
+The level in dB above which the compression starts. A lower value compresses more of the sound. The range is -60 to 0 dB, the default is -16 dB.
+
+#### Ratio
+
+How strongly the signal above the Threshold is reduced. With 3.0, every 3 dB above the Threshold becomes 1 dB. The range is 1 to 30, the default is 3.0.
+
+#### Knee
+
+The width in dB of the transition around the Threshold. With 0 dB the compression switches on at once (hard knee). Higher values blend it in softly. The range is 0 to 30 dB, the default is 15 dB.
+
+#### Attack
+
+The time the compression needs to take hold once the sound is above the Threshold. Short values catch every peak, longer values let the start of a sound through. The range is 0.1 to 400 ms, the default is 6 ms.
+
+#### Release
+
+The time the compression needs to let go once the sound falls below the Threshold. The range is 1 ms to 4000 ms, the default is 440 ms.
+
+#### Makeup Gain
+
+The gain in dB added to the sound after the compression, to make up for the lost volume. The range is 0 to 30 dB, the default is 0 dB.
