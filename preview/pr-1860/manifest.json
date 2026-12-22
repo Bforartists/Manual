@@ -9,8 +9,7 @@
   "docs2/content/editors/shader-editor/header/add-menu/shader.md": "editors/shader-editor/header/add-menu/shader.html",
   "docs2/content/editors/video-sequence-editor/header/index.md": "editors/video-sequence-editor/header.html",
   "docs2/content/editors/video-sequence-editor/sidebar/index.md": "editors/video-sequence-editor/sidebar.html",
-  "docs2/content/interface/properties.md": "interface/properties.html",
-  "docs2/content/keymap/keymap-table.md": "keymap/keymap-table.html"
+  "docs2/content/interface/properties.md": "interface/properties.html"
  },
- "images": 800
+ "images": 808
 }
