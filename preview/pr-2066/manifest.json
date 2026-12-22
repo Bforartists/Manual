@@ -1,6 +1,7 @@
 {
  "pages": {
-  "docs2/content/editors/3d-viewport/index.md": "editors/3d-viewport.html"
+  "docs2/content/editors/3d-viewport/index.md": "editors/3d-viewport.html",
+  "docs2/content/keymap/important-hotkeys.md": "keymap/important-hotkeys.html"
  },
  "images": 28
 }
