@@ -153,7 +153,9 @@ Reverts the sorting direction.
 
 #### Filter
 
-Enable the filtering.
+![Filter toggle](/docs2/images/editors/file-browser/filter-toggle.png)
+
+The funnel button turns the filtering on or off. While the filter is on the funnel is plain, while it is off the funnel is crossed out in red. The picture shows both states. The dropdown arrow next to it opens the file types below.
 
 #### Folders, etc.
 
@@ -200,6 +202,24 @@ The first entry in the System panel. It takes you to the folder that holds the b
 Add your own bookmarks. A direct bookmark towards the Downloads folder for example.
 
 ![Bookmarks](/docs2/images/editors/file-browser/bookmarks-2.png)
+
+#### Bookmarks Specials
+
+![Bookmarks Specials](/docs2/images/editors/file-browser/bookmarks-specials-menu.png)
+
+The arrow below the plus and minus buttons opens the Bookmarks Specials menu.
+
+##### Move to Top
+
+Moves the selected bookmark to the top of the list.
+
+##### Move to Bottom
+
+Moves the selected bookmark to the bottom of the list.
+
+##### Delete Invalid Bookmarks
+
+Removes all bookmarks that point to folders which no longer exist.
 
 ### Recent
 
@@ -549,6 +569,8 @@ Add a new folder.
 ##### Add Bookmark
 
 Adds a bookmark in the file browser tool shelf in the Bookmark panel.
+
+If the folder is already in the list, no second bookmark is made. Bforartists shows the message **Already bookmarked** with the folder path instead.
 
 
 

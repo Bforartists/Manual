@@ -195,6 +195,36 @@ Toggles the asset names.
 
 Search and filters the assets by name.
 
+### Brush Context Menu
+
+![Brush Context Menu](/docs2/images/editors/3d-viewport/asset-shelf/brush-context-menu.png)
+
+Right click a brush in the brush Asset Shelf to open its context menu. The entries that change a brush asset only work for brushes in an editable library. Built-in brushes show a note instead.
+
+#### Revert to Asset
+
+Throws away the changes you made to the brush and loads the saved asset again.
+
+#### Duplicate Asset
+
+Saves a copy of the brush as a new asset.
+
+#### Edit Metadata
+
+Changes the name, description and tags of the brush asset.
+
+#### Edit Preview Image
+
+Replaces the preview image of the brush asset.
+
+#### Delete Asset
+
+Deletes the brush asset from its library.
+
+#### Add to Quick Favorites and Assign Shortcut
+
+Add the brush to the Quick Favorites menu, or give it a shortcut key.
+
 ## Use
 
 When in the Object mode, you can drag and drop collections, mesh objects, materials, geometry nodes and world shaders to the 3D View to link or append the assets.

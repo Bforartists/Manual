@@ -39,6 +39,12 @@ The Pose menu contains the tools to work with Armature objects in Pose mode. Thi
 
 ![Transform - Submenu](/docs2/images/editors/3d-viewport/header/armature-pose-mode-pose-menu/transform-submenu.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Shapes a selection of bones into the shape of a sphere. The calculation happens with the object origins.
@@ -164,13 +170,14 @@ Enables proportional editing. Activating proportional editing reveals further se
 #### Align to Transform Orientation
 
 Rotates the selected bones so their axes line up with the current transform orientation, set in the header. Use it to straighten posed bones to the world, the view or a custom orientation. It is only in Pose Mode.
-### Clear Transform - Submenu
 
-#### Clear Transform
+### Clear - Submenu
 
-![Clear Transform](/docs2/images/editors/3d-viewport/header/armature-pose-mode-pose-menu/clear-transform.png)
+#### Clear
 
-Clear transform is a menu with some Clear functionality. You need to have the bones selected where you want to perform the operation. Unselected bones will not be calculated.
+![Clear](/docs2/images/editors/3d-viewport/header/armature-pose-mode-pose-menu/clear-transform.png)
+
+The Clear submenu resets the transforms of the selected bones. You need to have the bones selected where you want to perform the operation. Unselected bones will not be calculated.
 
 ##### All
 

@@ -1750,7 +1750,7 @@ For example if there is just rotation of the spline, feather would stay complete
 
 ## Mask Menu
 
-![Mask Menu](/docs2/images/editors/movie-clip-editor/header/mask-mode-mask-menu/mask-menu.jpg)
+![Mask Menu](/docs2/images/editors/movie-clip-editor/header/mask-mode-mask-menu/mask-menu.png)
 
 ### Transform
 
@@ -2066,10 +2066,6 @@ Reset the feather weight to zero.
 
 Duplicates the selected curve and moves it.
 
-##### Delete
-
-Deletes the selected mask curve point.
-
 ##### Copy Splines
 
 Copies the currently selected spline.
@@ -2153,3 +2149,7 @@ Change the settings of **Hide Layer** right after you use it, in the Adjust Last
 ##### Unselected
 
 Hide selected or unselected curves.
+
+### Delete
+
+Deletes the selected spline(s) or spline points.

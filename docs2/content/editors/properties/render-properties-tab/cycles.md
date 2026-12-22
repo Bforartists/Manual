@@ -8,7 +8,7 @@ path:
   - Render Properties Tab
   - Cycles
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.2.1 Editors - Properties Editor - Render Properties Tab - Cycles.odt
@@ -338,7 +338,7 @@ Maximum number of transmission bounces.
 
 #### Volume
 
-Maximum number of volume scattering bounces.
+Maximum number of volume scattering bounces. The default is 4.
 
 #### Transparent
 

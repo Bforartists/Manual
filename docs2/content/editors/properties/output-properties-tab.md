@@ -357,7 +357,7 @@ When rendering animations, save Jpeg preview images into the same directory.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ###### Color Depth
 
@@ -413,7 +413,7 @@ Convert to logarithmic color space.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ##### JPEG 2000
 
@@ -421,7 +421,7 @@ The output color format. Black and white, rgb or rgba.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ###### Color Depth
 
@@ -455,7 +455,7 @@ The output color format. Black and white, or rgb.
 
 ###### Color
 
-The output color format. Black and white, rgb, or RGBA.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ###### Color Depth
 
@@ -473,7 +473,7 @@ The compression method.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ##### Targa Raw
 
@@ -481,7 +481,7 @@ The output color format. Black and white, rgb or rgba.
 
 ###### Color
 
-The output color format. Black and white or rgb.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 #### Media Type Multilayer EXR
 

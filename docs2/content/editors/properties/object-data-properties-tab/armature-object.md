@@ -518,14 +518,6 @@ Add or remove a selection set.
 
 This group of operators show additional options. You can alternatively use the context menu.
 
-#### Delete all Sets
-
-Removes all selection sets.
-
-#### Remove selected Bones from all Sets
-
-Remove the selected Bones from all Selection Sets.
-
 #### Copy Selection Set(s)
 
 Copies the selected Selection sets.
@@ -533,6 +525,14 @@ Copies the selected Selection sets.
 #### Paste Selection Set(s)
 
 Pastes the selected Selection sets.
+
+#### Remove selected Bones from all Sets
+
+Remove the selected Bones from all Selection Sets.
+
+#### Delete all Sets
+
+Removes all selection sets.
 
 ### Move Selection Set Up / Down
 

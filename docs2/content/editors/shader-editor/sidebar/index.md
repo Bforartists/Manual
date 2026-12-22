@@ -1045,7 +1045,7 @@ Add a tooltip to the socket description.
 
 ![Subtype](/docs2/images/editors/shader-editor/sidebar/group-tab/subtype.png)
 
-Subtype of the default value.
+Subtype of the default value. For a Float socket the list also has **Wavelength (um)**. The value is a wavelength in micrometres, and you can type it with its unit.
 
 ###### Default
 

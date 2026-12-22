@@ -1,4 +1,4 @@
-/* Bforartists Docs 2.0 · docs layer (Queue 3) · @version 1.0.27
+/* Bforartists Docs 2.0 · docs layer (Queue 3) · @version 1.0.28
  *
  * Runs on the Doc Pages template next to the inline docs script (bfa-docs-v6, page footer code).
  * Published to GitHub Pages as /Manual/webflow/docs-layer-<version>.js (one file per version, so the
@@ -15,7 +15,7 @@
   var d = document, R = d.documentElement;
   if (R.dataset.dkLayer) return;
   R.dataset.dkLayer = '1';
-  var CDN = 'https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/';
+  var CDN = 'https://img.bforartists.co/650c5901cff33429a5e537f5/';
   var NAVURL = 'https://bforartists.github.io/Manual/nav/nav.json', NK = 'bfa-docs-nav';
   var EDIT_GATE = 'https://bforartists-docs-edit.trinumedia.workers.dev/edit';   /* the edit gateway Worker, e.g. 'https://bforartists-docs-edit.<account>.workers.dev/edit'. Empty = Edit this page opens GitHub's editor (see docs2/worker/edit-gateway/README.md) */
   var BRANCH = 'master', HOWTO = 'getting-started-about-documentation';   /* the docs branch writers start from; the How to use this manual page */

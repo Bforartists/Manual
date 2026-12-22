@@ -920,7 +920,7 @@ Add a tooltip to the socket description.
 
 ![Subtype](/docs2/images/editors/compositor/sidebar/group-tab/subtype.png)
 
-What special math operation is required. The subtype menu allows you to define the socket type sliders and read-out.
+What special math operation is required. The subtype menu allows you to define the socket type sliders and read-out. For a Float socket the list also has **Wavelength (um)**. The value is a wavelength in micrometres, and you can type it with its unit.
 
 ###### Default
 
