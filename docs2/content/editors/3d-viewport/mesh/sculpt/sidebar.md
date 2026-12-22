@@ -227,13 +227,9 @@ The ratio between the brush radius and the radius that is going to be used to sa
 
 How close the brush fallow starts from the edge of the brush.
 
-#### Invert Pressure for Hardness
-
-Invert the modulation of pressure in hardness.
-
 #### Use pressure for hardness
 
-Tablet feature. Use pressure to modulate hardness.
+Tablet feature. Use pressure to modulate hardness. The curve button next to it opens the pressure curve. The Invert Pressure checkbox is gone: flip the curve to invert the effect.
 
 ### Autosmooth
 
@@ -279,7 +275,7 @@ Add means the stroke adds to the geometry. Subtract means the stroke subtracts f
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Trim
 
@@ -303,7 +299,7 @@ Add means the stroke adds to the geometry. Subtract means the stroke subtracts f
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Trim
 
@@ -333,7 +329,7 @@ Add & subtract brushes for sculpting.
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Trim
 
@@ -461,7 +457,7 @@ Add or subtract effect of the brush
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Settings
 
@@ -475,7 +471,7 @@ The maximum distance below the plane for affected vertices. Increasing the heigh
 
 #### Area Radius
 
-The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius.
+The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius. The curve button next to it opens the pressure curve.
 
 ### Inversion Mode
 
@@ -513,7 +509,7 @@ Add or subtract effect of the brush
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Settings
 
@@ -527,7 +523,7 @@ The maximum distance below the plane for affected vertices. Increasing the heigh
 
 #### Area Radius
 
-The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius.
+The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius. The curve button next to it opens the pressure curve.
 
 ### Inversion Mode
 
@@ -565,7 +561,7 @@ Add or subtract effect of the brush
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Settings
 
@@ -579,7 +575,7 @@ The maximum distance below the plane for affected vertices. Increasing the heigh
 
 #### Area Radius
 
-The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius.
+The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius. The curve button next to it opens the pressure curve.
 
 ### Inversion Mode
 
@@ -641,7 +637,7 @@ Add or subtract effect of the brush
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Settings
 
@@ -655,7 +651,7 @@ The maximum distance below the plane for affected vertices. Increasing the heigh
 
 #### Area Radius
 
-The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius.
+The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius. The curve button next to it opens the pressure curve.
 
 ### Inversion Mode
 
@@ -719,7 +715,7 @@ Add or subtract effect of the brush
 
 ![Plane Offset](/docs2/images/editors/3d-viewport/context-menus/mesh-object-sculpt-mode-brushes-context-menus/plane-offset.png)
 
-Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush.
+Adjust the plane on which the brush acts towards or away from the objects surface. Sculpting with the Clay brush happens in a plane defined by the view you are in and the first vertices hit by the brush. The pressure button next to the field lets tablet pressure change the offset, and the curve button opens the pressure curve.
 
 ### Plane Settings
 
@@ -733,7 +729,7 @@ The maximum distance below the plane for affected vertices. Increasing the heigh
 
 #### Area Radius
 
-The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius.
+The ratio between the brush radius and the radius that is going to be used to sample the area center. · **Size Pressure**: Enables tablet pressure sensitivity for radius. The curve button next to it opens the pressure curve.
 
 ### Inversion Mode
 
@@ -1177,15 +1173,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1193,7 +1189,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1237,15 +1233,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1253,7 +1249,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1297,15 +1293,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1313,7 +1309,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1357,15 +1353,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1373,7 +1369,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1417,15 +1413,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1433,7 +1429,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1477,15 +1473,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1493,7 +1489,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1537,15 +1533,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1553,7 +1549,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1597,15 +1593,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1613,7 +1609,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1657,15 +1653,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1673,7 +1669,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -1717,15 +1713,15 @@ The blend mode of the brush. How the color is applied.
 
 #### Flow
 
-Amount of color that is applied per stroke. · **Invert pressure for flow**: Invert the modulation of pressure. · **Use pressure for flow**: Use tablet pressure.
+Amount of color that is applied per stroke. · **Use pressure for flow**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Mix
 
-Amount of color that is picked from the surface and mixed into the brush color. · **Invert pressure for Wet Mix**: Invert the modulation of pressure. · **Use pressure for Wet Mix**: Use tablet pressure.
+Amount of color that is picked from the surface and mixed into the brush color. · **Use pressure for Wet Mix**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Persistence
 
-Amount of wet paint that stays in the brush after applying paint at the surface. · **Invert pressure for Wet Persistence**: Invert the modulation of pressure. · **Use pressure for Wet Persistence**: Use tablet pressure.
+Amount of wet paint that stays in the brush after applying paint at the surface. · **Use pressure for Wet Persistence**: Use tablet pressure. The curve button next to it opens the pressure curve. The Invert checkbox is gone: flip the curve to invert the effect.
 
 #### Wet Paint Radius
 
@@ -1733,7 +1729,7 @@ Ratio between the brush ardius and the radius that is going to be used to sample
 
 #### Density
 
-How dense the stroke is.
+How dense the stroke is. The curve button next to the pressure button opens the pressure curve.
 
 #### Tip roundness
 
@@ -2893,6 +2889,8 @@ Our texture can be mapped in different methods. The Brush mapping is a drop down
 
 The settings vary. So we will go through them by the different brush mapping methods.
 
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
+
 ### Brush Mapping with mapping method View Plane and Area Plane
 
 ![Brush Mapping with mapping method View Plane and Area Plane](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-mapping-with-mapping-method-view-plane-and.png)
@@ -2903,37 +2901,19 @@ The brush mapping method View Plane maps the brush onto the surface of the objec
 
 The brush mapping method Area Plane maps the brush onto the surface of the object, calculating the mapping from the current view. The result is not distorted.
 
-#### Angle edit box
-
-![Angle edit box](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/angle-edit-box.png)
-
-Adjust the angle of the brush.
-
-##### Rake
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random.
-
-##### Random edit box
-
-Becomes visible when you tick Random. Adjust the maximum value of the random angle.
-
-##### Offset
+#### Offset
 
 Fine tune the offset of the texture in the brush.
 
-##### Size
+#### Size
 
 Fine tune the size of the texture in the brush.
 
-##### Sample Bias
+#### Sample Bias
 
 Add to or subtract from the amount that gets added by the brush texture.
 
-##### Vector Displacement
+#### Vector Displacement
 
 Just Area Plane. Handles each pixel color as an individual vector for displacement.
 
@@ -2944,10 +2924,6 @@ Just Area Plane. Handles each pixel color as an individual vector for displaceme
 The brush mapping method View Plane maps the brush onto the surface of the object, and tiles the pencil onto the surface. The mapping happens from the View plane. Means you get distortions when you sculpt from an angle.
 
 ![Brush Mapping with mapping method Tiled](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-mapping-with-mapping-method-tiled-2.png)
-
-#### Angle edit box
-
-Adjust the angle of the brush.
 
 #### Offset
 
@@ -2989,22 +2965,6 @@ Add to or subtract from the amount that gets added by the brush texture.
 
 The brush mapping method Random randomizes the texture position of the pencil texture. And so it sculpts random fragments of the pencil.
 
-#### Angle edit box
-
-Adjust the angle of the brush.
-
-#### Rake
-
-The angle follows the direction of the brush stroke.
-
-#### Random
-
-The brush angle gets set random.
-
-#### Random edit box
-
-Becomes visible when you tick Random. Adjust the maximum value of the random angle.
-
 #### Offset
 
 Fine tune the offset of the texture in the brush.
@@ -3031,11 +2991,13 @@ Note that the texture in the 3d space is just visible when you are with the mous
 
 Adjust the stencil size to fit to the image aspect ratio.
 
-#### Angle edit box
+#### Reset Transform
 
-![Angle edit box](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/angle-edit-box-2.png)
+Puts the stencil back to its start position, size and angle.
 
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+#### Rotation
+
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value. Older versions called this field Angle.
 
 #### Offset
 
@@ -3045,7 +3007,7 @@ Fine tune the offset of the texture in the brush.
 
 #### Stencil Texture Controls
 
-You can find the controls to modify the position, rotation and scale of the stencil texture in the Brush menu in the 3D view. This happens by Hotkeys.
+You can move, rotate and scale the stencil texture with the cage gizmo on the stencil, with the hotkeys, or with the entries in the **Brush** menu of the 3D View. See [Stencil Texture](../texture-paint.md#stencil-texture) for the gizmo and the keys, and [Brush menu](header.md#brush-menu) for the menu.
 
 ## Brush Settings Panel - Stroke Sub panel
 
@@ -3371,13 +3333,35 @@ Adjust the radius of the smoothing.
 
 Adjust the factor of the smoothing.
 
-## Brush Settings Panel - Falloff Sub panel
+## Brush Settings Panel - Shape Sub panel
 
-![Brush Settings Panel - Falloff Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-settings-panel-falloff-sub-panel.png)
+![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-settings-panel-shape-sub-panel.png)
 
-![Brush Settings Panel - Falloff Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-sculpt-mode/brush-settings-panel-falloff-sub-panel-2.png)
+The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. Which settings show depends on the brush.
 
-The Falloff panel allows you to define different falloffs methods for the border of the brush.
+### Hardness
+
+How close the falloff starts to the edge of the brush. The button behind the field turns on tablet pressure for it. In the sidebar a second button opens the pressure curve. The Hardness field moved here from the Brush Settings panel.
+
+### Tip Roundness
+
+Roundness of the brush tip.
+
+### Tip Scale X
+
+Scales the brush tip along its X axis.
+
+### Rake
+
+The angle of the brush follows the direction of the stroke.
+
+### Angle
+
+The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in the Texture and Texture Mask panels. They belong to the brush now, not to the texture.
+
+### Random Angle
+
+The angle of the brush is random for each dab. Tick it to show the field with the largest random angle.
 
 ### Presets
 
