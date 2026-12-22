@@ -6,7 +6,7 @@ path:
   - Editors
   - Video Sequence Editor
   - Header
-version: "5.4"
+version: "5.3"
 status: needs-review
 screenshots: 5.2.3
 source:
