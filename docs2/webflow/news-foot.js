@@ -1,4 +1,4 @@
-/* Bforartists website · news-foot.js · @version 1.0.0 · News template, page footer code. Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
+/* Bforartists website · news-foot.js · @version 1.0.1 · News template, page footer code. Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
 try{
 /* Bforartists · news post v1.2 (12 Oct 2026)
    Builds "On this post" (panel + phone bar) from the h2 headings, copies the link,
@@ -107,7 +107,7 @@ try{
 /* BFA Post 1.0 - news post reading UX like the docs: path bar (breadcrumb + tools), category flag with its icon,
    side panels that fold from their header (disclosure triangle), focus mode. Panel folding and "Collapse all panels" use
    the site's data-panel-toggle / data-panels-collapse (BFA UI); focus mode is this page's own ([data-focus-post]). */
-(function(){var d=document,R=d.documentElement,U='https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/';
+(function(){var d=document,R=d.documentElement,U='https://img.bforartists.co/650c5901cff33429a5e537f5/';
 var CAT={'Releases':'673e9d47ea869941b66d5bb6_import.svg','Development':'68b9bb34f63df100f2aad61f_script.svg','Artist spotlights':'68b9b6ea1bbae571f2dc7a47_brush_data.svg','Challenges':'68b9bb79488249132ae274da_solo_on.svg','Events':'68b9b70677b5a3b5b8606647_community.svg'};
 function ci(k){return U+(CAT[(k||'').trim()]||'68b9bb99aad8c6bd9da0374b_tag.svg')}
 function ic(src){var i=d.createElement('img');i.alt='';i.className='ui-icon is-16';i.src=src;return i}
