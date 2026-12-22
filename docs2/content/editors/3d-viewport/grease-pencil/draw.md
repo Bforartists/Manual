@@ -247,6 +247,8 @@ The Fill tool fills a closed area with the active material. Click inside an area
 
 Small gaps in the outline are fine. The tool can close them for you. The Fill brush settings in the tool settings and the sidebar control what counts as a border, how gaps get closed, and whether the inner or the outer area gets filled (**Direction**: Normal or Inverted).
 
+The **Fill Solver** in the Advanced sub panel chooses how the fill is created: **Delaunay** uses the exact geometry of the strokes, **Pixel** floods the area pixel by pixel. See [Brush Settings Panel - Fill - Advanced Sub panel](#brush-settings-panel---fill---advanced-sub-panel).
+
 #### Shapes
 
 The shape tools draw boxes, circles, lines and curves. Each one is its own button at the bottom of the tool shelf: Box, Circle, Line, Polyline, Arc and Curve.
@@ -1446,11 +1448,13 @@ Only erases on the active layer of the object.
 
 ### Brush Settings Panel - Fill
 
-![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill.png)
-
 ![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-2.png)
 
-![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-3.png)
+The Brush Settings of the Fill brush with the **Delaunay** [fill solver](#fill-solver), the default.
+
+![Brush Settings Panel - Fill with the Pixel fill solver](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill.png)
+
+The same panel with the **Pixel** fill solver. It shows Precision, Dilate/Contract and Thickness instead of Size.
 
 Note that the Fill tool does not fill an existing stroke like you would expect. It extends existing strokes with closed areas, or the border.
 
@@ -1460,23 +1464,45 @@ Like the erasers, the Fill brush has no **Cursor** subpanel in the sidebar and t
 
 The fill direction. Fill Normal or Inverted.
 
+#### Size
+
+The size of the fill brush. Only with the Delaunay fill solver. The **Size Unit** in the Advanced sub panel sets whether it is measured relative to the view or to the scene.
+
 #### Precision
 
-Factor for fill boundary accuracy. Higher values are more accurate but slower.
+Factor for fill boundary accuracy. Higher values are more accurate but slower. Only with the Pixel fill solver.
 
-#### Leak Size
+#### Dilate/Contract
 
-Size in pixels to consider the leak closed.
+Number of pixels to expand or contract the fill area. Only with the Pixel fill solver.
 
 #### Thickness
 
-The thickness of the new created stroke drawn with the fill tool around existing strokes or the border.
+The thickness of the new created stroke drawn with the fill tool around existing strokes or the border. Only with the Pixel fill solver.
 
 ### Brush Settings Panel - Fill - Advanced Sub panel
 
 ![Brush Settings Panel - Fill - Advanced Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-advanced-sub-panel.png)
 
-![Brush Settings Panel - Fill - Advanced Sub panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill.png)
+The Advanced sub panel with the **Delaunay** fill solver, the default.
+
+![Brush Settings Panel - Fill - Advanced Sub panel with the Pixel fill solver](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-advanced-sub-panel-pixel.png)
+
+The same sub panel with the **Pixel** fill solver. Some settings show only for one of the two solvers.
+
+#### Fill Solver
+
+![Fill Solver](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/fill-solver.png)
+
+The method the Fill tool uses to create the fill. Each entry has its own icon, so you can tell them apart at a glance.
+
+##### Delaunay
+
+Uses the exact geometry of the strokes to create the fills. The Size of the fill is set in the Brush Settings, with the **Size Unit** setting in this sub panel choosing whether it is measured relative to the view or to the scene. Its Gap Closure sub panel has **Internal Gaps** and the **Detection Factor**.
+
+##### Pixel
+
+Uses pixel based flooding to create the fills. This solver adds **Precision**, **Dilate/Contract** and **Thickness** to the Brush Settings, **Simplify** and **Limit to Viewport** to this sub panel, and the **Size**, **Mode**, **Visual Aids** and **Strokes Collision** settings to the Gap Closure sub panel.
 
 #### Boundary
 
@@ -1500,7 +1526,7 @@ Show transparent lines to use as boundary for filling.
 
 ##### Limit to Viewport
 
-Threshold to consider a color as transparent for filling.
+Fills only the areas that you see in the viewport. Only with the Pixel fill solver.
 
 ##### Auto-Remove Fill Guides
 
