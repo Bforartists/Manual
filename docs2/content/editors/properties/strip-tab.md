@@ -521,7 +521,7 @@ Horizontal (X) or vertical (Y) anchor point of the text relative to the location
 
 ### Effect strip type Gaussian Blur
 
-![Effect strip type Gaussian Blur](/docs2/images/editors/properties/strip-tab/effect-strip-type-color-mix.png)
+![Effect strip type Gaussian Blur](/docs2/images/editors/properties/strip-tab/effect-strip-type-gaussian-blur.png)
 
 #### Input 1
 
@@ -543,15 +543,15 @@ The size of the blur along Y axis.
 
 The channel which the Multicam Selector gets its input from.
 
-#### Cut to
+#### Cut To
 
-Cuts the Multicam strip at the current frame and changes the Source Channel automatically to the selected channels.
+Cuts the Multicam strip at the current frame and switches the Source Channel to the channel you click. There is one button for each channel below the strip. The button of the current Source Channel is greyed out.
 
 ### Effect strip type Speed Control
 
 ![Effect strip type Speed Control](/docs2/images/editors/properties/strip-tab/effect-strip-type-speed-control.png)
 
-#### Input
+#### Input 1
 
 The video where the speed control is applied to. This is read only.
 
@@ -587,7 +587,7 @@ The frame number.
 
 #### Interpolation
 
-Do crossfade blending between current and previous frame.
+Do crossfade blending between current and previous frame. The checkbox shows only when Speed Control is not set to Stretch.
 
 ### Effect strip type Color
 
@@ -685,10 +685,6 @@ The first strip.
 
 The second strip.
 
-#### Swap Inputs
-
-Swap the two strips.
-
 #### Transition type
 
 ![Transition type](/docs2/images/editors/properties/strip-tab/transition-type.png)
@@ -762,10 +758,6 @@ The first strip.
 #### Input 2
 
 The second strip.
-
-#### Swap Inputs
-
-Swap the two strips.
 
 #### Default Fade
 
@@ -860,10 +852,6 @@ The first strip.
 #### Input 2
 
 The second strip.
-
-#### Swap Inputs
-
-Swap the two strips.
 
 #### Default Fade
 

@@ -775,7 +775,7 @@ Eyedropper allows you to pick a color from the gradient.
 
 ![Tools Menu](/docs2/images/editors/preferences/tools-menu-4.png)
 
-In the **Color Ramp element** you will see the color ramp with the single color stops.
+In the **Color Ramp element** you will see the color ramp with the single color stops. Double click a color stop to open its color picker.
 
 ![Tools Menu](/docs2/images/editors/preferences/tools-menu-5.png)
 
@@ -1067,7 +1067,9 @@ The tabs show all extensions, or only **Add-ons**, **Asset Libraries** or **Them
 
 ![Filter Extensions](/docs2/images/editors/preferences/filter-extensions.png)
 
-Filters the extensions content by tags and repositories. This allows users to filter, organize, and manage extensionsand themes based on functional tags.
+Filters the extensions list by tags and repositories, so you find extensions and themes for one area of work faster.
+
+The funnel button turns the filter on or off. While the filter is on the funnel is plain, while it is off the funnel is crossed out in red and the list shows all extensions. The arrow next to it opens the filter settings. They are greyed out while the filter is off.
 
 #### Filter Extensions Settings Dropdown
 
@@ -1077,15 +1079,11 @@ Filters extensions by repository source. Selecting a repository updates the tag 
 
 ##### Show Tags
 
-Toggles the visibility of the tag filter list. When enabled, displays all available functional tags as checkboxes or none.
-
-
+**All** checks every tag in the list, **None** unchecks them all.
 
 ##### Tag List (Checkboxes)
 
-Each tag corresponds to a functional area in Blender. Checking a tag includes extensions related to that domain.
-
--
+Each tag stands for a functional area, for example 3D View, Mesh or Render. The list shows extensions that have at least one checked tag. It holds the tags of the extensions that are installed or offered by the repositories.
 
 ### Repositories
 
@@ -2386,7 +2384,7 @@ Run the python scripts at loading a blend file that includes these scripts.
 
 ###### Excluded paths
 
-Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked.
+Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked. The funnel toggle behind each path enables wildcard matching for that path. It is crossed out in red while wildcards are off.
 
 ### File Browser
 
@@ -2400,7 +2398,7 @@ By activating this, the file dialog in the File Browser will only show appropria
 
 ![Filter Files](/docs2/images/editors/preferences/filter-files.png)
 
-The selection of file types can also be changed in the header of the file dialog.
+The selection of file types can also be changed in the header of the file dialog, with the funnel button and its dropdown. The funnel is crossed out in red while the filter is off.
 
 #### Show Hidden File/Data
 
@@ -2536,4 +2534,18 @@ This panel just shows when you turn on the Developer Extras in the Interface tab
 ![Experimental](/docs2/images/editors/preferences/experimental.png)
 
 Here you may find some experimental settings from the Blender development. We will not cover them here. They change very quick. Use at own risk!
+
+Each setting has a button that opens its Blender task or project page. A few of them change the interface in a way that is worth knowing:
+
+#### Use New Data-Block ID Selector
+
+Replaces the row of quick buttons next to a data-block selector (single user, fake user, new copy and unlink) with one drop-down menu at the end of the selector. See [Data-Block Selector](../interface/properties.md#data-block-selector) in the Interface chapter.
+
+#### New Animfilter
+
+Turns on the new animation channel filtering. The Dope Sheet, Graph Editor and NLA headers get a **Minimal Grouping** button then. See the [Dope Sheet header](dope-sheet/header/index.md).
+
+#### Dynamic Overrides
+
+Turns on a new override system by Blender. A **Scene Dynamic Overrides** panel shows up in the Scene properties. It is in an early state.
 

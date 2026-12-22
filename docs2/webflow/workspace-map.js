@@ -1,4 +1,4 @@
-/* Bforartists Docs 2.0 · workspace maps · @version 1.0.11
+/* Bforartists Docs 2.0 · workspace maps · @version 1.0.12
  *
  * Runs on the Doc Pages template (registered Webflow script, page footer), next to the docs layer.
  * The sync writes plain lists from docs2/workspaces.yml; this script turns them into:
@@ -18,7 +18,7 @@
   var d = document, R = d.documentElement;
   if (R.dataset.bfaWs) return;
   R.dataset.bfaWs = '1';
-  var CDN = 'https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/';
+  var CDN = 'https://img.bforartists.co/650c5901cff33429a5e537f5/';
   var IC = {
     fwd: '68b9b76aa841ed4158a2f249_forward.svg', back: '68b9b6dd5029e853d2e4ef85_back.svg',
     fsIn: '68b781e1216e0e1e52a012da_fullscreen_enter.svg', fsOut: '68b781e1275c5f760589fe66_fullscreen_exit.svg',

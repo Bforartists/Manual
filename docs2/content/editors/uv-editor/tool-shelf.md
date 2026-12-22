@@ -494,9 +494,9 @@ You need to be in UV selection mode Vertice, Edge or Face, and with Use UV Selec
 
 ![Rip Region](/docs2/images/editors/uv-editor/tool-shelf/rip-region-2.png)
 
-#### Adjust Last Operation - UV Rip Move
+#### Adjust Last Operation - Rip UVs and Move
 
-![Last Operator UV Rip Move](/docs2/images/editors/uv-editor/tool-shelf/last-operator-uv-rip-move.png)
+![Last Operator Rip UVs and Move](/docs2/images/editors/uv-editor/tool-shelf/last-operator-uv-rip-move.png)
 
 Please ignore the Proportional Editing at the top. That's a bug that will most probably be fixed soon.
 

@@ -1632,6 +1632,34 @@ Sort the palette by different methods.
 
 The actual list of the current palette colors. Click at one to make it the active one that gets used for painting.
 
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default. It holds the drawing options of Draw Mode.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
+
+#### Use Additive Drawing
+
+When you create a new frame, the strokes of the previous or active frame are included as the base for it.
+
+#### Automerge
+
+Joins the last drawn stroke with previous strokes in the active layer, by distance.
+
+#### Add weight data for new strokes
+
+New strokes get weight data, by the current vertex group and weight. With no vertex group selected, no weight is added.
+
+#### Draw Strokes on Back
+
+New strokes go below the existing strokes.
+
+#### Multi-frame Editing
+
+Edit strokes of several frames at once. The keyframes must be selected to be included.
+
 ## Layer Panel
 
 ### Layer Panel

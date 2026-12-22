@@ -329,9 +329,9 @@ Change the settings of **Set Keyframe Interpolation** right after you use it, in
 
 Set the interpolation mode.
 
-### Easing Mode submenu
+### Easing Type submenu
 
-![Easing Mode submenu](/docs2/images/editors/graph-editor/easing-mode-submenu.png)
+![Easing Type submenu](/docs2/images/editors/graph-editor/easing-mode-submenu.png)
 
 The easing methods in the interpolation mode menu are for the easing shape. This menu allows you to choose an easing method.
 
@@ -399,10 +399,6 @@ The proportional falloff gets calculated for connected parts only.
 
 The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
 
-### Delete Keyframes
-
-Delete the selected keyframe(s).
-
 ### Mirror
 
 ![Mirror](/docs2/images/editors/graph-editor/mirror.png)
@@ -434,6 +430,10 @@ Change the settings of **Snap Keys** right after you use it, in the Adjust Last 
 ##### Type
 
 Snaps the selected keyframes by the chosen method.
+
+### Delete Keyframes
+
+Delete the selected keyframe(s).
 
 ## Animated Properties Context Menu
 

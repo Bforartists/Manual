@@ -640,7 +640,7 @@ The faces menu is just visible for Mesh objects. It provides tools to work with 
 
 ![Legacy](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/legacy.png)
 
-The legacy sub menu contains tools that exists in the tool shelf already.
+The legacy sub menu contains tools that exists in the tool shelf already: Inset Faces, Extrude Faces, Extrude Faces Along Normals and Extrude Individual Faces.
 
 It's the old way to do things. Different to the tools in the tool shelf, these tools are usually modal. And performs once. You have to call them again in case you want to repeat the tool.
 
@@ -699,6 +699,42 @@ Inset every face individually.
 ###### Interpolate
 
 Blend Face Data across the inset.
+
+#### Extrude Faces
+
+![Extrude Faces](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/legacy-extrude-faces.png)
+
+Extrudes the selected faces along their normals. This is the same function as Extrude Faces (Legacy) in the Mesh menu, see [Extrude Faces (Legacy)](#extrude-faces-legacy) for the details.
+
+##### Adjust Last Operation - Extrude Region and Move
+
+![Last Operator Extrude Region and Move](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/last-operator-extrude-region-and-move.png)
+
+Change the settings of **Extrude Faces** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor. The properties are listed at [Extrude Faces (Legacy)](#extrude-faces-legacy).
+
+#### Extrude Faces Along Normals
+
+![Extrude Faces Along Normals](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/legacy-extrude-faces-along-normals.png)
+
+Extrudes the selection along the local normals. You won't see a widget, simply drag. See [Extrude Faces along Normals (Legacy)](#extrude-faces-along-normals-legacy).
+
+##### Adjust Last Operation - Extrude Region and Shrink/Fatten
+
+![Last Operator Extrude Region and Shrink/Fatten](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/last-operator-extrude-region-and-shrink-fatten.png)
+
+Change the settings of **Extrude Faces Along Normals** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor. The properties are listed at [Extrude Faces along Normals (Legacy)](#extrude-faces-along-normals-legacy).
+
+#### Extrude Individual Faces
+
+![Extrude Individual Faces](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-face-menu/legacy-extrude-individual-faces.png)
+
+Extrudes every selected face along its own normal. You won't see a widget, simply drag. See [Extrude Individual Faces (Legacy)](#extrude-individual-faces-legacy).
+
+##### Adjust Last Operation - Extrude Individual Faces and Move
+
+![Last Operator Extrude Individual Faces and Move](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/last-operator-extrude-individual-faces-and-move.png)
+
+Change the settings of **Extrude Individual Faces** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor. The properties are listed at [Extrude Individual Faces (Legacy)](#extrude-individual-faces-legacy).
 
 ### Poke Faces
 
@@ -1204,6 +1240,12 @@ Alt MMB - rotate the view.
 ## Transform
 
 ![Transform](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/transform.png)
+
+### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
 
 ### To Sphere
 
@@ -1852,7 +1894,7 @@ The proportional falloff gets calculated for connected parts only.
 
 The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
 
-#### Extrude Individual Faces ( Legacy)
+#### Extrude Individual Faces (Legacy)
 
 In the tool shelf the tool is called Extrude Individual. Extrudes the selection along local normals of each individual face. You won't see a widget here. Simply drag.
 
@@ -3145,6 +3187,16 @@ Change the settings of **Fill Holes** right after you use it, in the Adjust Last
 
 Define what face size will be filled.
 
+## Mesh Select Mode
+
+![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode.png)
+
+![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode-2.png)
+
+Mesh Select mode is a sub menu Set the current mesh select mode. Its functionality is equal to the mesh select mode buttons in the header. Just that you can't select more than one mode directly here.
+
+This menu just exists to show and to edit the hotkeys. Not to work with it.
+
 ## Delete
 
 ![Delete](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/delete.png)
@@ -3311,16 +3363,6 @@ Change the settings of **Dissolve Selection** right after you use it, in the Adj
 ### Collapse Edges & Faces
 
 Collapses the selected edges or faces to a vertice at the center of the selection.
-
-## Mesh Select Mode
-
-![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode.png)
-
-![Mesh Select Mode](/docs2/images/editors/3d-viewport/header/mesh-edit-mode-mesh-menu/mesh-select-mode-2.png)
-
-Mesh Select mode is a sub menu Set the current mesh select mode. Its functionality is equal to the mesh select mode buttons in the header. Just that you can't select more than one mode directly here.
-
-This menu just exists to show and to edit the hotkeys. Not to work with it.
 
 ## Smart Delete
 

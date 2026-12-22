@@ -41,6 +41,12 @@ Grease Pencil › Edit Mode: every menu, tool, sidebar tab and context menu of t
 
 ![Transform submenu](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/transform-submenu.png)
 
+#### Legacy
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform without a gizmo: move the mouse, then click to confirm. The entries work as in Object Mode, see [Object Mode, Transform > Legacy](../object-mode/header.md#legacy).
+
+> **Tip:** The hotkeys are **Ctrl+W** for Move, **Ctrl+E** for Rotate and **Ctrl+R** for Scale.
+
 #### To Sphere
 
 Transforms the selected geometry into a sphere shape.
@@ -381,50 +387,6 @@ Change the settings of **Paste Strokes** right after you use it, in the Adjust L
 
 Choose between the paste methods again.
 
-#### Dissolve
-
-![Dissolve](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/dissolve.png)
-
-Dissolve is a union operation. Two edges becomes one edge by removing the vertice in between.
-
-##### Dissolve
-
-Dissolves the selection.
-
-##### Dissolve Between
-
-Dissolves the vertices between the selected vertices.
-
-##### Dissolve Unselect
-
-Dissolves the vertices that are not selected.
-
-###### Adjust Last Operation - Dissolve
-
-![Last Operator Dissolve](/docs2/images/editors/3d-viewport/context-menus/grease-pencil-object-edit-mode-point-context-menu/last-operator-dissolve.png)
-
-Change the settings of **Dissolve** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
-
-###### Type
-
-Choose how you want to dissolve.
-
-#### Delete
-
-![Delete](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/delete.png)
-
-##### Delete
-
-Delete selected stroke points.
-
-##### Delete Active Key frame(Active Layer)
-
-Deletes the active key frame in the current active layer.
-
-##### Delete Active Key frame(All Layers)
-
-Deletes the active key frame in all layers.
-
 #### Cleanup sub menu
 
 ![Cleanup sub menu](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/cleanup-sub-menu.png)
@@ -588,6 +550,50 @@ Choose what goes into the new object.
 - **Selection**: Separates the selected points or strokes.
 - **By Material**: Separates each material into its own object.
 - **By Layer**: Separates each layer into its own object.
+
+#### Dissolve
+
+![Dissolve](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/dissolve.png)
+
+Dissolve is a union operation. Two edges becomes one edge by removing the vertice in between.
+
+##### Dissolve
+
+Dissolves the selection.
+
+##### Dissolve Between
+
+Dissolves the vertices between the selected vertices.
+
+##### Dissolve Unselect
+
+Dissolves the vertices that are not selected.
+
+###### Adjust Last Operation - Dissolve
+
+![Last Operator Dissolve](/docs2/images/editors/3d-viewport/context-menus/grease-pencil-object-edit-mode-point-context-menu/last-operator-dissolve.png)
+
+Change the settings of **Dissolve** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+
+###### Type
+
+Choose how you want to dissolve.
+
+#### Delete
+
+![Delete](/docs2/images/editors/3d-viewport/header/grease-pencil-edit-mode-grease-pencil-menu/delete.png)
+
+##### Delete
+
+Delete selected stroke points.
+
+##### Delete Active Key frame(Active Layer)
+
+Deletes the active key frame in the current active layer.
+
+##### Delete Active Key frame(All Layers)
+
+Deletes the active key frame in all layers.
 
 ## Point menu
 
@@ -1297,6 +1303,30 @@ The Gradient tool sets **where the fill gradient runs** on the selected strokes.
 
 > **Note:** If nothing happens, check the material: the tool only changes fills that use the Gradient style. A plain Solid fill has no gradient to move.
 
+# Sidebar
+
+## Edit Mode
+
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-edit-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
+
+#### Multi-frame Editing
+
+Edit strokes of several frames at once. The keyframes must be selected to be included.
+
+#### Use Falloff
+
+Shows when Multi-frame Editing is on. Weakens the effect on frames that are farther away from the current frame. A curve shows when Use Falloff is on, to shape the falloff.
+
+#### Scale Thickness
+
+Scales the stroke thickness when you transform strokes.
+
 # Context Menus
 
 ## Point context menu
@@ -1404,6 +1434,10 @@ Points contribute to both stroke and fill.
 
 Provides geometric and visual transformations for selected Grease Pencil points or strokes.  
 Useful for reshaping, stylizing, and refining drawings with precise control
+
+##### Legacy
+
+The classic Move, Rotate and Scale, the same as in the [Grease Pencil menu](#legacy).
 
 ##### To Sphere
 
@@ -1831,6 +1865,10 @@ Points contribute to both stroke and fill.
 
 Provides geometric and visual transformations for selected Grease Pencil points or strokes.  
 Useful for reshaping, stylizing, and refining drawings with precise control
+
+##### Legacy
+
+The classic Move, Rotate and Scale, the same as in the [Grease Pencil menu](#legacy).
 
 ##### To Sphere
 

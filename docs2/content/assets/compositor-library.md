@@ -1537,6 +1537,127 @@ Connect an image to Image. Bright areas above Threshold are stretched into the h
 ![Before: the example image](/docs2/images/assets/compositor-library/example-before.png)
 ![After: Anamorphic Flare with default values](/docs2/images/assets/compositor-library/lenses/anamorphic-flare-after.png)
 
+## Bloom
+
+![Bloom asset thumbnail](/docs2/images/assets/compositor-library/thumbs/bloom.png)
+
+![Bloom](/docs2/images/assets/compositor-library/lenses/bloom.png)
+
+Adds a soft glow around the bright highlights of an image. The asset is a Glare node with the glare Type already set to Bloom, so you get the effect with its main settings on one node. It comes from the compositor Essentials of Blender and shows in the Add menu as **C Bloom**, under **Compositing Nodegroups > Lenses > Blooms**.
+
+It can also be used as a scene effect. Pick it in the **Add Scene Effect** menu of the Compositor tab, see [Add Scene Effect](/docs2/content/editors/properties/compositor-properties-tab.md#add-scene-effect). It is allowed for the Compositor strip modifier of the Video Sequencer too.
+
+> **Note:** Like the Simple Bloom asset below, it glows the bright areas. Bloom has more settings: it picks the highlights with a Threshold and Smoothness, can clamp very bright pixels, and gives you the separate Glare and Highlights images as outputs.
+
+### Inputs
+
+#### Image
+
+Data type: Color.
+
+The input image to process.
+
+#### Type
+
+Data type: Menu.
+
+The glare type. It is set to Bloom. The other types are the same as in the [Glare node](/docs2/content/editors/compositor/header/add-menu/filter.md#glare); they show their own settings in the Glare panel.
+
+#### Quality
+
+Data type: Menu.
+
+The quality of the effect. If it is not High, the glare is made from a low resolution copy of the image, which saves time in preview renders. Default: Medium.
+
+#### Highlights
+
+A panel that is closed by default. It holds the settings that pick the bright parts of the image.
+
+##### Threshold
+
+Data type: Float.
+
+The brightness level at which pixels count as highlights that produce a glare. Default: 1.
+
+##### Smoothness
+
+Data type: Float (factor).
+
+How soft the edge of the highlights is. Default: 0.1.
+
+##### Clamp
+
+Data type: Boolean.
+
+Limits very bright highlights, so that they are not brighter than the Maximum. It is a subpanel of Highlights and is off by default.
+
+##### Maximum
+
+Data type: Float.
+
+The brightness at which highlights are cut off when Clamp is on. Default: 10.
+
+#### Adjust
+
+A panel with the look of the glare.
+
+##### Strength
+
+Data type: Float (factor).
+
+The brightness of the glare. Default: 1.
+
+##### Saturation
+
+Data type: Float (factor).
+
+The saturation of the glare. Default: 1.
+
+##### Tint
+
+Data type: Color.
+
+Colors the glare. Use a less saturated glare to get a truer tint. Default: white.
+
+#### Glare
+
+A panel with the size of the glare.
+
+##### Size
+
+Data type: Float (factor).
+
+The size of the glare relative to the image. 1 means the glare covers the whole image, 0.5 means it covers half of it. Default: 0.5.
+
+### Outputs
+
+#### Image
+
+Data type: Color.
+
+The input image with the glare added.
+
+#### Glare
+
+Data type: Color.
+
+The glare alone, without the image.
+
+#### Highlights
+
+Data type: Color.
+
+The highlights that the glare is made from.
+
+### How to use
+
+Connect an image to Image. Everything brighter than Threshold glows. Size sets how far the glow spreads, Strength how bright it is, and Tint colors it. Connect the Glare output to another node to use the glow on its own, or the Highlights output to see which parts of the image make it.
+
+An ordinary image, like a PNG photo, has no pixels brighter than 1, so it does not glow with the default Threshold of 1. Lower the Threshold for such images. The after picture below uses a Threshold of 0.3; all other values are the defaults.
+
+![Before: the example image](/docs2/images/assets/compositor-library/example-before.png)
+![After: Bloom with Threshold 0.3, the highlights glow softly](/docs2/images/assets/compositor-library/lenses/bloom-after.png)
+
 ## Bokeh
 
 ![Bokeh asset thumbnail](/docs2/images/assets/compositor-library/thumbs/bokeh.png)

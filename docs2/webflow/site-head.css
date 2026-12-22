@@ -1,4 +1,4 @@
-/* Bforartists website · site-head.css · @version 1.0.1 · Site-wide head code (Webflow Site settings, Custom code, Head). Moved out of the page so browsers cache it (Nov 2026). */
+/* Bforartists website · site-head.css · @version 1.0.2 · Site-wide head code (Webflow Site settings, Custom code, Head). Moved out of the page so browsers cache it (Nov 2026). */
 /* ---- block ---- */
 /*width*/
 ::-webkit-scrollbar {
@@ -220,7 +220,7 @@ html [data-home-cards] .ui-thumb-tile-icon{width:calc(5rem * var(--mf));height:c
    edge arrows or the card's arrows, and paused. The controls card overlaps the bottom of the images.
    Icons are the Bforartists icons from the asset library. Disclosure convention: right triangle = collapsed / next,
    mirrored = previous, down triangle = expanded. */
-:root{--ic-tri:url("https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/68b9b72c72af6f6934d37018_disclosure_tri_right.svg");--ic-tri-down:url("https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/68b9b7295525f292d721b75e_disclosure_tri_down.svg")}
+:root{--ic-tri:url("https://img.bforartists.co/650c5901cff33429a5e537f5/68b9b72c72af6f6934d37018_disclosure_tri_right.svg");--ic-tri-down:url("https://img.bforartists.co/650c5901cff33429a5e537f5/68b9b7295525f292d721b75e_disclosure_tri_down.svg")}
 img.ui-panel-caret{object-position:-999px 0;background:var(--ic-tri-down) center/contain no-repeat;transform:none!important}
 img.ui-panel-caret.is-collapsed{background-image:var(--ic-tri)}
 .ui-art-tile,.ui-art-tile:hover,.ui-art-tile-title{color:#fff}
@@ -272,7 +272,7 @@ html.motion-reduced .ui-art-tile:hover,html.motion-reduced .ui-art-tile:hover .u
 .ui-spot-video{background-size:cover;background-position:center;box-shadow:var(--bfa-mid);cursor:pointer}
 .ui-spot-video::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.65))}
 .ui-spot-video-play{z-index:1;display:flex;align-items:center;justify-content:center;background-color:rgba(30,32,36,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 24px -8px rgba(0,0,0,.8);transition:background-color .15s ease,transform .15s ease}
-.ui-spot-video-play::before{content:"";width:24px;height:24px;background:url("https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/68b9b93626dd7c7162745f86_play.svg") center/contain no-repeat}
+.ui-spot-video-play::before{content:"";width:24px;height:24px;background:url("https://img.bforartists.co/650c5901cff33429a5e537f5/68b9b93626dd7c7162745f86_play.svg") center/contain no-repeat}
 .ui-spot-video:hover .ui-spot-video-play{background-color:#3f86c4;transform:scale(1.05)}
 .ui-spot-video-cap{z-index:1}
 .ui-spot-frame{position:relative;width:100%;aspect-ratio:16/9;margin-top:1rem;border-radius:12px;overflow:hidden;background:#000;box-shadow:var(--bfa-mid)}
@@ -298,7 +298,7 @@ html.motion-reduced .ui-art-tile:hover,html.motion-reduced .ui-art-tile:hover .u
 .bfa-lb-media iframe,.bfa-lb-media video{display:block;width:min(100%,calc((100vh - 200px) * 16 / 9));aspect-ratio:16/9;height:auto;max-height:100%;border:0;border-radius:12px;background:#000;box-shadow:0 30px 80px -20px rgba(0,0,0,.85)}
 .bfa-lb-flags{margin-top:.5rem}
 .bfa-lb-flags:empty{display:none}
-.ui-art-tile[data-video]:not([data-video=""])::before{content:"";position:absolute;top:.625rem;right:.625rem;z-index:2;width:2rem;height:2rem;border-radius:8px;background:rgba(30,32,36,.78) url("https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/68b9b93626dd7c7162745f86_play.svg") center/16px no-repeat;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 6px 14px -6px rgba(0,0,0,.7);pointer-events:none}
+.ui-art-tile[data-video]:not([data-video=""])::before{content:"";position:absolute;top:.625rem;right:.625rem;z-index:2;width:2rem;height:2rem;border-radius:8px;background:rgba(30,32,36,.78) url("https://img.bforartists.co/650c5901cff33429a5e537f5/68b9b93626dd7c7162745f86_play.svg") center/16px no-repeat;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 6px 14px -6px rgba(0,0,0,.7);pointer-events:none}
 @media (max-width:767px){.bfa-lb-stage{padding:60px 10px 8px}.bfa-lb-prev,.bfa-lb-next{top:auto;bottom:86px}.bfa-lb-bar{padding:12px 16px 20px}}
 /* ---- bfa-shared ---- */
 /* BFA Shared 1.0 - small patterns used on many pages (site head).

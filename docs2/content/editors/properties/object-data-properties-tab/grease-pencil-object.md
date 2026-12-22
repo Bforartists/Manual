@@ -494,6 +494,18 @@ Mirrors weights and/or flips group names from one side of a symmetrical mesh to 
 
 Performs the Mirror Vertex Group with the Topology Mirror option enabled.
 
+##### Lock All
+
+Lock all groups.
+
+##### Unlock All
+
+Unlock all groups.
+
+##### Lock Invert All
+
+Invert group locks.
+
 ##### Remove from All Groups
 
 Unassigns the selected vertices from all groups. Even locked.
@@ -509,18 +521,6 @@ Remove all vertex groups from the object that are not locked.
 ##### Delete All Groups
 
 Remove all vertex groups from the object.
-
-##### Lock All
-
-Lock all groups.
-
-##### Unlock All
-
-Unlock all groups.
-
-##### Lock Invert All
-
-Invert group locks.
 
 ##### Move Vertex Group Up
 

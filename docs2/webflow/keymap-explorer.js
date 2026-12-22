@@ -1,4 +1,4 @@
-/* Bforartists Docs 2.0 · interactive keymap · @version 1.1.4
+/* Bforartists Docs 2.0 · interactive keymap · @version 1.1.5
  *
  * Runs on the Doc Pages template (registered Webflow script, page footer). The sync turns
  * <!-- keymap-explorer --> in a page into <div class="ui-keymap"><ul><li data-k="keymap" data-src=…>,
@@ -22,7 +22,7 @@
   var d = document, R = d.documentElement;
   if (R.dataset.bfaKm) return;
   R.dataset.bfaKm = '1';
-  var CDN = 'https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/';
+  var CDN = 'https://img.bforartists.co/650c5901cff33429a5e537f5/';
   var IC = { zoom: '68b9bbd23fb07538f848b579_viewzoom.svg', fwd: '68b9b76aa841ed4158a2f249_forward.svg' };
   var ICON = {   /* Bforartists icons in the Webflow asset library (docs2/tools/icons.json) */
     view3d: '68b8f4efa40047ddcec7c6ae_view3d.svg', time: '68b9bb9cc5062fa217606ff2_time.svg', action: '68b9dc77588b589049a6b151_action.svg',
