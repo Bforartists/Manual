@@ -8,7 +8,7 @@ path:
   - "Header"
   - "Add Menu"
   - "Shader"
-version: "5.4"
+version: "5.3"
 status: needs-review
 icon: node
 summary: "Shader nodes."
