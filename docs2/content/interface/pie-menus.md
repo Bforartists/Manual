@@ -5,7 +5,7 @@ section: interface
 path:
   - "Interface"
   - "Pie Menus"
-version: "5.4"
+version: "5.3"
 status: needs-review
 icon: menu_panel
 summary: "Round menus that open around the mouse: pick an item by direction."

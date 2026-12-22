@@ -7,7 +7,7 @@ path:
   - "3D Viewport"
   - "Grease Pencil"
   - "Draw Mode"
-version: "5.4"
+version: "5.3"
 status: needs-review
 icon: greasepencil
 summary: "Draw strokes with the grease pencil: menus, brushes, layers and settings of Draw Mode."
