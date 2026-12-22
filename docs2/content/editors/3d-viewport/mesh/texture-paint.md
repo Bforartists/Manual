@@ -1251,6 +1251,42 @@ This panel is just for the clone tool in the tool shelf.
 
 Activate to clone from the current texture. For the clone tool description see tool shelf. Here you just can activate, then see or choose the material to clone from. It is a list.
 
+### Experimental 3D Texture Paint
+
+> **Important:** This is experimental. It only shows when **3D Texture Paint** is on in **Preferences > Experimental**.
+
+With **3D Texture Paint** on, Texture Paint gets more brush options. They are for the **Draw** brush and the other color brushes that work on the model. The header **Masking** popover is explained in [Auto-Masking](../all-modes/header/header-tools-and-options.md#auto-masking-experimental).
+
+#### Auto-Masking
+
+![Auto-Masking in the Advanced panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/auto-masking-advanced-panel.png)
+
+The **Advanced** panel of the sidebar has an **Auto-Masking** section with **Cavity**, **Cavity (inverted)** and **View Normal**. It works like the one in the Masking popover, but only for this brush.
+
+#### Randomize Color
+
+![Randomize Color](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/randomize-color-panel.png)
+
+With 3D Texture Paint on, the **Randomize Color** settings of the **Color Picker** panel also work with the 3D **Draw** brush. **Hue**, **Saturation** and **Value** set how much each one can change. The settings are described above, under Randomize Color – Subpanel.
+
+The randomization also works for the secondary color, which the brush paints when you invert the stroke.
+
+> **Tip:** Hold **Ctrl** while you paint to paint with the secondary color.
+
+#### Pressure Masking
+
+In the **Texture Mask** panel, **Pressure Masking** works with the 3D texture paint brushes. It is described in the Texture Mask panel above.
+
+#### Falloff Shape
+
+![Shape panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-mesh-texture-paint-mode/shape-panel-experimental.png)
+
+The **Shape** panel gets **Hardness** and **Falloff Shape**. **Sphere** uses a round falloff around the brush center. **Projected** projects the falloff straight along the view.
+
+#### Texture color
+
+When the brush has a **Texture**, the texture colors the paint. The painted color is the brush color multiplied by the texture color. Where the texture is transparent, nothing is painted.
+
 ### Symmetry Panel
 
 #### Symmetry Panel

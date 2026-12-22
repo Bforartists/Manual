@@ -1405,6 +1405,44 @@ The x and y position of the selected point.
 
 Deletes selected curve points.
 
+## Auto-Masking (experimental)
+
+![Auto-Masking](/docs2/images/editors/3d-viewport/header/header-tools-and-options/auto-masking.png)
+
+> **Important:** This is experimental. It only shows when **3D Texture Paint** is on in **Preferences > Experimental**.
+
+With **3D Texture Paint** on, the **Masking** popover has an **Auto-Masking** section. It replaces the **Cavity Mask** section. **Stencil Mask** stays. Auto-Masking limits where the brush paints, by the shape of the mesh and by the view. Open the **Auto-Masking** section to see the settings.
+
+### Cavity
+
+Paints according to the shape of the mesh: more or less paint goes into dents and creases. With it on, these settings show:
+
+- **Factor**: How strong the effect is.
+- **Blur**: How many times the cavity is blurred.
+- **Custom Curve**: Tick it to edit the falloff with a curve.
+
+### Cavity (inverted)
+
+The opposite of **Cavity**. It has the same settings.
+
+### View Normal
+
+Limits painting to surfaces that face the view. With it on, these settings show:
+
+- **Occlusion**: Also leaves out surfaces that are hidden behind other surfaces. With it on, **Limit** and **Falloff** are not used.
+- **Limit**: The largest angle between the surface and the view for which paint is applied.
+- **Falloff**: How soft the edge of the limit is.
+
+> **Note:** The settings of the popover are for the whole mode. The **Advanced** panel of the sidebar has the same section for the brush itself, see [Experimental 3D Texture Paint](../../mesh/texture-paint.md#experimental-3d-texture-paint). The two sets are separate.
+
+### Auto-Masking pie menu
+
+![Auto-Masking pie menu](/docs2/images/editors/3d-viewport/header/header-tools-and-options/auto-masking-pie.png)
+
+The same switches are in a pie menu that opens at the mouse position. Open it from **View > Pie Menus > Automasking** in the 3D View header.
+
+> **Note:** The Bforartists keymap has no key for this pie menu in Texture Paint. You can add one in the keymap preferences.
+
 # Curve Object - Edit Mode
 
 ## Set Handle Type
