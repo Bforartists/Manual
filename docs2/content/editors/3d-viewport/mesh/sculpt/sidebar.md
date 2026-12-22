@@ -3345,11 +3345,11 @@ How close the falloff starts to the edge of the brush. The button behind the fie
 
 ### Tip Roundness
 
-Roundness of the brush tip.
+Roundness of the brush tip. 1.0 is a round tip. Lower values change the tip into a rounded square, so the brush works in a square area. Tip Roundness is available for most brushes, including the Draw brush with vector displacement, the Smooth brush with the Surface deformation, the Relax brush with the Topology method, and the Smear and Blur brushes.
 
 ### Tip Scale X
 
-Scales the brush tip along its X axis.
+Scales the brush tip along its X axis. Values below 1.0 make the tip narrower and the brush works in a rectangular area. It is shown together with Tip Roundness.
 
 ### Rake
 
