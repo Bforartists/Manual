@@ -6,7 +6,7 @@ path:
   - Editors
   - Nonlinear Animation Editor
   - Sidebar
-version: "5.4"
+version: "5.3"
 status: needs-review
 screenshots: "5.1"
 replaces:
