@@ -7,7 +7,7 @@ section: editors
 path:
   - Editors
   - 3D Viewport
-version: "5.1"
+version: "5.3"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -411,8 +411,7 @@ In the Paint and Sculpt modes you can change the brush settings with a hotkey in
 
 - **X**: brush radius
 - **C**: brush strength
-- **V**: the angle of the brush texture. In Weight Paint mode it sets the weight instead.
-- **Ctrl V**: the angle of the brush mask texture, in Texture Paint mode.
+- **V**: the brush angle, in Sculpt, Vertex Paint and Texture Paint mode. It turns the brush tip, together with its texture and mask texture. This is the same **Angle** as in the Brush Settings. In Weight Paint mode, V sets the weight instead.
 
 X and C also work in Particle Edit, Curves Sculpt and the Grease Pencil paint modes.
 

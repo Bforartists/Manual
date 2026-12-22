@@ -213,7 +213,6 @@ C = Brush Strength
 X = Brush Size
 V = Brush Angle
 C = Brush Strength
-Ctrl + V = Radial Control Mask Angle
 ```
 
 
@@ -222,7 +221,6 @@ Ctrl + V = Radial Control Mask Angle
 | Brush Size | `X` |
 | Brush Angle | `V` |
 | Brush Strength | `C` |
-| Radial Control Mask Angle | Ctrl + V |
 
 
 ### Paint modes when working with a stencil map
