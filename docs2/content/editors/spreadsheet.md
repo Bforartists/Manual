@@ -8,7 +8,7 @@ path:
   - Editors
   - Spreadsheet
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 29 Editors - Spreadsheet.odt
@@ -45,7 +45,7 @@ This option is only available if the object is in Edit Mode. When checked, only 
 
 #### Row Filter
 
-Turn on or off the row filters defined in the sidebar.
+Turn on or off the row filters defined in the sidebar. The funnel is plain while the filters are on and crossed out in red while they are off.
 
 #### Internal Attributes
 

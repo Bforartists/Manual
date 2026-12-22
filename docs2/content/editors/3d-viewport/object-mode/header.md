@@ -1520,6 +1520,32 @@ There are lots of tools in this menu. And some content just shows with specific 
 
 The transform sub menu contains functionality for some kind of transformations.
 
+### Legacy
+
+![Transform > Legacy](/docs2/images/editors/3d-viewport/header/object-menu/transform-legacy.png)
+
+The Legacy sub menu holds the classic Move, Rotate and Scale. Each entry starts an interactive transform of the selection without a gizmo: move the mouse, then click to confirm or right-click to cancel. Use it when you want to transform right away, without first picking a tool in the tool shelf. The same sub menu is in the Transform menu of Pose Mode and of the Edit Modes.
+
+The keys you can use while you transform (axis limits, snapping, precision, typed values) and the Adjust Last Operation panel are the same as for the Move, Rotate and Scale tools, see the [Object Mode tool shelf](tool-shelf.md#move-rotate-scale-transform).
+
+#### Move
+
+Moves the selection with the mouse. The header shows the distance from the start point.
+
+> **Tip:** The hotkey is **Ctrl+W**.
+
+#### Rotate
+
+Rotates the selection around the pivot point as you move the mouse. The header shows the angle.
+
+> **Tip:** The hotkey is **Ctrl+E**.
+
+#### Scale
+
+Scales the selection from the pivot point as you move the mouse towards it or away from it. The header shows the scale factor.
+
+> **Tip:** The hotkey is **Ctrl+R**.
+
 ### To Sphere
 
 Shapes a selection of objects into the shape of a sphere. The calculation happens with the object origins.
@@ -2144,8 +2170,12 @@ Change the settings of **Apply Selected Objects** right after you use it, in the
 | ---------------- | --------------------------------------------------------------------------------- |
 | Join on Apply | Applies and joins the selected meshes into one mesh. |
 | Boolean on Apply | Applies and joins the selected meshes into one mesh with boolean union operators. |
-| Remesh on Apply | Applies and joins the selected meshes into one mesh with a voxel remesh operator. |
+| Remesh on Apply | Applies and joins the selected meshes into one mesh with a voxel remesh operator. The settings below only apply to this option. |
 | Voxel Size | Changes the resolution of the Voxel Size of the new remesh operator. |
+| Preserve Volume | Projects the remeshed surface back onto the original, so it keeps its volume and details. |
+| Preserve Attributes | Transfers all attributes (such as colors and UV maps) to the new mesh. |
+| Fix Poles | Produces fewer poles and a better topology flow. |
+| Adaptivity | Reduces the face count by simplifying flat areas where detail is not needed. 0 keeps every face. |
 
 
 ## Snap
@@ -2758,6 +2788,8 @@ Link items links the specific data blocks between selected objects.
 
 Copy Modifiers and Copy Grease Pencil Effects transfers over the modifiers or grease pencil effects.
 
+Copy Light Linking and Copy Shadow Linking replace the light linking or shadow linking collection of the selected objects with the one of the active object.
+
 Select the source object, hold down shift, select the target objects. Perform the action.
 
 #### Adjust Last Operation - Link / Tranfer Data
@@ -3190,11 +3222,11 @@ Match target data layers to affect by order (indices).
 
 Only transfer the active data layer.
 
-### Link Receivers to Emitter sub menu
+### Link Receiver Objects to Emitter sub menu
 
-![Link Receivers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.png)
+![Link Receiver Objects to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.png)
 
-![Link Receivers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.jpg)
+![Link Receiver Objects to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu.jpg)
 
 This feature is connected to the light linking in the properties editor. Emitter is the light, receiver is the object that receives the light then.
 
@@ -3210,19 +3242,21 @@ Then from the outliner, drag in the objects that you want to link to the light.
 
 These objects are now the receivers. Select one.
 
-![Link Receivers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu-2.jpg)
+![Link Receiver Objects to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-receivers-to-emitter-sub-menu-2.jpg)
 
 The toggles behind the objects in the group is what you can control with include and exlcude from the object menu. Include is on, exclude is off.
 
 #### Include
 
-Include selected receivers to receive light from the active emitter.
+Include selected receivers to receive light from the active emitter. The entry shows a checked box, like the toggle in the Light Linking panel.
 
 #### Exclude
 
-Include selected receivers to receive light from the active emitter.
+Exclude selected receivers from receiving light from the active emitter. The entry shows an empty box, like the toggle in the Light Linking panel.
 
 ### Link Blockers to Emitter sub menu
+
+![Link Blockers to Emitter sub menu](/docs2/images/editors/3d-viewport/header/object-menu/link-blockers-to-emitter-sub-menu.png)
 
 This feature is connected to the light linking in the properties editor. Emitter is the light, receiver is the object that receives the light then.
 
@@ -3238,11 +3272,11 @@ These objects are now the Blockers.
 
 #### Include
 
-Include selected blockers to cast shadows from the active emitter.
+Include selected blockers to cast shadows from the active emitter. The entry shows a checked box, like the toggle in the Shadow Linking panel.
 
 #### Exclude
 
-Exclude selected blockers to cast shadows from the active emitter.
+Exclude selected blockers from casting shadows from the active emitter. The entry shows an empty box, like the toggle in the Shadow Linking panel.
 
 ## Collection
 
@@ -3546,10 +3580,6 @@ Add Active adds a rigid body to the selected object. The type of this rigid body
 
 The rigid body type is a drop-down box choose if the type of the rigid body is active or passive.
 
-### Remove
-
-Remove simply removes the rigid body from the current object.
-
 ### Change shape
 
 ![Change shape](/docs2/images/editors/3d-viewport/header/object-menu/change-shape.png)
@@ -3582,6 +3612,10 @@ Change the settings of **Calculate Mass** right after you use it, in the Adjust 
 | Material Preset | Material Preset is a pop-up menu choose the type of preset again. |
 | Density | Set a custom density for the material preset. |
 
+
+### Remove
+
+Remove simply removes the rigid body from the current object.
 
 ## Quick Effects
 

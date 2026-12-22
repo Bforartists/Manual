@@ -7,7 +7,7 @@ path:
   - Properties Editor
   - Scene Properties Tab
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 26.5 Editors - Properties Editor - Scene Properties Tab.odt
@@ -99,6 +99,14 @@ Here you can choose a background scene.
 
 Here you can choose an active movie clip for constraints and viewport drawing.
 
+## Scene Dynamic Overrides Panel
+
+![Scene Dynamic Overrides Panel](/docs2/images/editors/properties/scene-properties-tab/scene-dynamic-overrides-panel.png)
+
+> **Note:** This panel is experimental. It only shows when **Preferences > Experimental > Dynamic Overrides** is on. Dynamic Overrides are a new override system from Blender. It is in an early state and will change.
+
+Here you pick a **Dynamic Override** data-block for the scene, or make a new one with **New**. Below the selector the panel lists the overrides of the chosen data-block as a tree.
+
 ## Units Panel
 
 ![Units Panel](/docs2/images/editors/properties/scene-properties-tab/units-panel.png)
@@ -110,6 +118,8 @@ Here you define the units for the scene.
 ### Unit System
 
 The overall unit system that gets used.
+
+With **None** no length or mass units are shown. Units that do not depend on the scene, like degrees, time, camera values, wavelength and frequency, still show their unit.
 
 ### Unit Scale
 

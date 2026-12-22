@@ -529,14 +529,6 @@ This menu contains functionality to manage the channels in the channels list at 
 
 The menu doesn't exist in all modes. It exists in Dopesheet, Action Editor and Grease Pencil mode. And has different content.
 
-### Delete Channels
-
-Deletes the selected channels and all its keyframes.
-
-### Delete Invalid Drivers
-
-Deletes invalid drivers.
-
 ### Group Channels
 
 Creates a custom group from the selected channels.
@@ -692,6 +684,14 @@ Clears the disabled tag from all f-curves to get broken F-Curves working again.
 ###### Discontinuity (Euler) Filter
 
 Fix large jumps and flips in the selected Euler Rotation F-Curves. These can arise from rotation values being clipped when baking physics.
+
+### Delete Invalid Drivers
+
+Deletes invalid drivers.
+
+### Delete Channels
+
+Deletes the selected channels and all its keyframes.
 
 # Key Menu
 
@@ -1026,10 +1026,6 @@ The proportional falloff gets calculated for connected parts only.
 
 The proportional falloff gets calculated in the screen space. Depth doesn't play a role. When it's in the radius, then it gets calculated.
 
-###### Delete Keyframes
-
-Deletes selected keyframes.
-
 ###### Smooth Keys
 
 Smoothens the curve for the selected keys
@@ -1309,3 +1305,7 @@ Blend factor.
 ###### Blend In/Out
 
 How much keyframes at the left or right are influenced.
+
+### Delete
+
+Deletes the selected keyframes.

@@ -97,13 +97,13 @@ Toggles the selection.
 
 Box select text.
 
-### Delete
-
-Deletes selected content.
-
 ### Copy
 
 Copies selected content.
+
+### Delete
+
+Deletes selected content.
 
 ## Hotkey only functionality
 

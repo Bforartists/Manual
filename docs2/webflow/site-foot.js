@@ -1,4 +1,4 @@
-/* Bforartists website · site-foot.js · @version 1.0.1 · Site-wide footer code (Webflow Site settings, Custom code, Footer). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
+/* Bforartists website · site-foot.js · @version 1.0.3 · Site-wide footer code (Webflow Site settings, Custom code, Footer). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
 try{
 /* BFA IX Idle 1.0 - Webflow's interaction engine loops every frame even with no interactions on the page (75/s on Home). No targets here: switch it off. */
 addEventListener('load',function(){setTimeout(function(){try{var W=window.Webflow,ix=W&&W.require&&W.require('ix2');if(!ix||!ix.store||!ix.destroy)return;var D=document,ev=(ix.store.getState().ixData||{}).events||{},pg=D.documentElement.getAttribute('data-wf-page');
@@ -69,7 +69,7 @@ try{
    the page name opens the section's pages (from the same mega menu). Esc / outside click close it; arrow keys move in it. */
 (function(){var d=document,R=d.documentElement,m=location.pathname.match(/^\/(about|community|support)(?:\/|$)/);if(!m)return;
 function go(){var main=d.querySelector('main.layout-page');if(!main||d.querySelector('[data-site-path]'))return;
-var U='https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/',sec=m[1],names={about:'About',community:'Community',support:'Support'},nav=d.querySelector('.ui-nav'),path=location.pathname.replace(/\/+$/,''),DOC=U+'68b9b72e6ab175721a9bf7cb_documents.svg';
+var U='https://img.bforartists.co/650c5901cff33429a5e537f5/',sec=m[1],names={about:'About',community:'Community',support:'Support'},nav=d.querySelector('.ui-nav'),path=location.pathname.replace(/\/+$/,''),DOC=U+'68b9b72e6ab175721a9bf7cb_documents.svg';
 var top=[].slice.call(d.querySelectorAll('.ui-nav [data-nav-toggle]')).filter(function(a){return a.textContent.trim()===names[sec]})[0];
 var row=d.querySelector('.ui-nav a.ui-nav-sublink[href="'+path+'"]'),h1=main.querySelector('h1');
 var name=row?(row.querySelector('.ui-mega-label')||row).textContent.trim():((h1&&h1.textContent.trim())||d.title.split(' · ')[0]);
@@ -101,10 +101,10 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target||!/^https?:/.test(a.href)||a.host===location.host)return;a.target='_blank';if(!/noopener/.test(a.rel))a.rel=(a.rel+' noopener').trim()},true);
 }catch(e){console.error("site-foot block 7",e)}
 try{
-/* BFA Paths 4.7 - (4.7: data-paths-from="none" = no line in; data-paths-chain = a row of cards linked one after the other, snaking row to row; 4.6: the line layers shrink back before the page is measured, so they never push the page past the footer; 4.5: explicit parents; 4.4: lines pass behind pictures) choice lines for every [data-paths] block (colour: the section light, BFA Sockets; data-paths-color="pink" for boolean pink).
+/* BFA Paths 4.8 - (4.8: data-paths-tree, a parent two or more rows up: the line runs down the gap between the cards in between, never past or under them; 4.7: data-paths-from="none" = no line in; data-paths-chain = a row of cards linked one after the other, snaking row to row; 4.6: the line layers shrink back before the page is measured, so they never push the page past the footer; 4.5: explicit parents; 4.4: lines pass behind pictures) choice lines for every [data-paths] block (colour: the section light, BFA Sockets; data-paths-color="pink" for boolean pink).
    A link leaves the lead (data-paths-from, or the hero buttons above), runs into the title node, then branches into the path cards row by row in
    straight runs only (4.3: no diagonals; 4.1 fork above a lone top card; 4.2 gap drops for three over two). data-paths-tree: every card hangs from
-   the nearest card of the row above (People); 4.5: data-paths-parents="-,0,0,1" names each card's parent by index when it sits in the row above. Hover a card or its line: its branch lights up; clicking a line opens its card. */
+   the nearest card of the row above (People); 4.5: data-paths-parents="-,0,0,1" names each card's parent by index (4.8: also further up; the line drops down a column gap). Hover a card or its line: its branch lights up; clicking a line opens its card. */
 (function(){var d=document,R=d.documentElement,NS='http://www.w3.org/2000/svg';
 function reduced(){return R.classList.contains('motion-reduced')||matchMedia('(prefers-reduced-motion: reduce)').matches}
 function el(t,a,p){var e=d.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
@@ -137,8 +137,18 @@ var all=[],N=0;
   mode=rows.length===1?(cs.length>1?'row':'single'):rows.every(function(r){return r.i.length===1})?'stack':'grid';
   if(P.hasAttribute('data-paths-tree')){/* 4.3 tree: each card hangs from the nearest card of the row above (the first row from the title node); straight runs only */
    PAR=[];var byT=[],out={},PP=(P.getAttribute('data-paths-parents')||'').split(','),stk=rows.every(function(w){return w.i.length===1});rows.forEach(function(row,r){var gt=r?rows[r-1].b:C.y,y1=Math.round(gt+(row.t-gt)*.5);
-    row.i.forEach(function(i){rowOf[i]=r;var k=cs[i],x=Math.round(k.cx),y=Math.round(k.t),p=-1,px=cx,py=C.y,b=1e9;var e=stk?-1:parseInt(PP[i],10);if(r&&e>=0&&rowOf[e]===r-1)p=e;else if(r)rows[r-1].i.forEach(function(j){var q=Math.abs(cs[j].cx-k.cx);if(q<b){b=q;p=j}});
-     if(p>=0){px=Math.round(cs[p].cx);py=Math.round(cs[p].b);if(!out[p]){out[p]=1;sock(px,py,'is-out')}}PAR[i]=p;var st=Math.abs(px-x)<4,so=[sock(x,y,'is-in')];if(!st){so.unshift(sock(x,y1,'is-reroute'));sock(px,y1,'is-reroute')}
+    row.i.forEach(function(i){rowOf[i]=r;var k=cs[i],x=Math.round(k.cx),y=Math.round(k.t),p=-1,px=cx,py=C.y,b=1e9,gx=null;var e=stk?-1:parseInt(PP[i],10);if(r&&e>=0&&rowOf[e]===r-1)p=e;
+     else if(r&&e>=0&&rowOf[e]>=0&&rowOf[e]<r-1){/* 4.8 the parent sits two or more rows up: find a column gap that is free in every row in between, nearest the card (then the parent) */
+      var mid=rows.slice(rowOf[e]+1,r),ks=[],gs=[];mid.forEach(function(w){w.i.forEach(function(j){ks.push(cs[j])})});ks.sort(function(a,c){return a.l-c.l});
+      for(var g=1;g<ks.length;g++)if(ks[g].l>ks[g-1].r+6)gs.push(Math.round((ks[g-1].r+ks[g].l)/2));
+      gs=gs.filter(function(q){return ks.every(function(c){return q<c.l-3||q>c.r+3})});
+      gs.sort(function(a,c){return Math.abs(a-k.cx)-Math.abs(c-k.cx)||Math.abs(a-cs[e].cx)-Math.abs(c-cs[e].cx)||a-c});
+      if(gs.length){p=e;gx=gs[0]}}
+     if(p<0&&r)rows[r-1].i.forEach(function(j){var q=Math.abs(cs[j].cx-k.cx);if(q<b){b=q;p=j}});
+     if(p>=0){px=Math.round(cs[p].cx);py=Math.round(cs[p].b);if(!out[p]){out[p]=1;sock(px,py,'is-out')}}PAR[i]=p;
+     if(gx!=null){var re=rowOf[p]+1,ya=Math.round(rows[re-1].b+(rows[re].t-rows[re-1].b)*.5);sock(px,ya,'is-reroute');
+      byT[i]={links:[link('M'+px+' '+py+'V'+ya+'H'+gx+'V'+y1+'H'+x+'V'+y,i)],socks:[sock(gx,ya,'is-reroute'),sock(gx,y1,'is-reroute'),sock(x,y1,'is-reroute'),sock(x,y,'is-in')]};return}
+     var st=Math.abs(px-x)<4,so=[sock(x,y,'is-in')];if(!st){so.unshift(sock(x,y1,'is-reroute'));sock(px,y1,'is-reroute')}
      byT[i]={links:[link('M'+px+' '+py+(st?'':'V'+y1+'H'+x)+'V'+y,i)],socks:so}})});
    chains=cards.map(function(_,i){return byT[i]||{links:[],socks:[]}});low.setAttribute('data-mode','tree');behind();if(hotI>=0)hot(hotI);return}
   var from={x:cx,y:C.y},prevB=C.y,byI=[];

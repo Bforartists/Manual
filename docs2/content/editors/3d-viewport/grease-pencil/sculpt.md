@@ -8,7 +8,7 @@ path:
   - "Grease Pencil"
   - "Sculpt Mode"
 version: "5.1"
-status: draft
+status: needs-review
 icon: sculptmode_hlt
 summary: "Sculpt the grease pencil with brushes: the menus, brushes, tool settings and context menus of Sculpt Mode."
 order: 30
@@ -43,17 +43,21 @@ Sculpt brushes.
 
 The brushes names are pretty self expanatory
 
+The **Smooth** brush leaves the ends of a stroke alone when it smooths **Thickness**, **Strength** or **UVs**. The thickness at the start and the end of a stroke stays the same, which keeps strokes looking clean.
+
 #### Clone
 
 ![Clone](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-sculpt-mode/clone.png)
 
 ![Clone](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-sculpt-mode/clone-2.png)
 
-Clones strokes. You first need to copy a stroke before you can clone it in sculpt mode.
+Pastes a copy of the strokes copied in Edit Mode at the mouse position with every click.
 
-This can be done in edit mode. Or you switch to one one of the mask selection modes. Then select a stroke. With circle select for example. Copy it with ctrl c. And then you should be able to clone the current stroke around with a mouse click.
+You first need to copy some strokes. Switch to Edit Mode, select the strokes and copy them with **Grease Pencil › Copy** in the header or the right-click menu. Then switch back to Sculpt Mode, pick the Clone tool and click in the viewport. Every click pastes another copy of the copied strokes at the mouse position.
 
-Note that it clones the whole stroke, and not just the selected stroke geometry. The clone brush is more of a copy and paste stroke tool.
+> **Tip:** Copy the selected strokes in Edit Mode with **Ctrl+C**.
+
+> **Note:** Copy copies what is selected. In the Stroke select mode it copies whole strokes, in the Point and Segment select modes only the selected points. The Clone brush is more of a copy and paste tool than a sculpt brush.
 
 #### Annotate tools
 
@@ -849,6 +853,22 @@ Hide the Cursor Overlay when painting.
 ##### Use Cursor Overlay
 
 Turn on Cursor Overlay.
+
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-sculpt-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
+
+#### Multi-frame Editing
+
+Sculpt strokes of several frames at once. The keyframes must be selected to be included.
+
+#### Use Falloff
+
+Shows when Multi-frame Editing is on. Weakens the effect on frames that are farther away from the current frame. A curve shows when Use Falloff is on, to shape the falloff.
 
 # Context Menus
 

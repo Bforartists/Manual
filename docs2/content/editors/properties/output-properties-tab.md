@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Output Properties Tab
-version: "5.1"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -357,7 +357,7 @@ When rendering animations, save Jpeg preview images into the same directory.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ###### Color Depth
 
@@ -413,7 +413,7 @@ Convert to logarithmic color space.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ##### JPEG 2000
 
@@ -421,7 +421,7 @@ The output color format. Black and white, rgb or rgba.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ###### Color Depth
 
@@ -455,7 +455,7 @@ The output color format. Black and white, or rgb.
 
 ###### Color
 
-The output color format. Black and white, rgb, or RGBA.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ###### Color Depth
 
@@ -473,7 +473,7 @@ The compression method.
 
 ###### Color
 
-The output color format. Black and white, rgb or rgba.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 ##### Targa Raw
 
@@ -481,7 +481,7 @@ The output color format. Black and white, rgb or rgba.
 
 ###### Color
 
-The output color format. Black and white or rgb.
+The output color format. Black and white (**BW**), black and white with alpha (**BW+A**), **RGB**, or **RGBA**.
 
 #### Media Type Multilayer EXR
 
@@ -539,6 +539,8 @@ Autosplit the exported video file at 2GB boundaries. **Note:** *Useful for longe
 
 ###### Presets (Header)
 
+![Video Presets](/docs2/images/editors/properties/output-properties-tab/video-presets.png)
+
 These are presets for different groups of settings.
 
 ###### Video Codec
@@ -546,6 +548,15 @@ These are presets for different groups of settings.
 ![Video Codec](/docs2/images/editors/properties/output-properties-tab/video-codec.png)
 
 Chooses the method of compression and encoding.
+
+###### Encoder
+
+Chooses which part of your computer encodes the video. It shows only for the **H.264**, **H.265** and **AV1** codecs.
+
+- **Software**: encodes the video on the CPU. This is usually the slowest way, but it can give better quality or a smaller file.
+- **Hardware**: encodes the video on the graphics card when it can. This is usually much faster, but it can give lower quality or a bigger file. It uses NVIDIA (NVENC), AMD (AMF) or Apple (VideoToolbox) hardware.
+
+When **Hardware** is chosen but your graphics card can't encode the current codec, color depth, quality and resolution, the Encoder setting turns grey and the video is encoded in software instead. Hardware encoding is a good choice for quick previews and drafts; for the final render, Software often gives the best result.
 
 ###### Color Depth
 

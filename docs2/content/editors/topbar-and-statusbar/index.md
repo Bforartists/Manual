@@ -70,10 +70,6 @@ To rename a tab double click at it. The name turns into an edit box. And you can
 Creates a copy of the current workspace, including its editor layout and active tools.  
 Useful for experimenting with variations without losing the original setup.
 
-##### Delete
-
-Workspace can also be deleted. To do so right click at the tab that you want to delete, and choose delete in the menu. Note that you can remove your own created workspaces this way. But the default workspaces will remain in the menus. They will just vanish from the tabs. These workspaces are protected so that you cannot remove them completely.
-
 ##### Reorder to Front
 
 Moves the selected workspace tab to the beginning of the workspace list (far left).   Ideal for prioritizing frequently used layouts.
@@ -101,6 +97,10 @@ Switches to the workspace tab immediately to the right.   Complements the previo
 ##### Delete Other Workspaces
 
 Deletes all workspaces **except** the currently selected one.   Great for cleaning up clutter or preparing a minimal layout for export or sharing
+
+##### Delete
+
+Workspace can also be deleted. To do so right click at the tab that you want to delete, and choose delete in the menu. Note that you can remove your own created workspaces this way. But the default workspaces will remain in the menus. They will just vanish from the tabs. These workspaces are protected so that you cannot remove them completely.
 
 ##### Online Python Reference
 

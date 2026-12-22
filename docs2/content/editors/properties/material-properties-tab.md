@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Material Properties Tab
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -169,7 +169,9 @@ Different objects may share the same mesh data. And if the material is linked to
 
 #### Open Shader Editor
 
-Opens a Shader Editor window with the node tree of the active material. Use it to edit the material nodes without switching to the Shading workspace. It works with EEVEE and Cycles.
+![Open Shader Editor button](/docs2/images/ui/interface/controls/open-node-editor-button.png)
+
+The button with the node tree icon at the right end of the material selector. It opens a Shader Editor window with the nodes of the active material. Use it to edit the material nodes without switching to the Shading workspace. It works with EEVEE and Cycles. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 #### Right Click menus
 
@@ -319,6 +321,8 @@ The base color of the stroke. You can blend the texture with this color.
 
 This property contains the list of loaded images. When no image is loaded then it displays the Open Buttons. When an image exists then it displays the name of the currently selected image.
 
+The image settings (Source, Color Space and Alpha Mode, and the frame settings of a sequence or movie) show up only once you pick an image. Until then the panel goes on directly with the settings that follow, such as Blend.
+
 From left to right ...
 
 - **Image browser**: This is a list of the images in the scene. This list allows you to switch to other images.
@@ -400,6 +404,8 @@ The base color of the stroke. You can blend the texture with this color.
 ![Image Prop](/docs2/images/editors/properties/material-properties-tab/image-prop-2.png)
 
 This property contains the list of loaded images. When no image is loaded then it displays the Open Buttons. When an image exists then it displays the name of the currently selected image.
+
+The image settings (Source, Color Space and Alpha Mode, and the frame settings of a sequence or movie) show up only once you pick an image. Until then the panel goes on directly with the settings that follow, such as Blend.
 
 From left to right ...
 
@@ -525,7 +531,9 @@ A Gradient fill blends colors across your stroke's fill. It uses a **color ramp*
 
 Choose **Linear** for colors that run in a straight line, or **Radial** for colors that spread out in a circle from the center.
 
-On the color ramp, click **+** to add a color stop and **–** to remove one. Drag the stops along the bar, and pick a stop to set its color.
+**Base Color** is the base color of the fill. **Blend** is a slider that mixes the gradient with this base color.
+
+On the color ramp, click **+** to add a color stop and **–** to remove one. Drag the stops along the bar, and pick a stop to set its color. Double click a stop to open its color picker.
 
 **Location**, **Rotation** and **Scale** move, turn and stretch the gradient on the fill. Rotation only matters for Linear, since a radial gradient looks the same at any angle. **Holdout** turns the fill into a mask that removes the color underneath it.
 
@@ -550,6 +558,8 @@ The base color of the stroke. You can blend the texture with this color.
 ![Image Prop](/docs2/images/editors/properties/material-properties-tab/image-prop-2.png)
 
 This property contains the list of loaded images. When no image is loaded then it displays the Open Buttons. When an image exists then it displays the name of the currently selected image.
+
+The image settings (Source, Color Space and Alpha Mode, and the frame settings of a sequence or movie) show up only once you pick an image. Until then the panel goes on directly with the settings that follow, such as Blend.
 
 From left to right ...
 

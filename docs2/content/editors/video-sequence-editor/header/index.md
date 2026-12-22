@@ -525,9 +525,9 @@ Shows or hides the sidebar at the right in the viewport.
 
 Show or hide the tool settings at the top.
 
-#### Tool shelf tabs
+#### Toolbar Tabs
 
-Show or hide the tool shelf tabs in the tool shelf.
+Shows or hides the category tabs on the tool shelf (the toolbar at the left). The tabs hold the same tools as the header menus, sorted by category, so you reach them with one click.
 
 #### Playback Controls
 
@@ -687,9 +687,9 @@ Displays the Adjust last operation panel down left.
 
 Display the channels in front of the timeline
 
-#### Tool Shelf Tabs
+#### Toolbar Tabs
 
-Show or hide the tool shelf tabs in the tool shelf.
+Shows or hides the category tabs on the tool shelf (the toolbar at the left). The tabs hold the same tools as the header menus, sorted by category, so you reach them with one click.
 
 #### Footer
 
@@ -1191,6 +1191,18 @@ Replace selected strips at import.
 
 Import sound. A video is usually made of an image part and an audio part.
 
+![Sound options of Add Movie](/docs2/images/editors/video-sequence-editor/header/add-menu/movie-sound-tracks.png)
+
+When **Sound** is on, two buttons choose which audio tracks of the file become sound strips.
+
+###### All Tracks
+
+Adds one sound strip for every audio track of the file.
+
+###### Single Track
+
+Adds only one audio track. The **Audio Track Index** field appears and sets which track it is. The first track is 0. The sound strip keeps this index as its [Track Index](../sidebar/index.md#track-index) in the Strip tab of the sidebar.
+
 ##### Use Movie Frame rate
 
 Use the frame rate of the video to keep video and audio in sync.
@@ -1276,6 +1288,14 @@ The Adjustment Layer strip works like a regular input file strip except for the 
 Real-world use cases, you want to add some last finishing color correction on top of parts of your final sequence, timeline without messing with meta strips around. Just add an adjustment layer on top and activate the color balance.
 
 Or you can stack a primary color correction and several secondary color corrections on top of each other (probably using the new mask input for area selection).
+
+### Compositor
+
+A Compositor strip runs a compositor node group. Use it for an effect that is built with nodes, for example a custom color grade, a blur that follows a mask, or a look that you share between many shots. The strips that are selected when you add it become its inputs. Select one or two strips, or none. With three or more strips selected the entry is greyed out. Sound strips do not count.
+
+With one or two inputs, the strip sends their images through the node group and shows the result. With no input, the node group makes the image on its own, like a Color strip does. You pick or create the node group in the Effect Strip panel of the Strip tab in the sidebar, see [Effect strip type Compositor](../sidebar/index.md#effect-strip-type-compositor).
+
+> **Note:** The same node group can also be applied to a single strip as a Compositor modifier. See the [Strip Modifiers tab](../../properties/strip-modifiers-tab.md).
 
 ### Effect Strip submenu
 
@@ -1429,6 +1449,10 @@ Moves the selected strip(s).
 
 Extends the selected strips relative to the frame indicator and the mouse position. All selected strip handles to the mouse side of the current frame indicator will transform together.
 
+While you extend, the moving strip ends snap to other strips, to markers and to the frame indicator. Only the strips and handles that move are used as snap sources.
+
+> **Tip:** Press **E** to start Time Extend. Hold **Ctrl** to turn the snapping off, or on again when snapping is off.
+
 ##### Slip Strip Contents
 
 Change the position of the contents of a strip without moving the strip itself.
@@ -1517,10 +1541,6 @@ With preserve current retiming the strip changes length instead of changing next
 
 Adds a retiming key. Here you can change strip speeds in various locations within the strip to squash and stretch time dynamically. To edit a retiming key, click on it in the bottom row of the movie strip and drag left or right. A percentage overlay will show the amount of time change is happening between the keyframes.
 
-#### Delete Retiming Key
-
-Removes the selected retiming keys.
-
 #### Add Freezeframe
 
 ![Add Freezeframe](/docs2/images/editors/video-sequence-editor/header/strip-menu/add-freezeframe.png)
@@ -1541,41 +1561,45 @@ To do this, create 3 retiming keyframes, select the middle one, then use the ope
 
 > **Note:** This operator only shows when you have a retiming keyframe selected.
 
-#### Reset Timing
+#### Reset Retiming
 
-![Reset Timing](/docs2/images/editors/video-sequence-editor/header/strip-menu/reset-timing.png)
+![Reset Retiming](/docs2/images/editors/video-sequence-editor/header/strip-menu/reset-timing.png)
 
 Resets the movie strip to original playback speed.
 
-##### Split
+#### Delete Retiming Keys
+
+Removes the selected retiming keys. The entry is greyed out until retiming is enabled for the strip.
+
+### Split
 
 Splits the selected strips into two parts at the current frame. This is a soft split: you can drag the ends of both parts back out to show the frames past the cut. Only selected strips are split.
 
-##### Hard Split
+### Hard Split
 
 Like Split, it splits the selected strips in two. But the content past the cut is removed, so you can't drag the ends back out. Before 5.3 this was called Hold Split.
 
-##### Copy
+### Copy
 
 Copies the selected strip(s).
 
-##### Paste
+### Paste
 
 Pastes copied strip(s).
 
-##### Duplicate Strips
+### Duplicate
 
 Duplicates the selected strip(s).
 
-##### Duplicate Linked
+### Duplicate Linked
 
 This creates a **linked duplicate** of the selected strip(s), meaning the new strip shares the same underlying data as the original.
 
-##### Delete
+### Delete
 
 Deletes the selected strip(s).
 
-##### Ripple Delete
+### Ripple Delete
 
 Deletes the selected strip(s) and moves the following strips to close the gap. The settings in the Adjust Last Operation panel choose whether strips on other channels and markers move too (**All Channels**, **Markers**), and whether parts of other strips inside the removed range are cut away so the whole gap closes (**Clear Ranges**).
 
@@ -1963,13 +1987,13 @@ Pastes a copied selection.
 
 Set the cursor at specific positions in the text. **Note:** *These operators are typically done through arrow keys, page up/down and home/end keys.*
 
-#### Delete Character
-
-Deletes the selected text.
-
 #### Insert Line Break
 
 Inserts a new line.
+
+#### Delete Text
+
+Deletes the selected text, or the character before the cursor when nothing is selected.
 
 # Scene Menu
 

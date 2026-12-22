@@ -293,9 +293,17 @@ Choose between the 24-hour clock and the 12-hour clock for times shown in the in
 
 ![Accessibility Panel](/docs2/images/editors/preferences/accessibility-panel.png)
 
-#### Reduced Motion
+#### Reduce Motion
 
 The **Reduce Motion** option is designed to improve usability for users sensitive to motion effects. When enabled, the interface minimizes or disables non-essential animations in the interface.
+
+#### Tooltip Align Cursor Size
+
+Moves tooltips so that the mouse cursor never covers them. Turn it on when you use a large mouse cursor, for example with a bigger cursor size in your system settings, and the tooltip text ends up hidden under it. Bforartists checks the size of the cursor and, when the tooltip would overlap it, moves the tooltip just past the cursor: down, right, left or up, whichever is the shortest move that stays inside the window. It is off by default.
+
+#### Tooltip Offset
+
+Moves every tooltip by an extra number of pixels. The first value moves it to the right, the second value moves it up. Use negative values to move it left or down. Good for a slight adjustment of where tooltips appear, together with Tooltip Align Cursor Size or on its own. Both values are 0 by default.
 
 ### Text Rendering Panel
 
@@ -767,7 +775,7 @@ Eyedropper allows you to pick a color from the gradient.
 
 ![Tools Menu](/docs2/images/editors/preferences/tools-menu-4.png)
 
-In the **Color Ramp element** you will see the color ramp with the single color stops.
+In the **Color Ramp element** you will see the color ramp with the single color stops. Double click a color stop to open its color picker.
 
 ![Tools Menu](/docs2/images/editors/preferences/tools-menu-5.png)
 
@@ -1059,7 +1067,9 @@ The tabs show all extensions, or only **Add-ons**, **Asset Libraries** or **Them
 
 ![Filter Extensions](/docs2/images/editors/preferences/filter-extensions.png)
 
-Filters the extensions content by tags and repositories. This allows users to filter, organize, and manage extensionsand themes based on functional tags.
+Filters the extensions list by tags and repositories, so you find extensions and themes for one area of work faster.
+
+The funnel button turns the filter on or off. While the filter is on the funnel is plain, while it is off the funnel is crossed out in red and the list shows all extensions. The arrow next to it opens the filter settings. They are greyed out while the filter is off.
 
 #### Filter Extensions Settings Dropdown
 
@@ -1069,15 +1079,11 @@ Filters extensions by repository source. Selecting a repository updates the tag 
 
 ##### Show Tags
 
-Toggles the visibility of the tag filter list. When enabled, displays all available functional tags as checkboxes or none.
-
-
+**All** checks every tag in the list, **None** unchecks them all.
 
 ##### Tag List (Checkboxes)
 
-Each tag corresponds to a functional area in Blender. Checking a tag includes extensions related to that domain.
-
--
+Each tag stands for a functional area, for example 3D View, Mesh or Render. The list shows extensions that have at least one checked tag. It holds the tags of the extensions that are installed or offered by the repositories.
 
 ### Repositories
 
@@ -1438,7 +1444,10 @@ The list of available asset libraries. You can deactivate and activate single li
 
 #### Add
 
-Add a new asset library to the asset list.
+Add a new asset library to the asset list. You choose the kind of library first:
+
+- **Add Remote Asset Library**: A library that comes from an online repository. Bforartists lists its assets and keeps them up to date from the URL.
+- **Add Local Asset Library**: A folder on your computer or network. You manage its files yourself.
 
 #### Remove
 
@@ -1450,9 +1459,33 @@ Move the selected library up or down the list. This is available for remote libr
 
 #### Path
 
-The path to the current selected asset library.
+The path to the current selected asset library. Only local libraries have a path.
 
+### Remote Libraries
 
+A remote library shows its online settings below the list instead of a path.
+
+![Remote asset library with the Authentication settings](/docs2/images/editors/preferences/asset-libraries-remote.png)
+
+#### Repository URL
+
+The web address of the online repository the library comes from. The field turns red while it is empty. Libraries that come from an extension show the URL of the extension and you can't edit it here.
+
+#### Advanced
+
+A collapsed subpanel for online libraries that need you to sign in. The **Authentication** settings sit indented below its label, in line with the other settings.
+
+##### Requires Access Token
+
+Turn this on when the online library asks for a personal access token before you can download from it.
+
+##### Secret
+
+Your personal access token. The lock icon shows closed once a token is stored, and the field turns red while the token is still missing.
+
+### Include Online Essentials
+
+Shows when the Essentials library is selected. Adds the online assets to the Essentials library. Downloading them needs **Allow Online Access** in the System section, under Network.
 
 ### Import Method
 
@@ -1471,6 +1504,10 @@ Imports the assets as a copied data. The data is fully imported, and not linked 
 #### Link
 
 Links the assets to the assets in the asset library. The data is linked to the asset library. When you remove the asset library then the linked data is also removed.
+
+#### Pack
+
+Links the asset and packs it into your current file. Your file keeps the asset unchanged, even when the library changes or is no longer available.
 
 
 ### Relative Path
@@ -2347,7 +2384,7 @@ Run the python scripts at loading a blend file that includes these scripts.
 
 ###### Excluded paths
 
-Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked.
+Define file paths where loaded blend files should not run the included scripts even when auto run python scripts is ticked. The funnel toggle behind each path enables wildcard matching for that path. It is crossed out in red while wildcards are off.
 
 ### File Browser
 
@@ -2361,7 +2398,7 @@ By activating this, the file dialog in the File Browser will only show appropria
 
 ![Filter Files](/docs2/images/editors/preferences/filter-files.png)
 
-The selection of file types can also be changed in the header of the file dialog.
+The selection of file types can also be changed in the header of the file dialog, with the funnel button and its dropdown. The funnel is crossed out in red while the filter is off.
 
 #### Show Hidden File/Data
 
@@ -2497,4 +2534,18 @@ This panel just shows when you turn on the Developer Extras in the Interface tab
 ![Experimental](/docs2/images/editors/preferences/experimental.png)
 
 Here you may find some experimental settings from the Blender development. We will not cover them here. They change very quick. Use at own risk!
+
+Each setting has a button that opens its Blender task or project page. A few of them change the interface in a way that is worth knowing:
+
+#### Use New Data-Block ID Selector
+
+Replaces the row of quick buttons next to a data-block selector (single user, fake user, new copy and unlink) with one drop-down menu at the end of the selector. See [Data-Block Selector](../interface/properties.md#data-block-selector) in the Interface chapter.
+
+#### New Animfilter
+
+Turns on the new animation channel filtering. The Dope Sheet, Graph Editor and NLA headers get a **Minimal Grouping** button then. See the [Dope Sheet header](dope-sheet/header/index.md).
+
+#### Dynamic Overrides
+
+Turns on a new override system by Blender. A **Scene Dynamic Overrides** panel shows up in the Scene properties. It is in an early state.
 

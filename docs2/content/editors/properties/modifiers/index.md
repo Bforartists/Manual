@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties
   - Modifiers tab
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -118,7 +118,9 @@ You might want to disable a modifier temporarily. Or just see the effect in the 
 
 Note that not all modifiers have the same header content. Fluid modifiers for example doesn't even have a remove button. They get removed by removing the fluid simulation in the physics tab.
 
-Elements are explained from left to right.
+Elements are explained from left to right. The Remove button is the last button, after the header menu and just before the drag handle.
+
+> **Note:** Many pictures on the pages of the single modifiers were taken before the Remove button moved. There the X still sits between the pin and the header menu. The buttons work the same, only the X is now at the right end.
 
 #### Collapse panel
 
@@ -147,6 +149,16 @@ The name of the modifier. You can rename modifiers by clicking into the edit fie
 | Render | Display the modifier in the rendered result. |
 | Apply | This will apply the modifier, and it destructively change the mesh. **Note:** *If multiple objects have the same modifier with the same name, they will be applied to the selection. If you want to apply to only the Active object, press and hold Alt then click on the operator.* |
 
+
+#### Pin to Last
+
+![Pin to Last](/docs2/images/ui/properties/modifiers/pin-to-last.png)
+
+Keep the modifier at the end of the list. You can pin multiple modifiers at the end of the stack. The order of the pinned modifiers is set by the order that you pin the modifiers.
+
+#### Change Context
+
+Some modifiers cannot be removed from the modifiers stack directly. Like fluid modifiers. You need to remove the fluid simulation instead, in the physics tab. With the change context button you jump to the required tab where you can now remove the simulation.
 
 #### Header menu
 
@@ -187,19 +199,9 @@ Hair modifier. Shows the node groups prop in the modifier
 
 #### Remove
 
-Removes the modifier from the stack on all selected objects.
+Removes the modifier from the stack on all selected objects that have a modifier with the same name. It is the plain X at the right end of the header, after the header menu, like in the constraint stacks. Physics modifiers like Cloth have no Remove button in the header.
 
-> **Note:** If multiple objects have the same modifier with the same name, they will be removed from the selection. If you want to remove from only the Active object, press and hold Alt then click on the operator.
-
-#### Pin to Last
-
-![Pin to Last](/docs2/images/ui/properties/modifiers/pin-to-last.png)
-
-Keep the modifier at the end of the list. You can pin multiple modifiers at the end of the stack. The order of the pinned modifiers is set by the order that you pin the modifiers.
-
-#### Change Context
-
-Some modifiers cannot be removed from the modifiers stack directly. Like fluid modifiers. You need to remove the fluid simulation instead, in the physics tab. With the change context button you jump to the required tab where you can now remove the simulation.
+> **Tip:** Hold **Alt** while you click the X to remove the modifier from the active object only.
 
 #### Reorder
 
@@ -289,9 +291,7 @@ Manage the nodes. If there is no geometry node tree for the current object, then
 
 ![Open Geometry Nodes Editor](/docs2/images/ui/properties/modifiers/open-geometry-nodes-editor.png)
 
-Opens a new window with a Geometry Node Editor that shows this modifier's node group. Handy when your workspace has no node editor: you can edit the nodes right away and close the window when you're done. 
-
-> **Important:** This will open the active geometry nodes modifier. If you have multiple geometry nodes modifiers, this button will open the active modifier outlined in blue. 
+The button with the node tree icon at the right end of the node group selector of the modifier. It opens a new window with a Geometry Node Editor that shows this modifier's node group. Handy when your workspace has no node editor: you can edit the nodes right away and close the window when you're done. Each Geometry Nodes modifier has its own button, so it always opens the node group of its own modifier. See [Data-Block Selector](/docs2/content/interface/properties.md#data-block-selector) in the Interface chapter.
 
 ### Geometry Nodes Assets
 

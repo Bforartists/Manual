@@ -7,7 +7,7 @@ path:
   - Image Editor
   - Sidebar
 version: "5.1"
-status: draft
+status: needs-review
 screenshots: "5.1"
 source:
   - 8.3 Editors - Image Editor - Sidebar.odt
@@ -512,17 +512,13 @@ The Texture edit box is the edit box below the Image browser. When there's no im
 
 Our texture can be mapped in different methods. The Brush mapping is a drop down box where you can choose this different brush mapping methods. The settings vary. So we will go through them by the different brush mapping methods.
 
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
+
 #### Brush Mapping with mapping method Tiled
 
 ![Brush Mapping with mapping method Tiled](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-tiled.png)
 
 The brush mapping method Tiled tiles the brush stroke at the surface. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
-
-#### Angle
-
-![Angle](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle.png)
-
-The angle of the brush.
 
 ##### Offset
 
@@ -538,29 +534,11 @@ The size of the texture in the brush.
 
 The brush mapping method View Plane simply paints onto the surface. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
 
-##### Angle
-
-The angle of the brush.
-
-##### Rake
-
-![Rake](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/rake.png)
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random.
-
-##### Random Angle
-
-Brush texture random angle.
-
-###### Offset
+##### Offset
 
 The offset of the texture in the brush.
 
-###### Size
+##### Size
 
 The size of the texture in the brush.
 
@@ -586,33 +564,19 @@ The size of the texture in the brush.
 
 The brush mapping method Random paints onto the surface, and randomizes the texture position in the brush while that. The mapping happens from the current view. The result may be distorted when the view does not align with the surface of the object.
 
-##### Angle
-
-![Angle](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle-2.png)
-
-The angle of the brush.
-
-###### Rake
-
-The angle follows the direction of the brush stroke.
-
-###### Random
-
-The brush angle gets set random. · **Random Angle**: Brush texture random angle.
-
 #### Brush Mapping with mapping method Stencil
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil.png)
 
 The former methods uses the textures for the brush. The method Stencil works different. You have your texture displayed in the workspace above the object, and you paint this texture onto your object with your pencil strokes.
 
-Note that the texture in the 3d space is just visible when you are with the mouse over the viewport.
+Note that the stencil is just visible when you are with the mouse over the image.
 
-The stencil map gets by default displayed down left in the 3d view. You have to position it where you need it.
+The stencil gets by default displayed down left. You have to position it where you need it.
 
-Hotkeys ctrl right mouse, shift right mouse and alt right mouse.
+![Stencil cage in the Image Editor](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/stencil-gizmo.png)
 
-![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil-2.png)
+A cage gizmo sits on the stencil: drag the center to move it, a corner or an edge to scale it, the handle above it to rotate it. Clicking inside the stencil still paints. The Image Editor in Paint mode has its own stencil position, size and angle. It does not change the stencil of the 3D View, and the other way round. The gizmo, the hotkeys and the cage are explained in [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
 
 ##### Image Aspect
 
@@ -620,11 +584,11 @@ Adjust the stencil size to fit to the image aspect ratio.
 
 ##### Reset Transform
 
-Resets the stencil image to be down right in the 3D view.
+Puts the stencil back to its start position, size and angle.
 
-##### Angle edit box
+##### Rotation
 
-Adjust the angle of the brush.
+The angle of the stencil. The rotate handle of the cage gizmo changes the same value.
 
 ##### Offset
 
@@ -641,6 +605,8 @@ Fine tune the size of the texture in the brush.
 ![Texture Mask Panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/texture-mask-panel.png)
 
 The texture mask panel allows you to use a texture as a mask to define the strength of painting. It paints just where the mask texture is bright. You can also use gradients to define the paint strength.
+
+> **Note:** **Angle**, **Rake** and **Random Angle** are no longer in this panel. They belong to the brush now and are in the [Shape](#brush-settings-panel-shape-sub-panel) panel.
 
 #### Browse Texture to be linked
 
@@ -686,29 +652,11 @@ Enable pressure masking when you use a tablet.
 
 ![Pressure Masking](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/pressure-masking.png)
 
-#### Angle
-
-The angle of the brush.
-
-##### Rake
-
-![Rake](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/rake-2.png)
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random.
-
-##### Random Angle
-
-Brush texture random angle.
-
-###### Offset
+##### Offset
 
 The offset of the texture in the brush.
 
-###### Size
+##### Size
 
 The size of the texture in the brush.
 
@@ -723,12 +671,6 @@ The brush mapping method Tiled tiles the brush stroke at the surface. The mappin
 ![Pressure Masking](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/pressure-masking.png)
 
 Enable pressure masking when you use a tablet.
-
-#### Angle
-
-![Angle](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle-3.png)
-
-The angle of the brush.
 
 ##### Offset
 
@@ -756,18 +698,6 @@ Enable pressure masking when you use a tablet.
 
 A drop down box to choose the mask pressure mode for tablets.
 
-#### Angle
-
-The angle of the brush.
-
-##### Rake
-
-The angle follows the direction of the brush stroke.
-
-##### Random
-
-The brush angle gets set random. · **Random Angle**: Brush texture random angle.
-
 ##### Offset
 
 The offset of the texture in the brush.
@@ -780,11 +710,9 @@ The size of the texture in the brush.
 
 ![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil-3.png)
 
-![Brush Mapping with mapping method Stencil](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-mapping-with-mapping-method-stencil-4.png)
-
 The former methods uses the textures for the brush. The method Stencil works different. You have your texture displayed in the workspace above the image, and you paint this texture onto your object with your pencil strokes.
 
-Note that the stencil texture is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. See Brush menu, Stencil Texture controls.
+Note that the stencil texture is just visible when you are with the mouse over the viewport. It gets by default displayed down left. You have to position it where you need it. Use the cage gizmo or the hotkeys, see [Stencil Texture](../../3d-viewport/mesh/texture-paint.md#stencil-texture).
 
 ##### Image Aspect
 
@@ -792,7 +720,7 @@ Adjust the stencil size to fit to the image aspect ratio.
 
 ##### Reset Transform
 
-Resets the stencil image to be down right in the 3D view.
+Resets the stencil image to its start position.
 
 #### Pressure Masking
 
@@ -800,11 +728,9 @@ Resets the stencil image to be down right in the 3D view.
 
 Enable pressure masking when you use a tablet.
 
-##### Angle edit box
+##### Rotation
 
-![Angle edit box](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/angle-edit-box.png)
-
-Adjust the angle of the brush. The button at the end allows you to set the radius by dragging the mouse. This should be done in the viewport and with the hotkey. This button is just a visible reminder.
+The angle of the mask stencil.
 
 ###### Offset
 
@@ -1154,11 +1080,23 @@ Adjust the radius of the smoothing.
 
 Adjust the factor of the smoothing.
 
-## Brush Settings Panel - Falloff Sub panel
+## Brush Settings Panel - Shape Sub panel
 
-![Brush Settings Panel - Falloff Sub panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-settings-panel-falloff-sub-panel.png)
+![Brush Settings Panel - Shape Sub panel](/docs2/images/editors/image-editor/sidebar/tool-tab-in-paint-mode/brush-settings-panel-shape-sub-panel.png)
 
-The curve panel allows you to define different falloffs methods for the border of the brush.
+The **Shape** panel holds the shape of the brush: how it is turned and how its border fades out. It replaces the Falloff panel. In the tool header it is the **Shape** popover, which replaces the Falloff popover. The preset list sets how the border of the brush fades out. **Custom** shows a curve that you can edit.
+
+### Rake
+
+The angle of the brush follows the direction of the stroke.
+
+### Angle
+
+The angle of the brush. **Angle**, **Rake** and **Random Angle** used to be in the Texture and Texture Mask panels. They belong to the brush now, not to the texture.
+
+### Random Angle
+
+The angle of the brush is random for each dab. Tick it to show the field with the largest random angle.
 
 ### Selecting Points
 

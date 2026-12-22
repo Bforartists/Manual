@@ -7,7 +7,7 @@ path:
   - "3D Viewport"
   - "Grease Pencil"
   - "Draw Mode"
-version: "5.3"
+version: "5.4"
 status: needs-review
 icon: greasepencil
 summary: "Draw strokes with the grease pencil: menus, brushes, layers and settings of Draw Mode."
@@ -1290,6 +1290,8 @@ Smooth stroke factor. Higher values gives smoother stroke.
 
 These settings are for the eraser brushes: Eraser Hard, Eraser Point, Eraser Soft and Eraser Stroke.
 
+The eraser brushes have no **Cursor** subpanel in the sidebar and the Properties editor, it only has settings for the Draw brushes. To show or hide the brush cursor of an eraser, use the **Display Cursor** checkbox in the Cursor popover of the tool header.
+
 ![Brush Settings Panel - Erase](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-erase-2.png)
 
 #### Size
@@ -1451,6 +1453,8 @@ Only erases on the active layer of the object.
 ![Brush Settings Panel - Fill](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/brush-settings-panel-fill-3.png)
 
 Note that the Fill tool does not fill an existing stroke like you would expect. It extends existing strokes with closed areas, or the border.
+
+Like the erasers, the Fill brush has no **Cursor** subpanel in the sidebar and the Properties editor. The **Display Cursor** checkbox is in the Cursor popover of the tool header.
 
 #### Direction
 
@@ -1627,6 +1631,34 @@ Sort the palette by different methods.
 ![Palette Colors](/docs2/images/editors/3d-viewport/tool-shelf/grease-pencil-draw-mode/palette-colors.png)
 
 The actual list of the current palette colors. Click at one to make it the active one that gets used for painting.
+
+### Options Panel
+
+![Options Panel](/docs2/images/editors/3d-viewport/sidebar/tool-tab-grease-pencil-draw-mode/options-panel.png)
+
+The **Options** panel in the Tool tab of the sidebar is closed by default. It holds the drawing options of Draw Mode.
+
+> **Note:** These settings are also in the Tool Settings bar above the 3D View. The panel lets you reach them when the Tool Settings are hidden (**View > Tool Settings**). More about each setting: [Header Tools and Options](../all-modes/header/header-tools-and-options.md).
+
+#### Use Additive Drawing
+
+When you create a new frame, the strokes of the previous or active frame are included as the base for it.
+
+#### Automerge
+
+Joins the last drawn stroke with previous strokes in the active layer, by distance.
+
+#### Add weight data for new strokes
+
+New strokes get weight data, by the current vertex group and weight. With no vertex group selected, no weight is added.
+
+#### Draw Strokes on Back
+
+New strokes go below the existing strokes.
+
+#### Multi-frame Editing
+
+Edit strokes of several frames at once. The keyframes must be selected to be included.
 
 ## Layer Panel
 

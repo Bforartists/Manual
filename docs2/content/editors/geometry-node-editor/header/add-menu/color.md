@@ -134,7 +134,7 @@ Resets the color ramp to its default state.
 
 ![Color Ramp](/docs2/images/editors/geometry-node-editor/header/add-menu-color/color-ramp-2.png)
 
-The color band. A click at one of the color stops makes it the active one. You can move the color stops by clicking at them and dragging them around.
+The color band. A click at one of the color stops makes it the active one. You can move the color stops by clicking at them and dragging them around. Double click a color stop to open its color picker.
 
 > **Tip:** Hold **Ctrl** while you drag to snap the stop to steps of 0.1, the same steps as the Pos slider. **Ctrl+Shift** gives finer steps, and **Shift** alone moves it slower and more precisely. The status bar shows these keys while you drag.
 

@@ -7,8 +7,8 @@ section: editors
 path:
   - Editors
   - Shader Editor
-version: "5.1"
-status: draft
+version: "5.4"
+status: needs-review
 screenshots: "5.1"
 source:
   - 13 Editors - Shader Editor.odt
@@ -62,7 +62,9 @@ When you grab a node input or output, drag it around, and release it in the empt
 
 ## Node context menu
 
-When you double right click into the viewport, then you will open a menu. The UV Context menu. Its content is to 100% double content to already existing menus. And it is despite the name not contextual. It does though show different content under different circumstances.
+Right click in the editor to open the **Node context menu**. It gathers the most used entries of the header menus in one place. Its content depends on the selection: with no node selected it offers Add, Paste and Find, with nodes selected it shows the entries that work on nodes.
+
+A right click on a node **selects that node first**, then the menu opens. So the menu always acts on the node you clicked, not on a node you selected before. A right click on a node that is already part of a selection keeps the whole selection, so you can still work on several nodes at once.
 
 ![Node context menu](/docs2/images/editors/shader-editor/node-context-menu.png)
 

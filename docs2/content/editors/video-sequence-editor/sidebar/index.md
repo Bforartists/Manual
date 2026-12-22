@@ -6,7 +6,7 @@ path:
   - Editors
   - Video Sequence Editor
   - Sidebar
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 source:
@@ -806,7 +806,7 @@ Horizontal (X) or vertical (Y) anchor point of the text relative to the location
 
 ### Effect strip type Gaussian Blur
 
-![Effect strip type Gaussian Blur](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/effect-strip-type-color-mix.png)
+![Effect strip type Gaussian Blur](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/effect-strip-type-gaussian-blur.png)
 
 #### Input 1
 
@@ -828,15 +828,15 @@ The size of the blur along Y axis.
 
 The channel which the Multicam Selector gets its input from.
 
-#### Cut to
+#### Cut To
 
-Cuts the Multicam strip at the current frame and changes the Source Channel automatically to the selected channels.
+Cuts the Multicam strip at the current frame and switches the Source Channel to the channel you click. There is one button for each channel below the strip. The button of the current Source Channel is greyed out.
 
 ### Effect strip type Speed Control
 
 ![Effect strip type Speed Control](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/effect-strip-type-speed-control.png)
 
-#### Input
+#### Input 1
 
 The video where the speed control is applied to. This is read only.
 
@@ -872,7 +872,7 @@ The frame number.
 
 #### Interpolation
 
-Do crossfade blending between current and previous frame.
+Do crossfade blending between current and previous frame. The checkbox shows only when Speed Control is not set to Stretch.
 
 ### Effect strip type Color
 
@@ -970,10 +970,6 @@ The first strip.
 
 The second strip.
 
-#### Swap Inputs
-
-Swap the two strips.
-
 #### Transition type
 
 ![Transition type](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/transition-type.png)
@@ -1047,10 +1043,6 @@ The first strip.
 #### Input 2
 
 The second strip.
-
-#### Swap Inputs
-
-Swap the two strips.
 
 #### Default Fade
 
@@ -1146,15 +1138,37 @@ The first strip.
 
 The second strip.
 
-#### Swap Inputs
-
-Swap the two strips.
-
 #### Default Fade
 
 ![Default Fade](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/default-fade.png)
 
 Use the builtin default effect time, which is as long as the fade clip. Or adjust the effect time.
+
+### Effect strip type Compositor
+
+![Effect strip type Compositor](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/effect-strip-type-compositor.png)
+
+The settings of a Compositor strip. The strip runs a compositor node group on its input strips. See [Compositor](../header/index.md#compositor) in the Add menu.
+
+#### Node Group
+
+The node group the strip runs. Pick a group from the list, or press **New** to create one. The buttons next to the name keep it with a fake user, add a new group or unlink it. The last button, **Open Node Editor**, opens the Compositor with this node group, so you can edit the nodes without leaving the Sequencer. See [Data-Block Selector](../../../interface/properties.md#open-node-editor).
+
+#### Input 1
+
+The first input strip. Its image goes into the first Color input of the node group.
+
+#### Input 2
+
+The second input strip, if the strip has one. Its image goes into the second Color input of the node group.
+
+#### Default Fade
+
+Fades the effect with the built-in default, like other effect strips. The first Float input of the node group receives the fade factor.
+
+#### Node group inputs
+
+The other inputs of the node group show below Default Fade, so you can set their values for this strip. The Color inputs that get the input strips and the Float input that gets the fade factor are not listed.
 
 ## Source Panel
 
@@ -1178,7 +1192,7 @@ Which color space to use for the loaded video clip.
 
 #### Stream Index
 
-For files with several movie streams, use the streamn with the given index.
+For files with several movie streams, use the stream with the given index.
 
 #### Deinterlace
 
@@ -1187,6 +1201,36 @@ Remove fields from video movies.
 #### Info Box
 
 The resolution and frames per seconds of the video.
+
+### Sound Strips
+
+![Source Panel with a sound strip](/docs2/images/editors/video-sequence-editor/sidebar/sequencer-strip-tab/source-panel-sound.png)
+
+When the active strip is a sound strip, the Source panel shows the sound file and its settings instead.
+
+#### Sound
+
+The sound data the strip plays. Pick another sound from the list, or open a new sound file.
+
+#### File Path
+
+The path of the sound file on your disk.
+
+#### Pack and Unpack
+
+**Pack** stores the sound file inside the .blend file, so the project still plays its audio when you move it to another computer. **Unpack** writes the packed sound back to a file on disk.
+
+#### Track Index
+
+Some files hold several audio tracks, for example a video with a separate track for each language or for music and dialogue. Track Index picks which of these tracks the strip plays. The first track is 0.
+
+#### Caching
+
+Decodes the sound file and keeps it in memory. Playback and scrubbing get smoother, but the sound uses more RAM.
+
+#### Info Box (Sound)
+
+The sample rate and the channel layout (for example Mono or Stereo) of the sound file.
 
 ## Custom Properties Panel
 
