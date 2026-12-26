@@ -6,7 +6,7 @@ path:
   - Editors
   - Dope Sheet
   - Header
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 replaces:
@@ -864,7 +864,7 @@ Removes the selected channels from the group, and adds them back to the original
 
 Adjusts the locks and check boxes in the channels list from outside of the channels list for all selected elements at once. With Toggle Mute you could, for example, disable all selected channels at once.
 
-The menu items should be self explaining.
+It is the same menu as in the Graph Editor. Each entry is explained in [Channel Settings](../../graph-editor/header/index.md#channel-settings).
 
 These are also accessible from the Dopesheet Channel Context Menu.
 

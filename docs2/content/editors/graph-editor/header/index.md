@@ -6,7 +6,7 @@ path:
   - Editors
   - Graph Editor
   - Header
-version: "5.3"
+version: "5.4"
 status: needs-review
 screenshots: "5.1"
 replaces:
@@ -701,43 +701,41 @@ Removes the selected channels from the group, and adds them back to the original
 
 ![Channel Settings](/docs2/images/editors/graph-editor/header/channel-menu/channel-settings.png)
 
-This sub menu adjusts the locks and check boxes in the channels list from outside of the channels list for all selected elements at once. With Toggle Mute you could, for example, disable all selected channels at once.
-
-The menu items should be self explaining.
+This sub menu changes the lock and the mute checkbox of all selected channels at once, without clicking them one by one in the channel list. **Protect** locks a channel so its keyframes can't be edited. **Mute** switches a channel off, so its animation no longer plays. The toggle entries flip each channel to the other state. The enable and disable entries set all selected channels to the same state, no matter how they were before.
 
 #### Toggle Protect
 
-Toggles the locks in the channel list from their previous state to locked and back. This toggles all the selected channels’ editability to inverse its protected or unprotected state. This means whatever was protected, now is not protected – and whatever is unprotected is now protected. Consider this an inverse toggle.
+Flips the lock of each selected channel: locked channels become editable, editable channels become locked.
 
-##### Adjust Last Operation - Toggle Channel Settings
+##### Adjust Last Operation - Toggle Channel Setting
 
 ![Last Operator Toggle Channel Settings](/docs2/images/editors/graph-editor/header/channel-menu/last-operator-toggle-channel-settings.png)
 
-Change the settings of **Toggle Channel Settings** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
+Change the settings of **Toggle Channel Setting** right after you use it, in the Adjust Last Operation panel at the bottom left of the editor.
 
-##### Type
+###### Type
 
-The type to toggle.
+The setting to change: Protect or Mute.
 
-###### Toggle Mute
+#### Toggle Mute
 
-Toggles the checkbox in the channel list from the previous state to muted and back. This toggles all the selected channels’ influence to inverse its muted or unmutedstate. This means whatever was activated, now is muted, and whatever was de-activated is now un-muted. Consider this an inverse toggle.
+Flips the mute checkbox of each selected channel: muted channels play again, playing channels become muted.
 
-###### Enable Protect
+#### Enable Protect
 
-This sets the editability on the selected channels to be locked. This makes sue you cannot edit these channels.
+Locks all selected channels, so their keyframes can't be edited by accident.
 
-###### Disable Protect
+#### Disable Protect
 
-This sets the editability on the selected channels to be unlocked. This means you can now edit them.
+Unlocks all selected channels, so you can edit their keyframes again.
 
-###### Enable Mute
+#### Enable Mute
 
-This sets the editability on the selected channels to be locked. This makes sue you cannot edit these channels.
+Mutes all selected channels. Their animation stops playing, but the keyframes stay in place, so you can compare the motion with and without them.
 
-###### Disable Mute
+#### Disable Mute
 
-This sets the editability on the selected channels to be unlocked. This means you can now edit them.
+Unmutes all selected channels, so their animation plays again.
 
 ### Add F-Curve Modifier
 
