@@ -6,8 +6,8 @@ path:
   - Editors
   - Drivers Editor
   - Header
-version: "5.1"
-status: draft
+version: "5.3"
+status: needs-review
 screenshots: "5.1"
 replaces:
   - editors.drivers-editor.header.header-tools-and-options
@@ -543,7 +543,7 @@ Removes the selected channels from the group, and adds them back to the original
 
 Adjust the locks and check boxes in the channels list from outside of the channels list for all selected elements at once. With Toggle Mute you could for example disable all selected channels at once.
 
-The menu items should be self explaining.
+It is the same menu as in the Graph Editor. Each entry is explained in [Channel Settings](../../graph-editor/header/index.md#channel-settings).
 
 ![Channel Settings submenu](/docs2/images/editors/drivers-editor/header/channel-menu/channel-settings-submenu.png)
 
