@@ -965,6 +965,12 @@ Data type: Float.
 
 The length of the bone at rest.
 
+##### Parent Name
+
+Data type: String.
+
+The name of the parent bone. It is empty when the bone has no parent.
+
 ##### Exists
 
 Data type: Boolean.

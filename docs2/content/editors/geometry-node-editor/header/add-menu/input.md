@@ -668,6 +668,128 @@ Data type: Object.
 
 The active camera.
 
+### Bone Info
+
+![Bone Info](/docs2/images/editors/geometry-node-editor/header/add-menu-input-scene/bone-info.png)
+
+Reads the pose and the shape values of one bone of an armature. Use it to let a bone drive geometry, for example to place instances on a bone or to scale a shape by the bone length. You give it the armature object and the name of the bone, and it returns the bone's matrices, its length, its envelope values and the name of its parent bone.
+
+#### Inputs
+
+##### Armature
+
+Data type: Object.
+
+The armature object that holds the bone. The object must be an armature.
+
+##### Bone Name
+
+Data type: String.
+
+The name of the bone to read. Use the Get Bone Names node to list the names of all bones.
+
+#### Properties
+
+##### Transform Space
+
+The space of the pose matrices. The setting is in the Properties panel of the Node tab in the sidebar.
+
+###### Original
+
+Output the bone pose relative to the armature object transform.
+
+###### Relative
+
+Bring the bone pose into the modified object.
+
+#### Outputs
+
+##### Pose
+
+Data type: Matrix.
+
+The final transform of the bone in armature space, after the animation and the constraints.
+
+##### Local Pose
+
+Data type: Matrix.
+
+The difference between the pose and the rest pose, relative to the parent bone.
+
+##### Transform Pose
+
+Data type: Matrix.
+
+The matrix made from the location, rotation and scale values of the bone.
+
+##### Rest Pose
+
+Data type: Matrix.
+
+The original transform of the bone in armature space, as set in Edit Mode.
+
+##### Rest Length
+
+Data type: Float.
+
+The original length of the bone.
+
+##### Parent Name
+
+Data type: String.
+
+The name of the parent bone. It is empty when the bone has no parent. Connect it to another Bone Info node to walk up the bone chain.
+
+##### Exists
+
+Data type: Boolean.
+
+On when the armature has a bone with that name.
+
+##### Envelope
+
+This panel holds the envelope outputs. It is closed by default.
+
+###### Envelope Distance
+
+Data type: Float.
+
+The original envelope distance of the bone.
+
+###### Radius Head
+
+Data type: Float.
+
+The original radius of the head of the bone.
+
+###### Radius Tail
+
+Data type: Float.
+
+The original radius of the tail of the bone.
+
+### Get Bone Names
+
+![Get Bone Names](/docs2/images/editors/geometry-node-editor/header/add-menu-input-scene/get-bone-names.png)
+
+Lists the names of all bones of an armature. Use it when you do not know the bone names in advance, for example to build one piece of geometry for every bone. It reads the armature and returns the bone names as a list of strings.
+
+#### Inputs
+
+##### Armature
+
+Data type: Object.
+
+The armature object to read the bones from. The object must be an armature.
+
+#### Outputs
+
+##### Names
+
+Data type: String list.
+
+The names of all bones of the armature.
+
 ### Camera Info
 
 ![Camera Info](/docs2/images/editors/geometry-node-editor/header/add-menu-input-scene/active-camera.png)
