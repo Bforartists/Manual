@@ -215,6 +215,26 @@ Data type: Material.
 
 The material output.
 
+### Menu
+
+![Menu](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/menu.png)
+
+Provides one choice of a menu for nodes that have a menu socket, for example a Menu Switch node or a group input of type Menu. Use it to set the same choice for several nodes at once. The node shows Menu Undefined until you connect it to a menu socket. Then it takes over the list of choices of that socket, and you pick one in the node.
+
+#### Properties
+
+##### Menu
+
+The list of choices and the one that is picked.
+
+#### Outputs
+
+##### Menu
+
+Data type: Menu.
+
+The picked choice.
+
 ### Object
 
 ![Object](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/object.png)
@@ -254,6 +274,26 @@ The rotation that you want to apply.
 Data type: Rotation.
 
 The output rotation vector.
+
+### Sound
+
+![Sound](/docs2/images/editors/geometry-node-editor/header/add-menu-input-constant/sound.png)
+
+Gives you a sound from the file as a socket. Use it to feed a sound into nodes that read audio, for example Sample Sound Frequencies or Sound Info. It works like the Object, Material and Font nodes: you pick the sound in the node, and the node outputs it.
+
+#### Properties
+
+##### Sound
+
+The sound to output. Pick one that is already in the file, or click **Open** to load an audio file.
+
+#### Outputs
+
+##### Sound
+
+Data type: Sound.
+
+The selected sound.
 
 ### String
 
