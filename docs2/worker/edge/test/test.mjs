@@ -120,4 +120,30 @@ r = await run(`https://img.bforartists.co/${C}/a.webp`, { method: "POST", body: 
 r = await run(`https://img.bforartists.co/${C}/a.webp`, { method: "HEAD" }); assert.equal(r.status, 200); assert.equal(r.body, null);
 r = await run("https://bfa-edge.trinumedia.workers.dev/"); assert.match(await r.text(), /Nothing to see/);
 console.log("✓ guards: other sites 404, misses not saved, POST 405, HEAD ok, workers.dev answers");
+
+// 6. icons: website icons that are in the library point to assets.bforartists.co/icons
+const ID = "68b9bbb11bbae571f2de4ea6", ID2 = "aaaaaaaaaaaaaaaaaaaaaaaa"; // trash (in the map), and an icon not in the library
+const { default: realMap } = await import(new URL("../icons.js", import.meta.url).href);
+assert.equal(realMap[ID], "trash", "icons.js maps the trash icon");
+env.ICON_MAP = { [ID]: "trash" };
+const iconPage = `<html><body><img src="${CDN}/${S}/${ID}_trash.svg" loading="lazy"><img src="${CDN}/${S}/${ID2}_hair.svg"><img src="${CDN}/${C}/${ID}_trash.svg"><div style="background-image:url(&quot;${CDN}/${S}/${ID}_trash.svg&quot;)"></div><script type="application/json" class="w-json">{"url":"https:\\/\\/cdn.prod.website-files.com\\/${S}\\/${ID}_trash.svg"}</script></body></html>`;
+const realFetch = globalThis.fetch;
+globalThis.fetch = async (input, init) => ((typeof input === "string" ? input : input.url) === "https://www.bforartists.co/icons-test" ? new Response(iconPage, { headers: { "content-type": "text/html" } }) : realFetch(input, init));
+html = await (await run("https://www.bforartists.co/icons-test")).text();
+assert.ok(html.includes(`src="https://assets.bforartists.co/icons/trash.svg"`), "icon in the library → library copy:\n" + html);
+assert.ok(html.includes(`src="https://img.bforartists.co/${S}/${ID2}_hair.svg"`), "icon not in the library stays on img.");
+assert.ok(html.includes(`src="https://img.bforartists.co/${C}/${ID}_trash.svg"`), "only the site's Icons, not CMS files");
+assert.ok(html.includes(`url(&quot;https://assets.bforartists.co/icons/trash.svg&quot;)`), "style attribute");
+assert.ok(html.includes(`"url":"https:\\/\\/assets.bforartists.co\\/icons\\/trash.svg"`), "JSON keeps its escaping");
+originCalls = [];
+r = await run(`https://img.bforartists.co/${S}/${ID}_trash.svg`);
+assert.equal(r.status, 302); assert.equal(r.headers.get("location"), "https://assets.bforartists.co/icons/trash.svg"); assert.equal(r.headers.get("x-bfa-edge"), "icon");
+assert.equal(originCalls.length, 0, "old icon addresses redirect without asking Webflow");
+r = await run(`https://img.bforartists.co/${S}/${ID2}_hair.svg`); assert.equal(r.status, 200); await r.arrayBuffer();
+env.ICONS = "off";
+html = await (await run("https://www.bforartists.co/icons-test")).text();
+assert.ok(!html.includes("assets.bforartists.co") && html.includes(`img.bforartists.co/${S}/${ID}_trash.svg`), "ICONS=off");
+r = await run(`https://img.bforartists.co/${S}/${ID}_trash.svg`); assert.equal(r.status, 200); await r.arrayBuffer();
+delete env.ICONS; delete env.ICON_MAP; globalThis.fetch = realFetch;
+console.log("✓ icons: library copy on pages, old addresses redirect, others untouched, ICONS=off");
 console.log("ALL OK");

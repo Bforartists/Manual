@@ -11,6 +11,8 @@ FILES_HOST = "img.bforartists.co"            # where visitors get the files from
 ORIGIN_HOST = "cdn.prod.website-files.com"    # Webflow's file server, asked once per file
 SITE_PREFIXES = "650c5901cff33429a5e537f5,681d2459933b947ad169c45e"  # our Webflow site and its CMS files
 REWRITE = "on"                                # "off" = pages load files from Webflow again, as before
+ICONS = "on"                                  # "off" = website icons show Webflow's uploaded copies again
+ICONS_URL = "https://assets.bforartists.co/icons"  # the Bforartists icon library (published from the main repo)
 
 [[r2_buckets]]
 binding = "FILES"
