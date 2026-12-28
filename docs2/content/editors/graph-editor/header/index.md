@@ -705,6 +705,8 @@ This sub menu changes the lock and the mute checkbox of all selected channels at
 
 #### Toggle Protect
 
+![Toggle Protect menu entry](/docs2/images/editors/graph-editor/header/channel-menu/entry-toggle-protect.png)
+
 Flips the lock of each selected channel: locked channels become editable, editable channels become locked.
 
 ##### Adjust Last Operation - Toggle Channel Setting
@@ -719,21 +721,31 @@ The setting to change: Protect or Mute.
 
 #### Toggle Mute
 
+![Toggle Mute menu entry](/docs2/images/editors/graph-editor/header/channel-menu/entry-toggle-mute.png)
+
 Flips the mute checkbox of each selected channel: muted channels play again, playing channels become muted.
 
 #### Enable Protect
+
+![Enable Protect menu entry](/docs2/images/editors/graph-editor/header/channel-menu/entry-enable-protect.png)
 
 Locks all selected channels, so their keyframes can't be edited by accident.
 
 #### Disable Protect
 
+![Disable Protect menu entry](/docs2/images/editors/graph-editor/header/channel-menu/entry-disable-protect.png)
+
 Unlocks all selected channels, so you can edit their keyframes again.
 
 #### Enable Mute
 
+![Enable Mute menu entry](/docs2/images/editors/graph-editor/header/channel-menu/entry-enable-mute.png)
+
 Mutes all selected channels. Their animation stops playing, but the keyframes stay in place, so you can compare the motion with and without them.
 
 #### Disable Mute
+
+![Disable Mute menu entry](/docs2/images/editors/graph-editor/header/channel-menu/entry-disable-mute.png)
 
 Unmutes all selected channels, so their animation plays again.
 
