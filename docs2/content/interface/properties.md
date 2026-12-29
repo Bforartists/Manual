@@ -87,6 +87,12 @@ You may stumble across color pickers in the UI. When you do a painting job for e
 
 The picker has two modes, **RGB** and **HSV** (**HSL** when the picker type in the Preferences is set to HSL). Sliders can show **Linear** or **Perceptual** values. The picker remembers the mode and the color space you used last, and opens with them the next time.
 
+### Hue wrap
+
+Drag in the hue strip or in the hue area of the color picker, and keep going past the left or right edge. The hue wraps around to the other side, so you can pass through red without having to stop and start again.
+
+> **Tip:** Hold **Ctrl** while you drag to turn the wrap off. The drag then stops at the edge, which makes it easy to reach pure red.
+
 ## Widgets
 
 There are various widget types in Bforartists to find. Most of them in the 3D View. Widgets allows you to manipulate the transformation along one or more axis.
