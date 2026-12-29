@@ -6,7 +6,7 @@ path:
   - Editors
   - Graph Editor
   - Sidebar
-version: "5.4"
+version: "5.3"
 status: needs-review
 screenshots: "5.3"
 source:

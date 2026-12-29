@@ -5,7 +5,7 @@ section: interface
 path:
   - "Interface"
   - "Tear-Off Menus and Panels"
-version: "5.4"
+version: "5.3"
 status: needs-review
 icon: pinned
 summary: "Tear a menu, dropdown or panel off and keep it floating over the editor, one click away."

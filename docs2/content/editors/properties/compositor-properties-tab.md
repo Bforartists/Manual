@@ -6,7 +6,7 @@ path:
   - Editors
   - Properties Editor
   - Compositor Properties Tab
-version: "5.4"
+version: "5.3"
 status: needs-review
 summary: "A stack of scene effects: compositor node groups that work on the rendered picture, one after the other, like modifiers."
 icon: node_compositing

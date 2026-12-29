@@ -7,7 +7,7 @@ path:
   - "3D Viewport"
   - "Object Mode"
   - "Context Menus"
-version: "5.4"
+version: "5.3"
 status: needs-review
 icon: menu
 summary: "The right-click menus of Object Mode."
