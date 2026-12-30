@@ -125,7 +125,7 @@ var all=[],N=0;
  function draw(){low.innerHTML='';top.innerHTML='';chains=[];shared=[];trunk=[];rowOf=[];PAR=null;
   var pb=box(P);if(!pb.w)return;var H=Math.max(R.scrollHeight,d.body.scrollHeight)+'px';low.style.height=top.style.height=H;
   var hd=box(head),cs=cards.map(box),cx=Math.round(hd.cx),B={x:cx,y:Math.round(hd.t+2)},C={x:cx,y:Math.round(hd.b)};
-  if(col){var cb=box(col.closest('.ui-card,.ui-hero-card')||col),xb=lx?box(lx):cb,A={x:Math.round(Math.abs(xb.cx-cx)<4||!lx?cx:xb.cx),y:Math.round(cb.b)};
+  if(col){var cb=box(col.closest('.ui-card,.ui-hero-card')||col),xb=lx?box(lx):cb,A={x:Math.round(Math.abs(xb.cx-cx)<4||!lx?cx:xb.cx),y:Math.round(cb.b+(lead?0:Math.min(24,Math.max(10,(B.y-cb.b)*.2))))}/* 4.9: exactly at the edge of the card it leaves; only the small text under the hero buttons keeps some air */;
    if(A.y<B.y-6){sock(A.x,A.y,'is-out');
     if(A.x===cx)shared.push(link('M'+A.x+' '+A.y+'V'+B.y,-1));
     else{var jy=Math.round(A.y+(B.y-A.y)*.5);shared.push(link('M'+A.x+' '+A.y+'V'+jy+'H'+cx+'V'+B.y,-1));sock(A.x,jy,'is-reroute');sock(cx,jy,'is-reroute')}}}
