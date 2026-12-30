@@ -710,7 +710,6 @@ Every hotkey of the Bforartists keymap, editor by editor and mode by mode. The l
 | Radial control | `V` |
 | Radial control: secondary tex | `X` |
 | Radial control: secondary tex | `C` |
-| Radial control: secondary tex | Ctrl + V |
 | Sample color | `S` |
 | Select box tool | `B` |
 | Select circle tool | `G` |
