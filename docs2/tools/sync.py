@@ -32,6 +32,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from docs_io import DOCS_ROOT, Page, iter_pages, site_tree, slugify  # noqa: E402
 import html_build  # noqa: E402
 import landing  # noqa: E402
+import seo_title  # noqa: E402
 
 API = "https://api.webflow.com/v2"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -261,7 +262,8 @@ def build(repo, cfg):
             f["summary"] = str(idx.fm["summary"])
         docs.append({"key": key, "slug": slugify(sec.id), "fields": f,
                      "create": {"summary": html_build.first_paragraph(body)},
-                     "section": sec.id, "shared": [str(s) for s in ((idx.fm.get("shared") if idx else None) or [])]})
+                     "section": sec.id, "shared": [str(s) for s in ((idx.fm.get("shared") if idx else None) or [])],
+                     "seo_override": idx.fm.get("seo_title") if idx else None})
     for sec in tree:
         for n in sec.nodes:
             p = n.page
@@ -288,7 +290,9 @@ def build(repo, cfg):
                 f["last-edited"] = last
             docs.append({"key": n.id, "slug": n.web_slug, "fields": f,
                          "create": {"summary": html_build.first_paragraph(body)},   # only for new items
-                         "section": sec.id, "shared": [str(s) for s in (p.fm.get("shared") or [])]})
+                         "section": sec.id, "shared": [str(s) for s in (p.fm.get("shared") or [])],
+                         "in_section": True, "path": [str(x) for x in (p.fm.get("path") or [])],
+                         "seo_override": p.fm.get("seo_title")})
     home_rel = f"{DOCS_ROOT}/home.md"
     if os.path.exists(os.path.join(repo, home_rel)):          # the Docs home: /docs/home
         hp = Page(repo, home_rel)
@@ -310,6 +314,8 @@ def build(repo, cfg):
     nav = landing.nav_tree(tree, kids, icons, lambda sec: slugify(sec.id), lambda n: n.web_slug, sha[:7])
     nav["base"], nav["page_url"] = base, cfg["page_url"]
     search = search_index(docs)
+    for title, keys in seo_title.add_titles(docs).items():
+        print(f"::warning::Same search title on {', '.join(keys)}: {title}", file=sys.stderr)
     return {"search": search, "sha": sha, "sections": sections, "snippets": snippets, "pages": docs, "nav": nav}
 
 
@@ -379,7 +385,11 @@ def apply_collection(wf, cid, key_field, wanted, report, force, extra=lambda w: 
                        "isDraft": False, "fieldData": {"name": it["fieldData"].get("name", w["key"])}}]})
                 report.append(("♻️", w["key"], "was archived while still in the repo; restored"))
             old_h, old_t = parse_checksum(it["fieldData"].get("checksum"))
-            if old_h == h and not force:
+            # The search title is compared on its own, outside the checksum: when only that changed, the
+            # item gets just the title, not its whole body (which makes Webflow copy every image again).
+            seo = w.get("seo") if "seo-title" in KNOWN.get(cid, set()) else None
+            seo_new = seo and it["fieldData"].get("seo-title") != seo
+            if old_h == h and not force and not seo_new:
                 report.append(("⏭️", w["key"], "unchanged"))
                 continue
             updated = it.get("lastUpdated")
@@ -388,13 +398,21 @@ def apply_collection(wf, cid, key_field, wanted, report, force, extra=lambda w: 
                 if last - old_t > HAND_EDIT_SLACK:
                     report.append(("✋", w["key"], "edited by hand in Webflow after the last sync; skipped"))
                     continue
+            if old_h == h and not force:
+                pending.append((it["id"], {"seo-title": seo, "checksum": stamp}))
+                report.append(("🏷️", w["key"], "search title updated"))
+                continue
             data = dict(fields)
+            if seo:
+                data["seo-title"] = seo
             if "checksum" in KNOWN.get(cid, {"checksum"}):
                 data["checksum"] = stamp
             pending.append((it["id"], data))
             report.append(("🔄", w["key"], "updated"))
         else:
             data = dict(w.get("create", {}), **fields, slug=w["slug"])
+            if w.get("seo") and "seo-title" in KNOWN.get(cid, set()):
+                data["seo-title"] = w["seo"]
             old = archived_slugs.get(w["slug"])
             if old:   # an archived item holds the address: move it aside, or Webflow adds a suffix and the sidebar link breaks
                 wf.req("PATCH", f"/collections/{cid}/items", {"items": [{"id": old["id"], "isArchived": True,
@@ -474,7 +492,7 @@ def main(argv):
                         "status": status_ids.get(w["fields"]["status"], w["fields"]["status"])}
             apply_collection(wf, col["pages"], "page-id", plan["pages"], report, "--force" in opts, page_extra,
                              prune="--prune" in opts)
-            changed = sum(1 for r in report if r[0] in ("🔄", "🆕"))
+            changed = sum(1 for r in report if r[0] in ("🔄", "🆕", "🏷️"))
             lines += [f"{changed} item(s) created or updated · {wf.calls} API calls", "",
                       "| | Item | Result |", "|---|---|---|"]
             lines += [f"| {i} | `{k}` | {why} |" for i, k, why in report if i != "⏭️"]
