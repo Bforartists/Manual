@@ -39,6 +39,22 @@ Order: as in `nav.yml`; new pages follow in folder order; *Position in the sideb
 
 ---
 
+## 🔎 Search titles
+
+The title on a page stays short (*Header*), because the breadcrumb says where it is. The browser tab, Google and
+link previews have no breadcrumb, so the sync writes a **search title** for them (CMS field *SEO title*), built from
+the page's parents in the sidebar:
+
+| Page | Search title |
+|---|---|
+| 3D Viewport › Mesh › Edit Mode › Header | Header · Mesh Edit Mode · 3D Viewport · Bforartists Manual |
+| Shader Editor › Add Menu › Color | Color · Add Menu · Shader Editor · Bforartists Manual |
+
+Nothing to fill in. To write one by hand, add `seo_title:` to the front matter, without the "Bforartists Manual"
+ending. Two pages with the same search title give a warning in the job log. The rules are in `docs2/tools/seo_title.py`.
+
+---
+
 ## 🛡️ Safety
 
 | | |
