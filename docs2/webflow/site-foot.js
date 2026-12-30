@@ -1,4 +1,4 @@
-/* Bforartists website · site-foot.js · @version 1.0.3 · Site-wide footer code (Webflow Site settings, Custom code, Footer). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
+/* Bforartists website · site-foot.js · @version 1.0.4 · Site-wide footer code (Webflow Site settings, Custom code, Footer). Each original <script> block is wrapped on its own, so one failing block cannot stop the next. */
 try{
 /* BFA IX Idle 1.0 - Webflow's interaction engine loops every frame even with no interactions on the page (75/s on Home). No targets here: switch it off. */
 addEventListener('load',function(){setTimeout(function(){try{var W=window.Webflow,ix=W&&W.require&&W.require('ix2');if(!ix||!ix.store||!ix.destroy)return;var D=document,ev=(ix.store.getState().ixData||{}).events||{},pg=D.documentElement.getAttribute('data-wf-page');
@@ -101,10 +101,10 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target||!/^https?:/.test(a.href)||a.host===location.host)return;a.target='_blank';if(!/noopener/.test(a.rel))a.rel=(a.rel+' noopener').trim()},true);
 }catch(e){console.error("site-foot block 7",e)}
 try{
-/* BFA Paths 4.8 - (4.8: data-paths-tree, a parent two or more rows up: the line runs down the gap between the cards in between, never past or under them; 4.7: data-paths-from="none" = no line in; data-paths-chain = a row of cards linked one after the other, snaking row to row; 4.6: the line layers shrink back before the page is measured, so they never push the page past the footer; 4.5: explicit parents; 4.4: lines pass behind pictures) choice lines for every [data-paths] block (colour: the section light, BFA Sockets; data-paths-color="pink" for boolean pink).
+/* BFA Paths 4.9 - (4.9: a line leaves its card exactly at the bottom edge, no gap; the line before a choice keeps one colour, only the chosen card's own branch lights up, from the fork on; 4.8: data-paths-tree, a parent two or more rows up: the line runs down the gap between the cards in between, never past or under them; 4.7: data-paths-from="none" = no line in; data-paths-chain = a row of cards linked one after the other, snaking row to row; 4.6: the line layers shrink back before the page is measured, so they never push the page past the footer; 4.5: explicit parents; 4.4: lines pass behind pictures) choice lines for every [data-paths] block (colour: the section light, BFA Sockets; data-paths-color="pink" for boolean pink).
    A link leaves the lead (data-paths-from, or the hero buttons above), runs into the title node, then branches into the path cards row by row in
    straight runs only (4.3: no diagonals; 4.1 fork above a lone top card; 4.2 gap drops for three over two). data-paths-tree: every card hangs from
-   the nearest card of the row above (People); 4.5: data-paths-parents="-,0,0,1" names each card's parent by index (4.8: also further up; the line drops down a column gap). Hover a card or its line: its branch lights up; clicking a line opens its card. */
+   the nearest card of the row above (People); 4.5: data-paths-parents="-,0,0,1" names each card's parent by index (4.8: also further up; the line drops down a column gap). Hover a card or its line: its own branch lights up (4.9: from the fork on, never the shared line before it); clicking a line opens its card. */
 (function(){var d=document,R=d.documentElement,NS='http://www.w3.org/2000/svg';
 function reduced(){return R.classList.contains('motion-reduced')||matchMedia('(prefers-reduced-motion: reduce)').matches}
 function el(t,a,p){var e=d.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
@@ -120,13 +120,12 @@ var all=[],N=0;
  function link(dp,owner){var g=el('g',{'class':'ui-link'},low);['ui-link-edge','ui-link-core','ui-link-flow','ui-link-hit'].forEach(function(k){el('path',{'class':k,d:dp},g)});
   if(owner>=0){var h=g.lastChild;h.addEventListener('mouseenter',function(){hot(owner)});h.addEventListener('mouseleave',function(){hot(-1)});h.addEventListener('click',function(){var b=cards[owner].querySelector('a.ui-btn')||cards[owner].querySelector('a[href]');if(b)b.click()})}return g}
  function sock(x,y,k){return el('circle',{'class':'ui-sock'+(k?' '+k:''),cx:x,cy:y,r:5.2},top)}
- function hot(i){hotI=i;var A={};if(PAR&&i>=0)for(var a=i;a>=0;a=PAR[a])A[a]=1;shared.forEach(function(g){g.classList.toggle('is-hot',i>=0)});
-  trunk.forEach(function(t){var on=i>=0&&t.r<=rowOf[i];t.g.classList.toggle('is-hot',on);t.s.forEach(function(s){s.classList.toggle('is-hot',on)})});
-  chains.forEach(function(ch,k){var on=PAR?!!A[k]:k===i||(i>=0&&ch.tr!=null&&ch.tr<rowOf[i]);ch.links.forEach(function(g){g.classList.toggle('is-hot',on);if(on)low.appendChild(g)});ch.socks.forEach(function(s){s.classList.toggle('is-hot',on)});cards[k].classList.toggle('is-linked',k===i&&!cards[k].matches(':hover'))})}
+ function hot(i){hotI=i;
+  chains.forEach(function(ch,k){var on=k===i;ch.links.forEach(function(g){g.classList.toggle('is-hot',on);if(on)low.appendChild(g)});ch.socks.forEach(function(s){s.classList.toggle('is-hot',on)});cards[k].classList.toggle('is-linked',k===i&&!cards[k].matches(':hover'))})}
  function draw(){low.innerHTML='';top.innerHTML='';chains=[];shared=[];trunk=[];rowOf=[];PAR=null;
   var pb=box(P);if(!pb.w)return;var H=Math.max(R.scrollHeight,d.body.scrollHeight)+'px';low.style.height=top.style.height=H;
   var hd=box(head),cs=cards.map(box),cx=Math.round(hd.cx),B={x:cx,y:Math.round(hd.t+2)},C={x:cx,y:Math.round(hd.b)};
-  if(col){var cb=box(col),xb=lx?box(lx):cb,gap=B.y-cb.b,A={x:Math.round(Math.abs(xb.cx-cx)<4||!lx?cx:xb.cx),y:Math.round(cb.b+Math.min(24,Math.max(10,gap*.2)))};
+  if(col){var cb=box(col.closest('.ui-card,.ui-hero-card')||col),xb=lx?box(lx):cb,A={x:Math.round(Math.abs(xb.cx-cx)<4||!lx?cx:xb.cx),y:Math.round(cb.b)};
    if(A.y<B.y-6){sock(A.x,A.y,'is-out');
     if(A.x===cx)shared.push(link('M'+A.x+' '+A.y+'V'+B.y,-1));
     else{var jy=Math.round(A.y+(B.y-A.y)*.5);shared.push(link('M'+A.x+' '+A.y+'V'+jy+'H'+cx+'V'+B.y,-1));sock(A.x,jy,'is-reroute');sock(cx,jy,'is-reroute')}}}
@@ -136,7 +135,7 @@ var all=[],N=0;
   rows.sort(function(a,b){return a.t-b.t});
   mode=rows.length===1?(cs.length>1?'row':'single'):rows.every(function(r){return r.i.length===1})?'stack':'grid';
   if(P.hasAttribute('data-paths-tree')){/* 4.3 tree: each card hangs from the nearest card of the row above (the first row from the title node); straight runs only */
-   PAR=[];var byT=[],out={},PP=(P.getAttribute('data-paths-parents')||'').split(','),stk=rows.every(function(w){return w.i.length===1});rows.forEach(function(row,r){var gt=r?rows[r-1].b:C.y,y1=Math.round(gt+(row.t-gt)*.5);
+   PAR=[];var byT=[],out={},kin=[],PP=(P.getAttribute('data-paths-parents')||'').split(','),stk=rows.every(function(w){return w.i.length===1});rows.forEach(function(row,r){var gt=r?rows[r-1].b:C.y,y1=Math.round(gt+(row.t-gt)*.5);
     row.i.forEach(function(i){rowOf[i]=r;var k=cs[i],x=Math.round(k.cx),y=Math.round(k.t),p=-1,px=cx,py=C.y,b=1e9,gx=null;var e=stk?-1:parseInt(PP[i],10);if(r&&e>=0&&rowOf[e]===r-1)p=e;
      else if(r&&e>=0&&rowOf[e]>=0&&rowOf[e]<r-1){/* 4.8 the parent sits two or more rows up: find a column gap that is free in every row in between, nearest the card (then the parent) */
       var mid=rows.slice(rowOf[e]+1,r),ks=[],gs=[];mid.forEach(function(w){w.i.forEach(function(j){ks.push(cs[j])})});ks.sort(function(a,c){return a.l-c.l});
@@ -146,10 +145,16 @@ var all=[],N=0;
       if(gs.length){p=e;gx=gs[0]}}
      if(p<0&&r)rows[r-1].i.forEach(function(j){var q=Math.abs(cs[j].cx-k.cx);if(q<b){b=q;p=j}});
      if(p>=0){px=Math.round(cs[p].cx);py=Math.round(cs[p].b);if(!out[p]){out[p]=1;sock(px,py,'is-out')}}PAR[i]=p;
-     if(gx!=null){var re=rowOf[p]+1,ya=Math.round(rows[re-1].b+(rows[re].t-rows[re-1].b)*.5);sock(px,ya,'is-reroute');
-      byT[i]={links:[link('M'+px+' '+py+'V'+ya+'H'+gx+'V'+y1+'H'+x+'V'+y,i)],socks:[sock(gx,ya,'is-reroute'),sock(gx,y1,'is-reroute'),sock(x,y1,'is-reroute'),sock(x,y,'is-in')]};return}
-     var st=Math.abs(px-x)<4,so=[sock(x,y,'is-in')];if(!st){so.unshift(sock(x,y1,'is-reroute'));sock(px,y1,'is-reroute')}
-     byT[i]={links:[link('M'+px+' '+py+(st?'':'V'+y1+'H'+x)+'V'+y,i)],socks:so}})});
+     var fy=y1;if(gx!=null){var re=rowOf[p]+1;fy=Math.round(rows[re-1].b+(rows[re].t-rows[re-1].b)*.5)}
+     kin.push({i:i,p:p,x:x,y:y,px:px,py:py,y1:y1,gx:gx,fy:fy})})});
+   /* 4.9 two or more cards on one parent: the line down to the fork is shared and stays neutral, each branch starts at the fork */
+   var fork={};kin.forEach(function(k){var f=fork[k.p]=fork[k.p]||{n:0};f.n++});
+   kin.forEach(function(k){var f=fork[k.p],st=k.gx==null&&Math.abs(k.px-k.x)<4,s=k.px+' '+k.py,so=[];
+    if(f.n>1){if(!f.g)f.g=link('M'+s+'V'+k.fy,-1);s=k.px+' '+k.fy}
+    if((f.n>1||!st)&&!f.s)f.s=sock(k.px,k.fy,'is-reroute');
+    if(k.gx!=null)so=[sock(k.gx,k.fy,'is-reroute'),sock(k.gx,k.y1,'is-reroute')];
+    if(!st)so.push(sock(k.x,k.y1,'is-reroute'));so.push(sock(k.x,k.y,'is-in'));
+    byT[k.i]={links:[link('M'+s+(k.gx!=null?'V'+k.fy+'H'+k.gx:'')+(st?'':'V'+k.y1+'H'+k.x)+'V'+k.y,k.i)],socks:so}});
    chains=cards.map(function(_,i){return byT[i]||{links:[],socks:[]}});low.setAttribute('data-mode','tree');behind();if(hotI>=0)hot(hotI);return}
   var from={x:cx,y:C.y},prevB=C.y,byI=[];
   rows.forEach(function(row,r){var gt=prevB,gb=row.t,one=row.i.length===1&&Math.abs(cs[row.i[0]].cx-cx)<4;

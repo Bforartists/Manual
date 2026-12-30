@@ -9,7 +9,7 @@ version: 5.2.3
 status: needs-review
 icon: file_text
 summary: "Bforartists is free software under the GNU GPL: free to use for
-  anything, forever."
+  anything."
 order: 30
 ---
 Bforartists is free and open-source software, released under the **GNU General Public License (GPL)**, version 3 or later, like **Blender**, which what this is based on. This means this is for everyone, by everyone, of everyone. 
