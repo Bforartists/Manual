@@ -6,7 +6,7 @@ path:
   - Editors
   - Video Sequence Editor
   - Header
-version: 5.2.3
+version: "5.3"
 status: needs-review
 screenshots: 5.2.3
 source:
@@ -1167,6 +1167,10 @@ Import a video.
 
 ![Import settings](/docs2/images/editors/video-sequence-editor/header/add-menu/import-settings.png)
 
+##### Move Strips After Add
+
+On by default. The new strip sticks to the mouse after the import, and you place it with a click. Turn it off to set the place with numbers. Then the settings Start Frame, Channel, Replace Selection and Skip Locked/Muted Channels show up.
+
 ##### Relative Path
 
 Use a relative path to the blend file.
@@ -1181,7 +1185,43 @@ In which channel to insert.
 
 ##### Replace Selection
 
-Replace selected strips at import.
+Deselects the strips that were selected before, so only the new strip is selected.
+
+##### Skip Locked/Muted Channels
+
+Puts the strip on the nearest channel that is not locked and not muted.
+
+##### Fit Method
+
+How the picture is fitted into the frame when its size is different from the render size. Bforartists remembers your choice for the next import.
+
+###### Scale to Fit
+
+Scales the picture until all of it is visible. Nothing gets cut off, but you can see empty borders at two sides. This is the default.
+
+###### Scale to Fill
+
+Scales the picture until it covers the whole frame. There are no empty borders, but parts of the picture can get cut off.
+
+###### Stretch to Fill
+
+Stretches the picture to the exact size of the frame. Nothing gets cut off and there are no borders, but the picture can look squashed or stretched.
+
+###### Use Original Size
+
+Keeps the picture at its own size. One pixel of the picture is one pixel of the frame.
+
+##### Set View Transform
+
+Sets the view transform of the scene to one that fits the colors of the file.
+
+##### Adjust Playback Rate
+
+Plays the movie at its normal speed, also when the scene has a different frame rate.
+
+##### Set Scene Frame Rate
+
+Sets the frame rate of the scene to the frame rate of the movie.
 
 ##### Sound
 
@@ -1198,10 +1238,6 @@ Adds one sound strip for every audio track of the file.
 ###### Single Track
 
 Adds only one audio track. The **Audio Track Index** field appears and sets which track it is. The first track is 0. The sound strip keeps this index as its [Track Index](../sidebar/index.md#track-index) in the Strip tab of the sidebar.
-
-##### Use Movie Frame rate
-
-Use the frame rate of the video to keep video and audio in sync.
 
 ### Sound
 
@@ -1262,6 +1298,10 @@ End frame of the strip.
 ##### Replace Selection
 
 Replace selected strips at import.
+
+##### Fit Method
+
+How the picture is fitted into the frame. The choices are the same as for a movie. See [Fit Method](#fit-method).
 
 ##### Use Placeholders
 
@@ -1937,15 +1977,23 @@ Resets the rotation of the image.
 
 Resets all transformations of the image.
 
-#### Scale to Fit
+### Scale to Fit
 
 Scales the image to fit in the preview window in at least one direction.
 
-#### Scale to Fill
+#### Adjust Last Operation - Scale to Fit
+
+Change the fit method after you used Scale to Fit, Scale to Fill or Stretch to Fill. All three entries share this panel.
+
+| Property | Description |
+| --- | --- |
+| Fit Method | How the image is fitted into the frame: Scale to Fit, Scale to Fill, Stretch to Fill or Use Original Size. See [Fit Method](#fit-method). |
+
+### Scale to Fill
 
 Scales the image so that the whole preview window is covered.
 
-#### Stretch to Fill
+### Stretch to Fill
 
 Stretches the image so that the whole preview window is covered.
 
